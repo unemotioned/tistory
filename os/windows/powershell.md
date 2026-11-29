@@ -18,7 +18,7 @@ Windows powershell commands. Which is different from `CMD`.
 
 List folders and files inside current path.
 
-```powershell
+```ps1
 Get-ChildItem
 
 dir # alias
@@ -31,7 +31,7 @@ ls # unix alias
 
 Move into other folder.
 
-```powershell
+```ps1
 Set-Location "C:\there" # absolute path
 
 # unix alias
@@ -52,7 +52,7 @@ Create new folder or file.
 
 - **Folder**
 
-```powershell
+```ps1
 New-Item -ItemType Directory -Path "new-folder"
 
 # alias
@@ -61,7 +61,7 @@ mkdir new-folder
 
 - **File**
 
-```powershell
+```ps1
 New-Item -ItemType File -Path "new-file.txt"
 
 # alias
@@ -75,7 +75,7 @@ ni new-file.txt
 
 ## Rename
 
-```powershell
+```ps1
 Rename-Item "before" "after"
 
 # alias
@@ -94,7 +94,7 @@ ren "before.txt" "after.txt"
 
 Relocate folder or file to another path.
 
-```powershell
+```ps1
 Move-Item "original-path" "new-path"
 
 # alias
@@ -109,7 +109,7 @@ mv "original-path" "new-path"
   - `-Recurse`: for none-empty folder
   - `-Force`: hidden/read-only files
 
-```powershell
+```ps1
 Remove-Item "C:\path\to\folder" -Recurse -Force
 
 # alias
@@ -118,7 +118,7 @@ rm "C:\path\to\folder" -Recurse -Force
 
 - **File**
 
-```powershell
+```ps1
 rm "file-name.txt"
 
 rm "file-name.txt" -Force # if hidden/read-only
@@ -128,7 +128,7 @@ rm "file-name.txt" -Force # if hidden/read-only
 
 ## Copy
 
-```powershell
+```ps1
 Copy-Item "C:\source\folder" "C:\destination" -Recurse
 
 # alias

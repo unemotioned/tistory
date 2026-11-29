@@ -11,7 +11,7 @@ Download from : [code.visualstudio.com](https://code.visualstudio.com/)
 
 ## Terminal Commands
 
-```powershell
+```ps1
 # open current directory with new window
 code .
 

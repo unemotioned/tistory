@@ -9,7 +9,7 @@ From install media to normal storage USB on Windows.
 > [!WARNING]
 > The `clean` command will permanently delete all data.
 
-```powershell
+```ps1
 diskpart
 
 list disk

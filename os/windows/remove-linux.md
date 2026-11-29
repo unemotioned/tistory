@@ -8,7 +8,7 @@ Boot into Windows and remove the Linux partition with Disk Management.
 
 To delete Linux's EFI partition, open `cmd` with admin privilege.
 
-```powershell
+```ps1
 diskpart
 
 list disk

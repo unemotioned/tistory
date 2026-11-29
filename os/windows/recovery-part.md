@@ -19,7 +19,7 @@ How to remove and recover the `recovery partition`.
 
 Open `cmd` with admin privilege:
 
-```powershell
+```ps1
 reagentc /disable
 
 diskpart
@@ -46,7 +46,7 @@ Copy the value of `Type` and `Attrib`.
 > [!WARNING]
 > `reagentc` must be disabled before deleting recovery partition.
 
-```powershell
+```ps1
 del part override
 ```
 
@@ -65,7 +65,7 @@ From `diskpart`, select the created partition.
 
 Then assign previously used `ID` and `Attributes` values:
 
-```powershell
+```ps1
 set id={copied-id-value}
 
 gpt attributes={copied-attirb-value}
@@ -83,7 +83,7 @@ New recovery partition is visible from the file explorer.
 
 Remove letter from the recovery volume:
 
-```powershell
+```ps1
 list volume
 
 sel volume D
