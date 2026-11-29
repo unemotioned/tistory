@@ -20,14 +20,15 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ## Insertion
 
-| Key        | Action                               |
-| ---------- | ------------------------------------ |
-| `ctrl + i` | Insert tab                           |
-| `ctrl + e` | Character from line below the cursor |
-| `ctrl + y` | Character from line above the cursor |
-| `ctrl + m` | New line above current position      |
-| `ctrl + a` | Last inserted text                   |
-| `ctrl + v` | Next key literally                   |
+| Key        | Action                                                     |
+| ---------- | ---------------------------------------------------------- |
+| `ctrl + i` | Insert tab                                                 |
+| `ctrl + e` | Character from line below the cursor                       |
+| `ctrl + y` | Character from line above the cursor                       |
+| `ctrl + m` | New line above current position                            |
+| `alt + o`  | New line below and move cursor (also works in normal mode) |
+| `ctrl + a` | Last inserted text                                         |
+| `ctrl + v` | Next key literally                                         |
 
 - `ctrl + v, BackSpace` inserts literal `<BS>`.
 
