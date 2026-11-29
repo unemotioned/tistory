@@ -122,7 +122,7 @@ Check created partitions with `lsblk` command.
 Format `efi` partition to `fat`:
 
 ```sh
-mkfs.fat -F32 /dev/nvme0n1p5
+mkfs.fat -F 32 /dev/nvme0n1p5
 ```
 
 Format `root` partition to `ext4`:
