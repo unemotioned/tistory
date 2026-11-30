@@ -1,66 +1,70 @@
-# Secure Shell
+# Secure shell
 
-`SSH` keys provide a secure and convenient way to authenticate with remote
-servers and services like GitHub.
+Create ssh key and add it to github to work on private repositories.
 
-## Table of Contents
+## Table of contents
 
-- [1. Generate Key](#1-generate-key)
-- [2. Start Agent](#2-start-agent)
-- [3. Configure SSH to Use the Key](#3-configure-ssh-to-use-the-key)
-- [4. Add Key to Agent](#4-add-key-to-agent)
-- [5. Copy Public Key](#5-copy-public-key)
-- [6. Test Connection](#6-test-connection)
+- [Generate key](#generate-key)
+- [Start agent](#start-agent)
+- [Configure ssh](#configure-ssh)
+- [Add key to agent](#add-key-to-agent)
+- [Get public key](#get-public-key)
+- [Confirm connection](#confirm-connection)
 
 ---
 
-## 1. Generate Key
-
-Generate using `ED25519` algorithm (recommended for security and performance):
+## Generate key
 
 ```sh
 ssh-keygen -t ed25519 -C "<your@email.com>"
 ```
 
-When prompted:
+- `ed25519` algorithm: recommended for security and performance
 
-- `Enter a file in which to save the key`: press `Enter` to use the default path
-  (`~/.ssh/id_ed25519`).
-- `Enter passphrase (empty for no passphrase)`: can be empty
+- Prompts:
+  - `Enter a file in which to save the key`: **Enter** to use default path
+  - `Enter passphrase (empty for no passphrase)`: **Enter** to skip
 
 ---
 
-## 2. Start Agent
+## Start agent
 
-SSH agent keeps your key unlocked while you work, so you don’t need to enter the
-passphrase every time.
+Agent keeps the key unlocked so you don't have to enter passphrase every time.
+
+macOS, Linux:
 
 ```sh
 eval "$(ssh-agent -s)"
 ```
 
+Windows:
+
+```ps1
+Get-Service ssh-agent
+
+Start-Service -Name ssh-agent
+```
+
 ---
 
-## 3. Configure SSH to Use the Key
+## Configure ssh
 
-Create `~/.ssh/config` file and add following content:
+Inside `~/.ssh/config`:
 
 ```config
 Host *
-    AddKeysToAgent yes
-    IdentityFile ~/.ssh/id_ed25519
+  AddKeysToAgent yes
+  IdentityFile ~/.ssh/id_ed25519
 ```
 
-This configuration ensures:
-
-- Your SSH key is automatically added to the agent.
-- The correct key (`~/.ssh/id_ed25519`) is used by default.
+- automatically add ssh keys to agent
+- correct key will be used by default
 
 ---
 
-## 4. Add Key to Agent
+## Add key to agent
 
-To ensure your SSH key is loaded, run:
+To make sure ssh key is loaded:
 
 ```sh
 ssh-add ~/.ssh/id_ed25519
@@ -68,33 +72,29 @@ ssh-add ~/.ssh/id_ed25519
 
 ---
 
-## 5. Copy Public Key
-
-Print public key with `cat` or `bat (Debian/Ubuntu: batcat)`:
+## Get public key
 
 ```sh
-bat ~/.ssh/id_ed25519.pub
+cat ~/.ssh/id_ed25519.pub
 ```
 
-Copy the output and add it to your GitHub account:
+Copy and add public key to github account:
 [GitHub SSH Key Settings](https://github.com/settings/keys)
-
-`New SSH Key` > paste the copied key
 
 > [!IMPORTANT]
 > Make sure there is no trailing spaces.
 
 ---
 
-## 6. Test Connection
+## Confirm connection
 
 ```sh
 ssh -T git@github.com
 ```
 
-Type `yes`.
+Type: `yes`
 
-Output should be:
+Output:
 
 ```text
 Hi <user-name>! You've successfully ...
