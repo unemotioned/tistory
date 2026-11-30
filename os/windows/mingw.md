@@ -10,9 +10,7 @@ Install `g++` and `mingw32-make` to build and run C++ projects.
 
 - [Install](#install)
 - [Add to PATH](#add-to-path)
-- [Build](#build)
-  - [Makefile](#makefile)
-  - [BASH (MSYS2)](#bash-msys2)
+- [VSCode](#vscode)
 
 ---
 
@@ -52,45 +50,22 @@ C:\msys64\ucrt64\bin
 
 ---
 
-## Build
+## VSCode
 
-Build with the `make` command using a `Makefile`.
+Install extension [clangd](https://github.com/clangd/vscode-clangd) by LLVM
+which installs clangd.
 
-### Makefile
+Inside `.vscode/settings.json`:
 
-Inside `Makefile`, change the following commands from `bash`:
-
-```Makefile
-@mkdir -p $(BUILD_DIR)
-
-@rm -rf $(BUILD_DIR)
+```json
+{
+  "clangd.arguments": ["--query-driver=C:/msys64/ucrt64/bin/gcc.exe"]
+}
 ```
 
-to **powershell**:
+Inside `.clangd` add `Compiler` property:
 
-```Makefile
-@if not exist $(BUILD_DIR) mkdir $(BUILD_DIR)
-
-@if exist $(BUILD_DIR) rmdir /S /Q $(BUILD_DIR)
+```yaml
+CompileFlags:
+  Compiler: C:/msys64/ucrt64/bin/gcc.exe
 ```
-
-> [!IMPORTANT]
-> Must use **tabs** for indent in a `Makefile`.
-
-### BASH (MSYS2)
-
-**Optionally** use the MSYS `bash` terminal by default for the current project
-in VSCode.
-
-1. From the command palette, search `Select Default Profile` and choose
-   `bash (MSYS2)`.
-2. Move `terminal.integrated.profiles.windows` and
-   `terminal.integrated.defaultProfile.windows` from user settings to
-   `.vscode/settings.json` to make it project-specific.
-3. Install packages to use on the `bash` terminal:
-
-```sh
-pacman -Syu gcc make
-```
-
-Now you can use it as same as from unix system.
