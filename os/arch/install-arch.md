@@ -339,7 +339,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ## Install some stuffs
 
 ```sh
-sudo pacman -Syu git hyprland ttf-jetbrains-mono-nerd kitty networkmanager
+sudo pacman -Syu hyprland ttf-jetbrains-mono-nerd kitty networkmanager brightnessctl git
 ```
 
 - `noto-fonts-cjk`: sans-serif fonts for hyprland
