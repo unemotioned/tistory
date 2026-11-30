@@ -34,66 +34,51 @@ How to install Arch Linux on UEFI system without **archinstall** script.
 setfont ter-132b
 ```
 
+or double the font size:
+
+```sh
+setfont -d
+```
+
 ---
 
 ## Wifi
 
 ```sh
-# enter iwctl shell
+# enter iwd shell
 iwctl
 
 # show network interface
-device list
+device list # example: wlan0
 
-# show a list of wi-fi networks
+# show list of wi-fi networks
 station wlan0 get-networks
 
-# connect to wi-fi
 station wlan0 connect "<wifi-name>"
 
 exit
 
 # check connection
-ping archlinux.org
+ping -c 4 archlinux.org
 ```
 
 ### Troubleshooting
 
-#### ISO recommended
+if the following message shows up after entering the `iwd` shell
 
 ```text
 NetworkConfigurationEnabled: disabled
 ```
 
+exit `iwd` shell and run the following to fix:
+
 ```sh
 systemctl restart systemd-networkd
 systemctl restart systemd-resolved
-
-ping -c 4 archlinux.org
 ```
 
-#### Edit iwd config
-
-```sh
-mkdir -p /etc/iwd
-nano /etc/iwd/main.conf
-```
-
-inside `main.conf`:
-
-```conf
-[General]
-EnableNetworkConfiguration=true
-
-[Network]
-NameResolvingService=systemd
-```
-
-```sh
-systemctl stop systemd-networkd
-systemctl start systemd-resolved
-systemctl restart iwd
-```
+- `networkd`: get ip addr from router via DHCP
+- `resolved`: re-init DNS resolver and clear DNS cache
 
 ---
 
@@ -103,38 +88,32 @@ systemctl restart iwd
 lsblk
 ```
 
+> [!TIP]
+> **SATA SSD**s and **HDD**s are shown as `sda` or `sdb`. **NVME SSD**s are shown
+> as `nvme`.
+
+`cfdisk` the drive where you will install linux:
+
 ```sh
 cfdisk /dev/nvme0n1
 ```
 
-- 1G for `EFI System`
-- 4G for `Linux Swap`
-- At least 40G for `Linux filesystem`
-
-- New
-- Type
-- Write
-- Quite
+- **1G** for `EFI System`
+- **4G** for `Linux Swap`
+- **40G** minimum for `Linux filesystem`
 
 ---
 
 ## Format
 
-root
-
 ```sh
+# root
 mkfs.ext4 /dev/nvme0n1p3
-```
 
-boot
-
-```sh
+# efi
 mkfs.fat -F 32 /dev/nvme0n1p1
-```
 
-swap
-
-```sh
+# swap
 mkswap /dev/nvme0n1p2
 ```
 
@@ -142,23 +121,18 @@ mkswap /dev/nvme0n1p2
 
 ## Mount
 
-root
+> [!IMPORTANT]
+> Mount **Root** before **EFI**, so it won't get shadowed by **EFI** partition.
 
 ```sh
+# root
 mount /dev/nvme0n1p3 /mnt
-```
 
-boot
-
-```sh
+# efi
 mkdir /mnt/boot
-
 mount /dev/nvme0n1p1 /mnt/boot
-```
 
-swap
-
-```sh
+# swap
 swapon /dev/nvme0n1p2
 ```
 
@@ -167,7 +141,7 @@ swapon /dev/nvme0n1p2
 ## Install packages
 
 ```sh
-pacstrap /mnt base base-devel linux linux-firmware sof-firmware networkmanager vim
+pacstrap /mnt base base-devel linux linux-firmware sof-firmware vim
 ```
 
 - `pacstrap`: install pkgs to specified dir
@@ -180,12 +154,6 @@ pacstrap /mnt base base-devel linux linux-firmware sof-firmware networkmanager v
 - `linux`: std linux kernel
 - `linux-firmware`: firmware for gpu, wifi, bt and HWs
 - `sof-firmware`: Sound Open Firmware for modern audio HW
-- `networkmanager`:
-- `vim`:
-
-```sh
-systemctl enable NetworkManager
-```
 
 ---
 
@@ -371,11 +339,15 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ## Install some stuffs
 
 ```sh
-sudo pacman -Syu git hyprland ttf-jetbrains-mono-nerd kitty
+sudo pacman -Syu git hyprland ttf-jetbrains-mono-nerd kitty networkmanager
 ```
 
 - `noto-fonts-cjk`: sans-serif fonts for hyprland
 - `kitty`: hyprland default terminal
+
+```sh
+systemctl enable NetworkManager
+```
 
 ---
 
