@@ -1,6 +1,6 @@
 # Install Arch
 
-How to install Arch Linux on UEFI system without **archinstall** script.
+How to install Arch linux.
 
 ## References
 
@@ -9,32 +9,47 @@ How to install Arch Linux on UEFI system without **archinstall** script.
 
 ## Table of contents
 
+- [Prerequisites](#prerequisites)
 - [Font](#font)
-- [Wifi](#wifi)
+- [Network](#network)
 - [Partition](#partition)
 - [Format](#format)
 - [Mount](#mount)
-- [Install packages](#install-packages)
+- [Pacstrap](#pacstrap)
 - [FSTAB](#fstab)
 - [Chroot](#chroot)
 - [Time](#time)
 - [Localization](#localization)
 - [Host name](#host-name)
+  - [Configure hosts](#configure-hosts)
 - [Create user](#create-user)
 - [Bootloader](#bootloader)
   - [OS Prober](#os-prober)
-- [Install more stuffs](#install-some-stuffs)
+  - [Generate GRUB config](#generate-grub-config)
+- [Install more stuff](#install-more-stuff)
 - [Done](#done)
+
+---
+
+## Prerequisites
+
+disable `secure boot` from bios
 
 ---
 
 ## Font
 
+choose available fonts from `/usr/share/kbd/consolefonts/`
+
 ```sh
 setfont ter-132b
 ```
 
-or double the font size:
+- `ter`: termius font family
+- `132`: font size
+- `b`: bold
+
+or double the font size
 
 ```sh
 setfont -d
@@ -42,16 +57,18 @@ setfont -d
 
 ---
 
-## Wifi
+## Network
+
+connect to wireless network using `iwd`
 
 ```sh
 # enter iwd shell
 iwctl
 
-# show network interface
+# show interface
 device list # example: wlan0
 
-# show list of wi-fi networks
+# list wi-fi networks
 station wlan0 get-networks
 
 station wlan0 connect "<wifi-name>"
@@ -61,24 +78,6 @@ exit
 # check connection
 ping -c 4 archlinux.org
 ```
-
-### Troubleshooting
-
-if the following message shows up after entering the `iwd` shell
-
-```text
-NetworkConfigurationEnabled: disabled
-```
-
-exit `iwd` shell and run the following to fix:
-
-```sh
-systemctl restart systemd-networkd
-systemctl restart systemd-resolved
-```
-
-- `networkd`: get ip addr from router via DHCP
-- `resolved`: re-init DNS resolver and clear DNS cache
 
 ---
 
@@ -98,9 +97,13 @@ lsblk
 cfdisk /dev/nvme0n1
 ```
 
-- **1G** for `EFI System`
-- **4G** for `Linux Swap`
-- **40G** minimum for `Linux filesystem`
+| Partition | Size           | Type               |
+| --------- | -------------- | ------------------ |
+| EFI       | 1 GiB          | `EFI System`       |
+| Swap      | 4 GiB          | `Linux swap`       |
+| Root      | 40 GiB minimum | `Linux filesystem` |
+
+after partitioning and assigning types select `Write` type `yes` and select `Quit`
 
 ---
 
@@ -138,15 +141,19 @@ swapon /dev/nvme0n1p2
 
 ---
 
-## Install packages
+## Pacstrap
 
 ```sh
-pacstrap /mnt base base-devel linux linux-firmware sof-firmware vim
+pacstrap -K /mnt intel-ucode base base-devel linux linux-firmware sof-firmware vim
 ```
+
+- `-K`: initialize with fresh pacman keyring
 
 - `pacstrap`: install pkgs to specified dir
 
 - `/mnt`: temp mount point for file sys which becomes `/`
+
+- `intel-ucode`: [microcode](https://wiki.archlinux.org/title/Microcode) for intel cpu
 
 - [`base`](https://archlinux.org/packages/core/any/base/?utm_source=chatgpt.com)
   : essential userspace utilities for minimal linux system
@@ -158,17 +165,17 @@ pacstrap /mnt base base-devel linux linux-firmware sof-firmware vim
 
 - `linux-firmware`: firmware for gpu, wifi, bt and HWs
 
-- `sof-firmware`: Sound Open Firmware for modern audio HW
+- `sof-firmware`: **Sound Open Firmware** for modern audio hardwares
 
 ---
 
 ## FSTAB
 
+print generated filesystems:
+
 ```sh
 genfstab /mnt
 ```
-
-confirm the outputs
 
 write output to `etc/fstab` file:
 
@@ -176,11 +183,21 @@ write output to `etc/fstab` file:
 genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
-now on boot computer will mount drives automatically
+- `>>`: append stdin to file
+
+confirm content of file with `cat`:
+
+```sh
+cat /mnt/etc/fstab
+```
+
+now `fstab` will automatically tell Linux which filesystems to mount on boot
 
 ---
 
 ## Chroot
+
+move from live USB to installed arch system
 
 ```sh
 arch-chroot /mnt
@@ -216,23 +233,27 @@ hwclock --systohc
 vim /etc/locale.gen
 ```
 
-uncomment following
+uncomment the following line:
 
-```txt
+```text
 en_US.UTF-8 UTF-8
 ```
 
-generate locale
+generate locale:
 
 ```sh
 locale-gen
 ```
 
-`locale.conf` file which some files read
+`locale.conf` file which some files use
 
 ```sh
-echo 'LANG=en_US.UTF-8' >> /etc/locale.conf
+echo 'LANG=en_US.UTF-8' > /etc/locale.conf
 ```
+
+- `>`: overwrite file with stdin
+
+confirm content:
 
 ```sh
 cat /etc/locale.conf
@@ -240,19 +261,31 @@ cat /etc/locale.conf
 
 ---
 
-## Host Name
+## Host name
 
-setting the machine's name
+set name for computer:
 
 ```sh
-echo '<host-name>' >> /etc/hostname
+echo '<host-name>' > /etc/hostname
 ```
 
-password for root
+set password for current user(root):
 
 ```sh
 passwd
 ```
+
+### Configure hosts
+
+inside `/etc/hosts` add the following:
+
+```text
+127.0.0.1    localhost
+::1          localhost
+127.0.0.1    <host-name>.localdomain <host-name>
+```
+
+which is useful for local hostname resolution
 
 ---
 
@@ -262,7 +295,11 @@ passwd
 useradd -m -G wheel -s /bin/bash <user-name>
 ```
 
-- G wheel: wheel group
+- `-m`: create home directory for user
+- `-G wheel`: special system group for granting users to execute admin commands through `sudo`
+- `-s /bin/bash`: user default shell to bash
+
+create password for new user:
 
 ```sh
 passwd <user-name>
@@ -274,6 +311,11 @@ user into super user
 EDITOR=vim visudo
 ```
 
+- temporarily set environment variable `EDITOR` to vim
+- `visudo`: open `/etc/sudoers` to edit with some protections
+  - lock sudoers file to prevent simultaneous edit
+  - check for syntax errors
+
 uncomment the following line:
 
 ```sh
@@ -284,16 +326,18 @@ uncomment the following line:
 switch user:
 
 ```sh
-su <user-name>
+su - <user-name>
 ```
 
-confirm sudo privilege:
+- `-`: create login shell and load user's login env (home dir, env var)
+
+confirm sudo privilege
 
 ```sh
 sudo pacman -Syu
 ```
 
-go back to chroot:
+back to root:
 
 ```sh
 exit
@@ -313,18 +357,10 @@ install grub:
 grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB
 ```
 
-update grub config (run this here, before leaving the chroot):
-
-```sh
-grub-mkconfig -o /boot/grub/grub.cfg
-```
-
 ### OS Prober
 
-install os-prober (and `ntfs-3g` so Windows partitions can be read):
-
 ```sh
-pacman -S os-prober ntfs-3g
+pacman -S os-prober
 ```
 
 uncommnet the following from `/etc/default/grub`
@@ -333,7 +369,9 @@ uncommnet the following from `/etc/default/grub`
 GRUB_DISABLE_OS_PROBER=false
 ```
 
-then regenerate the config so the detected OS shows up:
+### Generate GRUB config
+
+after installing or editing the config file
 
 ```sh
 grub-mkconfig -o /boot/grub/grub.cfg
@@ -341,10 +379,10 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## Install some stuffs
+## Install more stuff
 
 ```sh
-sudo pacman -Syu hyprland ttf-jetbrains-mono-nerd kitty networkmanager brightnessctl git
+sudo pacman -Syu hyprland noto-fonts-cjk kitty networkmanager brightnessctl git
 ```
 
 - `noto-fonts-cjk`: sans-serif fonts for hyprland
@@ -354,23 +392,23 @@ sudo pacman -Syu hyprland ttf-jetbrains-mono-nerd kitty networkmanager brightnes
 systemctl enable NetworkManager
 ```
 
+- without `--now` flag the service will start on next boot
+
 ---
 
 ## Done
 
-exit chroot:
+back to live USB:
 
 ```sh
 exit
-```
 
-unmount all:
+# disable swap
+swapoff -a
 
-```sh
-umount -a
-```
+# recursively unmount everything under /mnt
+umount -R /mnt
 
-```sh
 reboot
 ```
 
@@ -378,10 +416,10 @@ reboot
 
 ## Hyprland
 
-After logging in to tty1 start hyprland with:
+from tty1 start hyprland:
 
 ```sh
 start-hyprland
 ```
 
-which is preferred instead of `hyprland`
+which is preferred instead of invoking `hyprland` directly
