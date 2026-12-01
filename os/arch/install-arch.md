@@ -145,14 +145,19 @@ pacstrap /mnt base base-devel linux linux-firmware sof-firmware vim
 ```
 
 - `pacstrap`: install pkgs to specified dir
-- `/mnt`: temp mount point for file sys which becomas `/`
+
+- `/mnt`: temp mount point for file sys which becomes `/`
 
 - [`base`](https://archlinux.org/packages/core/any/base/?utm_source=chatgpt.com)
   : essential userspace utilities for minimal linux system
+
 - [`base-devel`](https://archlinux.org/packages/core/any/base-devel/?utm_source=chatgpt.com)
   : dev tools for compiling AUR pkgs
+
 - `linux`: std linux kernel
+
 - `linux-firmware`: firmware for gpu, wifi, bt and HWs
+
 - `sof-firmware`: Sound Open Firmware for modern audio HW
 
 ---
