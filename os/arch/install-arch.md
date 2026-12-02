@@ -26,8 +26,9 @@ How to install Arch linux.
 - [Bootloader](#bootloader)
   - [OS Prober](#os-prober)
   - [Generate GRUB config](#generate-grub-config)
-- [Install more stuff](#install-more-stuff)
-- [Done](#done)
+- [Install hyprland](#install-hyprland)
+- [Reboot](#reboot)
+- [Start hyprland](#start-hyprland)
 
 ---
 
@@ -83,8 +84,24 @@ ping -c 4 archlinux.org
 
 ## Partition
 
+List block (drive):
+
 ```sh
 lsblk
+```
+
+Example output:
+
+```text
+NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0         7:0    0     1G  1 loop /run/archiso/airootfs
+sda           8:0    1  14.6G  0 disk
+├─sda1        8:1    1   1.1G  0 part
+└─sda2        8:2    1   109M  0 part
+nvme0n1     259:0    0 476.9G  0 disk
+├─nvme0n1p1 259:1    0     1G  0 part
+├─nvme0n1p2 259:2    0     4G  0 part
+└─nvme0n1p3 259:3    0 471.9G  0 part
 ```
 
 > [!TIP]
@@ -144,7 +161,7 @@ swapon /dev/nvme0n1p2
 ## Pacstrap
 
 ```sh
-pacstrap -K /mnt intel-ucode base base-devel linux linux-firmware sof-firmware vim
+pacstrap -K /mnt base linux linux-firmware intel-ucode sudo networkmanager vim
 ```
 
 - `-K`: initialize with fresh pacman keyring
@@ -165,7 +182,7 @@ pacstrap -K /mnt intel-ucode base base-devel linux linux-firmware sof-firmware v
 
 - `linux-firmware`: firmware for gpu, wifi, bt and HWs
 
-- `sof-firmware`: **Sound Open Firmware** for modern audio hardwares
+- `sudo`: admin privileges
 
 ---
 
@@ -379,13 +396,14 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## Install more stuff
+## Install hyprland
 
 ```sh
-sudo pacman -Syu hyprland noto-fonts-cjk kitty networkmanager brightnessctl git
+sudo pacman -Syu hyprland noto-fonts-cjk ttf-jetbrains-mono-nerd kitty brightnessctl git
 ```
 
-- `noto-fonts-cjk`: sans-serif fonts for hyprland
+- `noto-fonts-cjk`: sans-serif font for hyprland
+- `ttf-jetbrains-mono-nerd`: font for terminal
 - `kitty`: hyprland default terminal
 
 ```sh
@@ -396,13 +414,17 @@ systemctl enable NetworkManager
 
 ---
 
-## Done
+## Reboot
 
 back to live USB:
 
 ```sh
 exit
+```
 
+unmount and reboot:
+
+```sh
 # disable swap
 swapoff -a
 
@@ -414,7 +436,7 @@ reboot
 
 ---
 
-## Hyprland
+## Start hyprland
 
 from tty1 start hyprland:
 
