@@ -399,12 +399,11 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ## Install hyprland
 
 ```sh
-sudo pacman -Syu hyprland noto-fonts-cjk ttf-jetbrains-mono-nerd kitty brightnessctl git
+sudo pacman -Syu hyprland ttf-jetbrains-mono-nerd kitty brightnessctl git
 ```
 
-- `noto-fonts-cjk`: sans-serif font for hyprland
-- `ttf-jetbrains-mono-nerd`: font for terminal
 - `kitty`: hyprland default terminal
+- `brightnessctl`: just in case the display is too bright
 
 ```sh
 systemctl enable NetworkManager
