@@ -6,7 +6,6 @@ Korean input method on `Arch` and `Ubuntu` Linux with
 ## Table of Contents
 
 - [Install](#install)
-- [Environment Variables](#environment-variables)
 - [Config](#config)
 - [Autostart](#autostart)
   - [Hyprland](#hyprland)
@@ -31,31 +30,6 @@ sudo pacman -S adobe-source-han-sans-kr-fonts adobe-source-han-serif-kr-fonts
 sudo apt install fcitx5 fcitx5-hangul fcitx5-configtool
 
 sudo apt install fonts-noto-cjk
-```
-
----
-
-## Environment Variables
-
-Inside `.profile` or `.zprofile`:
-
-- `Arch`
-
-```sh
-export GLFW_IM_MODULE=fcitx
-export GTK_IM_MODULE=wayland
-export QT_IM_MODULE=wayland
-export SDL_IM_MODULE=fcitx
-export XMODIFIERS=@im=fcitx
-```
-
-- `Ubuntu`
-
-```sh
-export XMODIFIERS=@im=fcitx
-export INPUT_METHOD=fcitx
-export GTK_IM_MODULE=fcitx
-export QT_IM_MODULE=fcitx
 ```
 
 ---
