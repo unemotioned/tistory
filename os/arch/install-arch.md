@@ -12,6 +12,7 @@ How to install Arch linux.
 - [Prerequisites](#prerequisites)
 - [Font](#font)
 - [Network](#network)
+- [NTP](#ntp)
 - [Partition](#partition)
 - [Format](#format)
 - [Mount](#mount)
@@ -78,6 +79,19 @@ exit
 
 # check connection
 ping -c 4 archlinux.org
+```
+
+---
+
+## NTP
+
+automatic time synchronization using **Network Time Protocol**
+
+```sh
+timedatectl set-ntp true
+
+# check status
+timedatectl status
 ```
 
 ---
@@ -156,31 +170,30 @@ mount /dev/nvme0n1p1 /mnt/boot
 swapon /dev/nvme0n1p2
 ```
 
+- `/mnt`: temporary mounting point for filesystem which will become `/` after installation
+
 ---
 
 ## Pacstrap
 
 ```sh
-pacstrap -K /mnt base linux linux-firmware intel-ucode sudo networkmanager vim
+pacstrap -K /mnt base linux linux-firmware intel-ucode xf86-video-intel sudo vim
 ```
-
-- `-K`: initialize with fresh pacman keyring
 
 - `pacstrap`: install pkgs to specified dir
 
-- `/mnt`: temp mount point for file sys which becomes `/`
+- `-K`: initialize with fresh pacman keyring
+
+- [`base`](https://archlinux.org/packages/core/any/base)
+  : essential userspace utilities for minimal linux system
+
+- `linux`: standard linux kernel
+
+- `linux-firmware`: firmware for gpu, wifi, bt and hardwares
 
 - `intel-ucode`: [microcode](https://wiki.archlinux.org/title/Microcode) for intel cpu
 
-- [`base`](https://archlinux.org/packages/core/any/base/?utm_source=chatgpt.com)
-  : essential userspace utilities for minimal linux system
-
-- [`base-devel`](https://archlinux.org/packages/core/any/base-devel/?utm_source=chatgpt.com)
-  : dev tools for compiling AUR pkgs
-
-- `linux`: std linux kernel
-
-- `linux-firmware`: firmware for gpu, wifi, bt and HWs
+- `xf86-video-intel`: integrated intel gpu driver
 
 - `sudo`: admin privileges
 
@@ -240,6 +253,12 @@ sync hardware clock with system:
 
 ```sh
 hwclock --systohc
+```
+
+enable automatic time synchronization for installed Arch system:
+
+```sh
+systemctl enable systemd-timesyncd.service
 ```
 
 ---
@@ -398,18 +417,17 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ## Install hyprland
 
+hyprland and some necessary packages
+
 ```sh
-sudo pacman -Syu hyprland ttf-jetbrains-mono-nerd kitty brightnessctl git
+sudo pacman -Syu hyprland kitty networkmanager brightnessctl git ttf-jetbrains-mono-nerd
 ```
 
-- `kitty`: hyprland default terminal
-- `brightnessctl`: just in case the display is too bright
+enable network manager for automatic internet connection
 
 ```sh
 systemctl enable NetworkManager
 ```
-
-- without `--now` flag the service will start on next boot
 
 ---
 
