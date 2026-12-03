@@ -166,8 +166,7 @@ mkswap /dev/nvme0n1p2
 mount /dev/nvme0n1p3 /mnt
 
 # efi
-mkdir /mnt/boot
-mount /dev/nvme0n1p1 /mnt/boot
+mount --mkdir /dev/nvme0n1p1 /mnt/boot
 
 # swap
 swapon /dev/nvme0n1p2
@@ -175,6 +174,8 @@ swapon /dev/nvme0n1p2
 
 - `/mnt`: temporary mounting point for filesystem which will become `/` after
   installation
+
+- `--mkdir (-m)`: make the directory mounting to if it doesn't exists
 
 ---
 
@@ -398,13 +399,13 @@ pacman -S grub efibootmgr dosfstools mtools
 
 ### Install GRUB
 
-for uefi system
+For **_UEFI_** system:
 
 ```sh
 grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB
 ```
 
-for legacy boot system
+For **_Legacy Boot_** system:
 
 > [!IMPORTANT]
 > Change `/dev/sda` to actual name of your disk.
@@ -415,13 +416,13 @@ grub-install --target=i386-pc /dev/sda
 
 ### OS Prober
 
-to add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
+To add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
 
 ```sh
 pacman -S os-prober
 ```
 
-uncommnet the following line from `/etc/default/grub`
+Uncommnet the following line from `/etc/default/grub`
 
 ```sh
 GRUB_DISABLE_OS_PROBER=false
@@ -429,7 +430,7 @@ GRUB_DISABLE_OS_PROBER=false
 
 ### Generate GRUB config
 
-after installing or editing the config file
+After installing or editing the config file:
 
 ```sh
 grub-mkconfig -o /boot/grub/grub.cfg
@@ -439,13 +440,13 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ## Install hyprland
 
-hyprland and some necessary packages
+Install hyprland and some necessary packages:
 
 ```sh
-sudo pacman -Syu hyprland kitty networkmanager brightnessctl git ttf-jetbrains-mono-nerd
+pacman -S hyprland kitty networkmanager brightnessctl git ttf-jetbrains-mono-nerd
 ```
 
-enable network manager for automatic internet connection
+Enable network manager for automatic internet connection:
 
 ```sh
 systemctl enable NetworkManager
