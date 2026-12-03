@@ -25,6 +25,7 @@ How to install Arch linux.
   - [Configure hosts](#configure-hosts)
 - [Create user](#create-user)
 - [Bootloader](#bootloader)
+  - [Install GRUB](#install-grub)
   - [OS Prober](#os-prober)
   - [Generate GRUB config](#generate-grub-config)
 - [Install hyprland](#install-hyprland)
@@ -35,13 +36,13 @@ How to install Arch linux.
 
 ## Prerequisites
 
-disable `secure boot` from bios
+Disable `secure boot` from BIOS.
 
 ---
 
 ## Font
 
-choose available fonts from `/usr/share/kbd/consolefonts/`
+Choose available font from `/usr/share/kbd/consolefonts/`
 
 ```sh
 setfont ter-132b
@@ -51,7 +52,7 @@ setfont ter-132b
 - `132`: font size
 - `b`: bold
 
-or double the font size
+Or double the font size:
 
 ```sh
 setfont -d
@@ -61,7 +62,7 @@ setfont -d
 
 ## Network
 
-connect to wireless network using `iwd`
+Connect to wireless network using `iwd`:
 
 ```sh
 # enter iwd shell
@@ -85,7 +86,7 @@ ping -c 4 archlinux.org
 
 ## NTP
 
-automatic time synchronization using **Network Time Protocol**
+Automatic time synchronization using **Network Time Protocol**:
 
 ```sh
 timedatectl set-ntp true
@@ -98,7 +99,7 @@ timedatectl status
 
 ## Partition
 
-List block (drive):
+List Block(drive):
 
 ```sh
 lsblk
@@ -122,7 +123,7 @@ nvme0n1     259:0    0 476.9G  0 disk
 > **SATA SSD**s and **HDD**s are shown as `sda` or `sdb`. **NVME SSD**s are shown
 > as `nvme`.
 
-`cfdisk` the drive where you will install linux:
+`cfdisk` the disk where you will install linux:
 
 ```sh
 cfdisk /dev/nvme0n1
@@ -134,7 +135,9 @@ cfdisk /dev/nvme0n1
 | Swap      | 4 GiB          | `Linux swap`       |
 | Root      | 40 GiB minimum | `Linux filesystem` |
 
-after partitioning and assigning types select `Write` type `yes` and select `Quit`
+- to partition select `New` and for example type `1G` to give 1 GiB of size
+
+- after partitioning and assigning types select `Write` type `yes` and select `Quit`
 
 ---
 
@@ -170,7 +173,8 @@ mount /dev/nvme0n1p1 /mnt/boot
 swapon /dev/nvme0n1p2
 ```
 
-- `/mnt`: temporary mounting point for filesystem which will become `/` after installation
+- `/mnt`: temporary mounting point for filesystem which will become `/` after
+  installation
 
 ---
 
@@ -191,9 +195,10 @@ pacstrap -K /mnt base linux linux-firmware intel-ucode xf86-video-intel sudo vim
 
 - `linux-firmware`: firmware for gpu, wifi, bt and hardwares
 
-- `intel-ucode`: [microcode](https://wiki.archlinux.org/title/Microcode) for intel cpu
+- `intel-ucode`: [microcode](https://wiki.archlinux.org/title/Microcode) for
+  intel cpu
 
-- `xf86-video-intel`: integrated intel gpu driver
+- `xf86-video-intel`: gpu driver for integrated intel gpu
 
 - `sudo`: admin privileges
 
@@ -227,7 +232,7 @@ now `fstab` will automatically tell Linux which filesystems to mount on boot
 
 ## Chroot
 
-move from live USB to installed arch system
+move from live usb to installed arch system
 
 ```sh
 arch-chroot /mnt
@@ -332,7 +337,10 @@ useradd -m -G wheel -s /bin/bash <user-name>
 ```
 
 - `-m`: create home directory for user
-- `-G wheel`: special system group for granting users to execute admin commands through `sudo`
+
+- `-G wheel`: special system group for granting users to execute admin commands
+  through `sudo`
+
 - `-s /bin/bash`: user default shell to bash
 
 create password for new user:
@@ -365,7 +373,8 @@ switch user:
 su - <user-name>
 ```
 
-- `-`: create login shell and load user's login env (home dir, env var)
+- `-`: create login shell and load user's login environment (home directory and
+  environment variables)
 
 confirm sudo privilege
 
@@ -387,19 +396,32 @@ exit
 pacman -S grub efibootmgr dosfstools mtools
 ```
 
-install grub:
+### Install GRUB
+
+for uefi system
 
 ```sh
 grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB
 ```
 
+for legacy boot system
+
+> [!IMPORTANT]
+> Change `/dev/sda` to actual name of your disk.
+
+```sh
+grub-install --target=i386-pc /dev/sda
+```
+
 ### OS Prober
+
+to add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
 
 ```sh
 pacman -S os-prober
 ```
 
-uncommnet the following from `/etc/default/grub`
+uncommnet the following line from `/etc/default/grub`
 
 ```sh
 GRUB_DISABLE_OS_PROBER=false
@@ -433,13 +455,13 @@ systemctl enable NetworkManager
 
 ## Reboot
 
-back to live USB:
+back to live usb
 
 ```sh
 exit
 ```
 
-unmount and reboot:
+unmount and reboot
 
 ```sh
 # disable swap
@@ -455,10 +477,10 @@ reboot
 
 ## Start hyprland
 
-from tty1 start hyprland:
+from tty1 start hyprland
 
 ```sh
 start-hyprland
 ```
 
-which is preferred instead of invoking `hyprland` directly
+which is a preferred way instead of invoking `hyprland` directly
