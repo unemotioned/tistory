@@ -1,6 +1,17 @@
-# [Fastfetch](https://github.com/fastfetch-cli/fastfetch)
+# Fastfetch
 
 System information fetch program.
+
+## Reference
+
+- [GitHub](https://github.com/fastfetch-cli/fastfetch)
+
+## Table of contents
+
+- [Install](#install)
+- [Uninstall](#uninstall)
+- [Modules](#modules)
+- [Presets](#presets)
 
 ---
 
@@ -37,3 +48,40 @@ sudo apt update
 # confirm uninstallation
 which fastfetch
 ```
+
+---
+
+## Modules
+
+List module:
+
+```sh
+fastfetch --list-modules
+```
+
+Module format:
+
+```sh
+fastfetch --help <module>-format
+
+# example: disk format
+fastfetch -h disk-format
+```
+
+- Change `<module>` to module names from `--list-modules` all in lower cases.
+
+---
+
+## Presets
+
+```sh
+fastfetch --list-presets
+```
+
+```sh
+fastfetch -c examples/20
+fastfetch -c examples/13
+fastfetch -c examples/30
+```
+
+- `-c`: --config
