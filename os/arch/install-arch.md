@@ -394,7 +394,7 @@ exit
 ## Bootloader
 
 ```sh
-pacman -S grub efibootmgr dosfstools mtools
+pacman -S grub dosfstools mtools
 ```
 
 ### Install GRUB
@@ -419,7 +419,7 @@ grub-install --target=i386-pc /dev/sda
 To add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
 
 ```sh
-pacman -S os-prober
+pacman -S os-prober efibootmgr
 ```
 
 Uncommnet the following line from `/etc/default/grub`
