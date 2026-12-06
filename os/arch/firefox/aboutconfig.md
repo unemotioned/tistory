@@ -1,18 +1,19 @@
-# Firefox
+# About config
 
 Configure advanced settings.
 
-## Table of Contents
+## Table of contents
 
-- [Advanced Settings](#advanced-settings)
-- [Open Tabs in Background](#open-tabs-in-background)
-- [Disable Fullscreen Notification](#disable-fullscreen-notification)
-- [Disable Menubar](#disable-menubar)
-- [Set to Default](#set-to-default)
+- [Advanced settings](#advanced-settings)
+- [Open tabs in background](#open-tabs-in-background)
+- [Disable fullscreen notification](#disable-fullscreen-notification)
+- [Disable menubar](#disable-menubar)
+- [Set to default](#set-to-default)
+- [Also read](#also-read)
 
 ---
 
-## Advanced Settings
+## Advanced settings
 
 Enter the following in the URL field:
 
@@ -22,7 +23,7 @@ about:config
 
 ---
 
-## Open Tabs in Background
+## Open tabs in background
 
 Middle clicking items in the bookmark while staying in current tab.
 
@@ -34,7 +35,7 @@ browser.tabs.loadBookmarksInBackground
 
 Set it to `true`.
 
-## Disable Fullscreen Notification
+## Disable fullscreen notification
 
 Turn off full screen notification.
 
@@ -46,7 +47,7 @@ full-screen-api.warning.timeout
 
 Set it to `0`.
 
-## Disable Menubar
+## Disable menubar
 
 Disable the `Alt` key from toggling the menubar.
 
@@ -60,7 +61,7 @@ Set it to `false`.
 
 ---
 
-## Set to Default
+## Set to default
 
 Default browser in Hyprland.
 
@@ -71,3 +72,9 @@ xdg-settings get default-web-browser
 # set default browser to firefox
 xdg-settings set default-web-browser firefox.desktop
 ```
+
+---
+
+## Also read
+
+[betterfox.md](./betterfox.md)
