@@ -16,6 +16,7 @@ How to install Arch linux.
 - [Partition](#partition)
 - [Format](#format)
 - [Mount](#mount)
+- [Sort mirrors](#sort-mirrors)
 - [Pacstrap](#pacstrap)
 - [FSTAB](#fstab)
 - [Chroot](#chroot)
@@ -24,6 +25,8 @@ How to install Arch linux.
 - [Host name](#host-name)
   - [Configure hosts](#configure-hosts)
 - [Create user](#create-user)
+  - [Set user password](#set-user-password)
+  - [User to superuser](#user-to-superuser)
 - [Bootloader](#bootloader)
   - [Install GRUB](#install-grub)
   - [OS Prober](#os-prober)
@@ -176,6 +179,40 @@ swapon /dev/nvme0n1p2
   installation
 
 - `--mkdir (-m)`: make the directory mounting to if it doesn't exists
+
+---
+
+## Sort mirrors
+
+For faster installations from install media:
+
+```sh
+reflector \
+  --save /etc/pacman.d/mirrorlist \
+  --protocol https \
+  --country KR,JP \
+  --latest 10 \
+  --sort rate \
+  --verbose
+```
+
+Check the mirrorlist:
+
+```sh
+cat /etc/pacman.d/mirrorlist
+```
+
+Copy sorted mirrorlist to Arch Linux being installed
+
+```sh
+mkdir -p /mnt/etc/pacman.d
+
+cp /etc/pacman.d/mirrorlist /mnt/etc/pacman.d/mirrorlist
+```
+
+```sh
+cat /mnt/etc/pacman.d/mirrorlist
+```
 
 ---
 
@@ -344,13 +381,13 @@ useradd -m -G wheel -s /bin/bash <user-name>
 
 - `-s /bin/bash`: user default shell to bash
 
-create password for new user:
+### Set user password
 
 ```sh
 passwd <user-name>
 ```
 
-user into super user
+### User to superuser
 
 ```sh
 EDITOR=vim visudo
@@ -394,7 +431,7 @@ exit
 ## Bootloader
 
 ```sh
-pacman -S grub dosfstools mtools
+pacman -S grub efibootmgr dosfstools mtools
 ```
 
 ### Install GRUB
@@ -419,7 +456,7 @@ grub-install --target=i386-pc /dev/sda
 To add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
 
 ```sh
-pacman -S os-prober efibootmgr
+pacman -S os-prober
 ```
 
 Uncommnet the following line from `/etc/default/grub`
