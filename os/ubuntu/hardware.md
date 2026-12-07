@@ -37,7 +37,7 @@ in this directory.
 
 If the brightness does not change with `brightnessctl` or `xbacklight`
 
-brightnessctl (recommanded):
+brightnessctl (recommended):
 
 ```sh
 brightnessctl set 50%
