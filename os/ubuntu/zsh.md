@@ -1,6 +1,6 @@
-# Z-Shell
+# ZSH
 
-Larger ecosystem and better customizability than `bash`.
+Larger ecosystem and better customizability compare to `BASH`.
 
 ---
 
@@ -20,7 +20,7 @@ chsh -s $(which zsh)
 
 ## Install Oh My ZSH
 
-[OMZ](https://ohmyz.sh/): A ZSH framework.
+[OMZ](https://ohmyz.sh/): ZSH framework
 
 ```sh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
@@ -32,11 +32,11 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k): prompt theme
 
-- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): fish
+- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): `FISH`
   like suggestions
 
 - [fast syntax highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting):
-  faster then zsh-syntax-highlighting
+  faster syntax highlighting compare to `zsh-syntax-highlighting`
 
 ```sh
 # powerlevel10k

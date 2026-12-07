@@ -18,19 +18,17 @@ Terminal file explorer written in rust.
 
 ## Prerequisite
 
-### Dependencies
+Install dependencies:
 
 ```sh
 sudo apt install ffmpeg 7zip jq poppler-utils fd-find ripgrep zoxide imagemagick build-essential
 ```
 
-### Cargo
-
-[Rust-lang tools install](https://rust-lang.org/tools/install/)
+Install cargo:
 
 ```sh
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-rustup update
+rustup default stable
 ```
 
 ---

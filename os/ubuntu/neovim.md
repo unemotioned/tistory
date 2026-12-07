@@ -80,8 +80,6 @@ sudo make install
 ## Uninstall
 
 ```sh
-cd neovim
-
 sudo rm -rf /usr/local/bin/nvim
 sudo rm -rf /usr/local/lib/cmake/nvim
 sudo rm -rf /usr/local/lib/nvim

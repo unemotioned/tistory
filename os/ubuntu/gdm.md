@@ -52,13 +52,15 @@ Reboot for the `hangul` option to show up.
     - hangul toggle key: `right alt` (remove other keys)
       - remove `english(us)` from input source
 
-### Keyboard Shortcuts
+---
+
+## Keyboard Shortcuts
 
 In Debian/Ubuntu the Windows key is called `Super`.
 
 - terminal: `Super + Enter`
-- browser: `Super + B`
+- browser: `Super + Shift + Enter`
 - search: `Alt + Space`
-- To disable
+- disable
   - hide window: `Super + H`
   - logout: `Super + L`

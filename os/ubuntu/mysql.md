@@ -1,6 +1,10 @@
-# [MySQL](https://www.mysql.com/)
+# MySQL
 
 Predecessor of [MariaDB](https://mariadb.org/).
+
+## Reference
+
+- [mysql.com](https://www.mysql.com/)
 
 ## Table of Contents
 
@@ -156,14 +160,3 @@ drop database <db_name>;
 ```sql
 drop user '<user_name>'@'localhost';
 ```
-
----
-
-## MySQL Workbench
-
-Install the `.deb` file from
-[MySQL downloads](https://dev.mysql.com/downloads/workbench/).
-
-- Select OS
-- Select version
-- Install `mysql-workbench-community` version (one with smaller file size).

@@ -1,6 +1,10 @@
-# [Rofi](https://github.com/davatorium/rofi)
+# Rofi
 
 Application launcher.
+
+## Reference
+
+- [GitHub](https://github.com/davatorium/rofi)
 
 ---
 
