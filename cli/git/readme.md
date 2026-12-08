@@ -16,5 +16,6 @@ Version control system developed by
 - [Shallow clone](./shallow-clone.md)
 - [Stop tracking ignored](./stop-tracking-ignored.md)
 - [Submodule](./submodule.md)
+- [Upstream](./upstream.md)
 - [Work flow](./work-flow.md)
 - [Worktree](./worktree.md)
