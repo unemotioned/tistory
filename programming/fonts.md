@@ -1,11 +1,20 @@
 # Fonts
 
-[nerdfonts](https://www.nerdfonts.com)
+Fixed width fonts for programming.
+
+## See also
+
+- [Nerd Fonts](https://www.nerdfonts.com): Search for fonts from _Downloads_
+- [Iosevka customizer](https://typeof.net/Iosevka/customizer): Create your own
+  fonts
 
 ---
 
 ## Recommendations
 
+You can install most fonts with package managers.
+
+- `BlexMono Nerd Font`
 - [D2KodingLigature Nerd Font (D2Coding)](https://github.com/naver/d2-coding-font)
 - [FiraCode Nerd Font](https://github.com/tonsky/firacode)
 - [GeistMono Nerd Font](https://github.com/vercel/geist-font)
@@ -17,6 +26,12 @@
 - [MesloLGS Nerd Font](https://github.com/andreberg/Meslo-Font)
 - [Monaspice Nerd Font (Monaspace)](https://github.com/githubnext/monaspace)
 - [RobotoMono Nerd Font](https://fonts.google.com/specimen/Roboto)
+
+### Normal font
+
+Variable width font.
+
+- `Times New Roman`: Try this on graphical code editors, such as VSCode.
 
 ---
 
