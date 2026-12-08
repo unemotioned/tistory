@@ -18,7 +18,13 @@ Git repository inside git repository.
 ## Clone repository with submodules
 
 ```sh
-git clone --recurse-submodules <repo-url>
+git clone --recurse-submodule <repository-url>
+```
+
+With `Github-cli`:
+
+```sh
+gh repo clone <repository-url> -- --recurse-submodule
 ```
 
 Get submodules after cloning repository:
@@ -32,7 +38,7 @@ git submodule update --init --recursive
 ## Check status
 
 ```sh
-git submodules status
+git submodule status
 ```
 
 ---
