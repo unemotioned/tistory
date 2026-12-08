@@ -1,10 +1,10 @@
-# Pull Remote Branch
+# Pull remote branch
 
 When two branches have unrelated commit histories.
 
 ---
 
-## List Remotes
+## List remotes
 
 - List only remotes:
 
@@ -18,11 +18,11 @@ git branch -r
 git branch -a
 ```
 
-## Create and Checkout
+## Create and switch
 
 Create and checkout local branch tracking a remote branch:
 
 ```sh
 git fetch origin # downloads remote changes without affecting locals
-git checkout -b dev origin/dev # create `dev` branch which tracks `origin/dev` and checkout to `dev`
+git switch -c dev origin/dev # create `dev` branch which tracks `origin/dev` and switch to it
 ```
