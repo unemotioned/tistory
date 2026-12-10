@@ -1,6 +1,10 @@
-# [Ruff](https://docs.astral.sh/ruff/)
+# Ruff
 
 An extremely fast Python linter and code formatter, written in Rust.
+
+## Also see
+
+- [astral.sh](https://docs.astral.sh/ruff/)
 
 | Setting      | My Style | [Black](https://black.readthedocs.io/en/stable/) |
 | ------------ | -------- | ------------------------------------------------ |

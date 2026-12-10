@@ -25,14 +25,14 @@ Followings are
 
 ## Pane
 
-| Shortcut         | Action                |
-| ---------------- | --------------------- |
-| Ctrl + Shift + E | `Open Explorer`       |
-| Ctrl + B         | `Toggle sidebar`      |
-| Ctrl + Shift + M | `Toggle problems`     |
-| Ctrl + ` (grave) | `Toggle terminal`     |
-| Ctrl + ~ (tilde) | `Open new terminal`   |
-| Ctrl + / (slash) | `Line comment toggle` |
+| Shortcut          | Action                |
+| ----------------- | --------------------- |
+| Ctrl + Shift + E  | `Open Explorer`       |
+| Ctrl + B          | `Toggle sidebar`      |
+| Ctrl + Shift + M  | `Toggle problems`     |
+| Ctrl + \` (grave) | `Toggle terminal`     |
+| Ctrl + ~ (tilde)  | `Open new terminal`   |
+| Ctrl + / (slash)  | `Line comment toggle` |
 
 ## Tab
 

@@ -1,6 +1,10 @@
-# [Nodemon](https://nodemon.io/)
+# Nodemon
 
 Monitor changes in source code and automatically restarts your program.
+
+## Also see
+
+- [nodemon.io](https://nodemon.io/)
 
 ---
 

@@ -1,6 +1,10 @@
-# [Biome](https://biomejs.dev/)
+# Biome
 
 Faster linting and formatting tool chain.
+
+## Also see
+
+- [biomejs.dev](https://biomejs.dev/)
 
 ## Table of Contents
 

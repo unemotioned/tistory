@@ -1,4 +1,4 @@
-# [ClangFormat](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
+# ClangFormat
 
 Formatter for C and C++.
 
@@ -9,6 +9,10 @@ Formatter for C and C++.
 - Column Limit: `80`
 - Opening Brace: `Same Line`
 - Pointer Alignment: `Right`
+
+## Also see
+
+- [LLVM ClangFormatStyleOptions](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
 
 ---
 

@@ -1,9 +1,10 @@
-# [ESLint](https://eslint.org/)
+# ESLint
 
 Find and fix problems in your JavaScript code.
 
-## References
+## Also see
 
+- [eslint.org](https://eslint.org/)
 - [ESLint Quickstart - find errors automatically - freeCodeCamp.org](https://www.youtube.com/watch?v=qhuFviJn-es&t=2s)
 - [How to Setup ESLint in 2026! (Beginner's Guide) - The Common Coder](https://www.youtube.com/watch?v=eieTlMwCwWU)
 
