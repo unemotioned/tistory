@@ -1,6 +1,10 @@
-# [Zed](https://zed.dev/)
+# Zed
 
 Your next last editor.
+
+## Also see
+
+- [zed.dev](https://zed.dev/)
 
 ---
 

@@ -1,9 +1,10 @@
-# [Brillo](https://gitlab.com/cameronnemo/brillo)
+# Brillo
 
 Human eye friendly brightness control by changing brightness exponentially.
 
-## Reference
+## Also see
 
+- [GitLab](https://gitlab.com/cameronnemo/brillo)
 - [You're Probably Doing Screen Brightness in Arch Linux Wrong - Eric Murphy](https://www.youtube.com/watch?v=pGOaSS8nEQA)
 
 ---

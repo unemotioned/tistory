@@ -1,6 +1,10 @@
-# [TMUX](https://github.com/tmux/tmux)
+# TMUX
 
 Terminal Multiplexer.
+
+## Also see
+
+- [GitHub](https://github.com/tmux/tmux)
 
 ## Table of Contents
 

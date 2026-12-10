@@ -1,4 +1,4 @@
-# [Bat](https://github.com/sharkdp/bat)
+# Bat
 
 A [cat](https://www.man7.org/linux/man-pages/man1/cat.1.html) clone with wings.
 
@@ -7,6 +7,10 @@ A [cat](https://www.man7.org/linux/man-pages/man1/cat.1.html) clone with wings.
 
 > [!NOTE]
 > `cat` is not just an file previewer though.
+
+## Also see
+
+- [GitHub](https://github.com/sharkdp/bat)
 
 ## Table of Contents
 

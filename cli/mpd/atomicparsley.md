@@ -1,6 +1,10 @@
-# [Atomicparley](https://github.com/wez/atomicparsley)
+# Atomicparley
 
 How to setup album art for **M4A file**(apple music).
+
+## Also see
+
+- [GitHub](https://github.com/wez/atomicparsley)
 
 ---
 

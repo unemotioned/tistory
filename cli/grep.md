@@ -1,6 +1,10 @@
-# [Grep](https://man7.org/linux/man-pages/man1/grep.1.html)
+# Grep
 
 Searches for patterns in each file.
+
+## Also see
+
+- [Man Page - grep](https://man7.org/linux/man-pages/man1/grep.1.html)
 
 ## Find String Inside Files
 

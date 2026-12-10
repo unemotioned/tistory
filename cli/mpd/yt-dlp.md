@@ -1,6 +1,10 @@
-# [YT DLP](https://github.com/yt-dlp/yt-dlp)
+# YT DLP
 
 A feature-rich command-line video/audio downloader.
+
+## Also see
+
+- [GitHub](https://github.com/yt-dlp/yt-dlp)
 
 ## Table of Content
 

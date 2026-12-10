@@ -1,9 +1,13 @@
-# [AutoHotkey](https://www.autohotkey.com/)
+# AutoHotkey
 
 Software level keyboard remapping program.
 
 > [!NOTE]
 > Version 2 syntax
+
+## Also see
+
+- [autohotkey.com](https://www.autohotkey.com/)
 
 ## Table of Contents
 

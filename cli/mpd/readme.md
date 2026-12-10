@@ -1,10 +1,11 @@
-# [MPD](https://www.musicpd.org/)
+# MPD
 
 Music Player Daemon.
 
-## Reference
+## Also see
 
-[the dream music player, finally. - Bread on Penguins](https://www.youtube.com/watch?v=oTOu7VfXnl8)
+- [musicpd.org](https://www.musicpd.org/)
+- [the dream music player, finally. - Bread on Penguins](https://www.youtube.com/watch?v=oTOu7VfXnl8)
 
 ---
 

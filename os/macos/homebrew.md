@@ -1,6 +1,10 @@
-# [Homebrew](https://brew.sh/)
+# Homebrew
 
 Package manager for macOS.
+
+## See also
+
+- [brew.sh](https://brew.sh/)
 
 ## Table of Contents
 
@@ -168,6 +172,7 @@ brew untap <username>/<repository>
 
 ### Trust Tap
 
-```sh
+````sh
 brew trust <username>/<repository>
-```
+```w trust <username>/<repository>
+````

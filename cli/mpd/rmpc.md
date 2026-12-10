@@ -1,6 +1,10 @@
-# [RMPC](https://github.com/mierak/rmpc)
+# RMPC
 
 Music player client written in Rust.
+
+## Also see
+
+- [GitHub](https://github.com/mierak/rmpc)
 
 ## Table of Contents
 
