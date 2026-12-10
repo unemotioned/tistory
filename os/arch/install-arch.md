@@ -2,7 +2,7 @@
 
 How to install Arch linux.
 
-## References
+## See also
 
 - [Arch Wiki - Installation guide](https://wiki.archlinux.org/title/Installation_guide)
 - [How to Install Arch Linux - tony](https://www.youtube.com/watch?v=oeDbo-HRaZo)
@@ -18,6 +18,8 @@ How to install Arch linux.
 - [Mount](#mount)
 - [Sort mirrors](#sort-mirrors)
 - [Pacstrap](#pacstrap)
+  - [Nvidia graphics card](#nvidia-graphics-card)
+  - [AMD graphics card](#amd-graphics-card)
 - [FSTAB](#fstab)
 - [Chroot](#chroot)
 - [Time](#time)
@@ -31,7 +33,10 @@ How to install Arch linux.
   - [Install GRUB](#install-grub)
   - [OS Prober](#os-prober)
   - [Generate GRUB config](#generate-grub-config)
-- [Install hyprland](#install-hyprland)
+- [Install window manager](#install-window-manager)
+  - [Install i3](#install-i3)
+  - [Install hyprland](#install-hyprland)
+  - [Enable networkmanager](#enable-networkmanager)
 - [Reboot](#reboot)
 - [Start hyprland](#start-hyprland)
 
@@ -234,11 +239,33 @@ pacstrap -K /mnt base linux linux-firmware intel-ucode xf86-video-intel sudo vim
 - `linux-firmware`: firmware for gpu, wifi, bt and hardwares
 
 - `intel-ucode`: [microcode](https://wiki.archlinux.org/title/Microcode) for
-  intel cpu
+  intel cpu (`amd-ucode` for amd)
 
-- `xf86-video-intel`: gpu driver for integrated intel gpu
+- `xf86-video-intel`: gpu driver for integrated intel gpu (`xf86-video-amdgpu`
+  for amd)
 
 - `sudo`: admin privileges
+
+### Nvidia graphics card
+
+```sh
+pacstrap -K /mnt nvidia-open nvidia-utils nvidia-settings mesa
+```
+
+- `nvidia-open`: kernel driver for RTX 20 series and newer
+- `nvidia-utils`: userspace driver & OpenGL/Vulkan libraries
+- `nvidia-settings`: config utility
+- `mesa`: open source graphics libraries
+
+### AMD graphics card
+
+```sh
+pacstrap -K /mnt vulkan-radeon lib32-mesa lib32-vulkan-radeon
+```
+
+- `volkan-radeon`: Vulkan driver
+- `lib32-mesa`: 32-bit OpenGL support
+- `lib32-vulkan-radeon`: 32-bit Vulkan support
 
 ---
 
@@ -475,13 +502,45 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 
-## Install hyprland
+## Install window manager
+
+Choose between i3 and hyprland.
+
+### Install i3
+
+Install xorg and i3:
+
+```sh
+pacman -S \
+  xorg-server \
+  xorg-xinit \
+  i3-wm \
+  i3status \
+  i3lock \
+  dmenu \
+  picom \
+  feh \
+  networkmanager \
+  brightnessctl \
+  git \
+  alacritty \
+  ttf-jetbrains-mono-nerd
+```
+
+- `xorg-server`: X11 display server
+- `xorg-xiint`: provide `startx` to start X11 session manually
+
+### Install hyprland
 
 Install hyprland and some necessary packages:
 
 ```sh
-pacman -S hyprland kitty networkmanager brightnessctl git ttf-jetbrains-mono-nerd
+pacman -S hyprland xorg-xhyprland networkmanager brightnessctl git kitty ttf-jetbrains-mono-nerd
 ```
+
+- `xorg-xhyprland`: compatibility with X11 window manager on hyprland
+
+### Enable networkmanager
 
 Enable network manager for automatic internet connection:
 
