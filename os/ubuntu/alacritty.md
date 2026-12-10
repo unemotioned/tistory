@@ -1,6 +1,11 @@
-# [Alacritty](https://github.com/alacritty/alacritty)
+# Alacritty
 
 A fast, cross-platform, [OpenGL](https://www.opengl.org/) terminal emulator.
+
+## See also
+
+- [alacritty.org](https://alacritty.org/)
+- [GitHub](https://github.com/alacritty/alacritty)
 
 ---
 
@@ -17,7 +22,7 @@ sudo apt update
 # install
 sudo apt install alacritty
 
-# confirm installation
+# confirm
 alacritty --version
 ```
 
@@ -34,6 +39,6 @@ sudo add-apt-repository --remove ppa:aslatter/ppa
 
 sudo apt update
 
-# confirm uninstallation
+# confirm
 which alacritty
 ```
