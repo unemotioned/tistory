@@ -3,7 +3,7 @@
 Fix time in Windows not matching when dual booting Linux by changing Windows
 time from local time to UTC like in Linux.
 
-## Reference
+## See also
 
 - [Fix time on dual boot - TroubleChute](https://www.youtube.com/watch?v=xO0lPxrtFCw)
 
@@ -17,13 +17,16 @@ time from local time to UTC like in Linux.
 
 ## 레지스트리 편집기
 
-레지스트리 편집기 경로창:
+다음 경로로 이동:
 
-```txt
+```text
 HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\TimeZoneInformation
 ```
 
-우클릭 > `새로 만들기` > `DWORD(32비트)` 선택 > `RealTimeIsUniversal`이라고 이름
-지정
+1. 우클릭 > `새로 만들기` > `DWORD(32비트)` 선택 > `RealTimeIsUniversal`이라고 이름
+   지정
 
-엔터 한번 더 누른 후 값을 `1`로 변경
+2. 엔터 한번 더 누른 후 값을 `1`로 변경
+
+> [!NOTE]
+> Reboot for the change to take effect.
