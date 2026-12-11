@@ -10,6 +10,7 @@ Transfer data from or to server using URLs.
 
 - [Usage](#usage)
   - [Continue](#continue)
+  - [Execute](#execute)
   - [No options](#no-options)
 - [Send data](#send-data)
 
@@ -42,6 +43,17 @@ curl -C - -O <URL>
   - `-`: check already existing file size to presume where to resume the download
 
 - `-O (--remote-name)`: download using same name as remote
+
+### Execute
+
+> [!NOTE]
+> Not a safe method.
+
+```sh
+curl -fsSL <URL>/install.sh | sh
+```
+
+- `| sh`: pipe data to `sh` to run stdin as shell script
 
 ### No options
 
