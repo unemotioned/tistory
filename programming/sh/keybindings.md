@@ -1,12 +1,12 @@
-# Shell Keybindings
+# Keybindings
 
 BASH uses same keybindings EMACS since their both GNU programs.
 
-## Reference
+## See also
 
 - [Essential Keybindings For Bash, Fish and Zsh - DistroTube](https://www.youtube.com/watch?v=XY5qCQcrHns)
 
-## Table of Contents
+## Table of contents
 
 - [Navigation](#navigation)
 - [Edit](#edit)
@@ -17,14 +17,17 @@ BASH uses same keybindings EMACS since their both GNU programs.
 
 ## Navigation
 
+- Forward &rarr; `Right`
+- Backward &rarr; `Left`
+
 | Key        | Action                      |
 | ---------- | --------------------------- |
-| `ctrl + a` | move to beginning of line   |
-| `ctrl + e` | move to end of line         |
-| `ctrl + b` | move backward one character |
-| `ctrl + f` | move forward one character  |
-| `alt + b`  | move backward one word      |
-| `alt + f`  | move forward one word       |
+| `Ctrl + A` | move to beginning of line   |
+| `Ctrl + E` | move to end of line         |
+| `Ctrl + F` | move forward one character  |
+| `Ctrl + B` | move backward one character |
+| `Alt + F`  | move forward one word       |
+| `Alt + B`  | move backward one word      |
 
 ---
 
@@ -32,11 +35,11 @@ BASH uses same keybindings EMACS since their both GNU programs.
 
 | Key        | Action                                 |
 | ---------- | -------------------------------------- |
-| `ctrl + k` | cut from cursor to end of line         |
-| `ctrl + u` | cut from cursor to beginning of line   |
-| `ctrl + y` | paste most recently cut text at cursor |
-| `ctrl + w` | delete word backward                   |
-| `alt + d`  | delete word forward                    |
+| `Ctrl + K` | cut from cursor to end of line         |
+| `Ctrl + U` | cut from cursor to beginning of line   |
+| `Ctrl + Y` | paste most recently cut text at cursor |
+| `Ctrl + W` | delete word backward                   |
+| `Alt + D`  | delete word forward                    |
 
 > [!NOTE]
 > Cut text is stored in Readline's kill ring, not the system clipboard.
@@ -47,12 +50,15 @@ BASH uses same keybindings EMACS since their both GNU programs.
 
 | Key        | Action                           |
 | ---------- | -------------------------------- |
-| `ctrl + p` | previous command (like up arrow) |
-| `ctrl + n` | next command (like down arrow)   |
+| `Ctrl + P` | previous command (like up arrow) |
+| `Ctrl + N` | next command (like down arrow)   |
 | `!!`       | expand to previous command       |
 
-> [!TIP]
-> `sudo !!` expanads to something like `sudo nvim /etc`.
+```sh
+nvim /etc # cannot edit
+
+sudo !! # expands to `sudo nvim /etc`
+```
 
 ---
 
@@ -60,6 +66,6 @@ BASH uses same keybindings EMACS since their both GNU programs.
 
 | Key        | Action                                                 |
 | ---------- | ------------------------------------------------------ |
-| `ctrl + z` | suspend the foreground job (if it supports suspension) |
+| `Ctrl + Z` | suspend the foreground job (if it supports suspension) |
 | `fg`       | bring the current job to the foreground                |
 | `jobs`     | list current shell's jobs                              |
