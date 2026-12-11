@@ -1,17 +1,17 @@
-# Windows Recovery Partition
+# Recovery partition
 
 How to remove and recover the `recovery partition`.
 
-## Reference
+## See also
 
 - [Fix "Can't Extend C Drive with Unallocated Space" in Windows 10/11 - Techy Druid](https://www.youtube.com/watch?v=K76z0gQm9oA)
+- [windows/diskpart.md](./diskpart.md)
 
-## Table of Contents
+## Table of contents
 
 - [Preparation](#preparation)
 - [Delete](#delete)
 - [Recover](#recover)
-- [Remove Partition Letter](#remove-partition-letter)
 
 ---
 
@@ -56,10 +56,10 @@ Now you can expand the empty space next to the `C:` partition.
 
 ## Recover
 
-Create a 1GB partition from Disk Management.
+Create a 1GB partition.
 
 > [!TIP]
-> Do not assign a letter to skip the **Remove Partition Letter** step.
+> Do not assign a letter to keep it invisible from file explorer.
 
 From `diskpart`, select the created partition.
 
@@ -73,22 +73,4 @@ gpt attributes={copied-attirb-value}
 exit
 
 reagentc /enable
-```
-
----
-
-## Remove Partition Letter
-
-New recovery partition is visible from the file explorer.
-
-Remove letter from the recovery volume:
-
-```ps1
-list volume
-
-sel volume D
-
-remove letter=D
-
-exit
 ```
