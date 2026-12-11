@@ -1,4 +1,4 @@
-# Keybinds
+# Keyboard shortcuts
 
 Open `Preferences: Open Keyboard Shortcuts (JSON)` with `Command Palette`
 
