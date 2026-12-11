@@ -5,8 +5,6 @@ Fixed width fonts for programming.
 ## See also
 
 - [Nerd Fonts](https://www.nerdfonts.com): Search for fonts from _Downloads_
-- [Iosevka customizer](https://typeof.net/Iosevka/customizer): Create your own
-  fonts
 
 ---
 
@@ -14,7 +12,6 @@ Fixed width fonts for programming.
 
 You can install most fonts with package managers.
 
-- `BlexMono Nerd Font`
 - [D2KodingLigature Nerd Font (D2Coding)](https://github.com/naver/d2-coding-font)
 - [FiraCode Nerd Font](https://github.com/tonsky/firacode)
 - [GeistMono Nerd Font](https://github.com/vercel/geist-font)
@@ -31,7 +28,8 @@ You can install most fonts with package managers.
 
 Variable width font.
 
-- `Times New Roman`: Try this on graphical code editors, such as VSCode.
+- `Times New Roman`: Try this on graphical code editors, such as VSCode
+- `Times Newer Roman`: Slightly wider then _Times New Roman_
 
 ---
 
