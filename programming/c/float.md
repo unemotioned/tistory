@@ -1,27 +1,27 @@
-# Float in Binary
+# Float in binary
 
 C stores floating-point numbers using the
 [IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) standard.
 
-## Reference
+## See also
 
 [Geeks For Geeks - C Float and Double](https://www.geeksforgeeks.org/c/c-float-and-double/)
 
-## Table of Contents
+## Table of contents
 
-- [The Equation](#the-equation)
-- [Float Type](#float-type)
-- [Double Type](#double-type)
-- [Decimal to Binary](#decimal-to-binary)
-  - [Fraction to Binary](#fraction-to-binary)
-  - [1. Sign](#1-sign)
-  - [2. Mantissa](#2-mantissa)
-  - [3. Exponent](#3-exponent)
+- [The equation](#the-equation)
+- [Float type](#float-type)
+- [Double type](#double-type)
+- [Decimal to binary](#decimal-to-binary)
+  - [Fraction to binary](#fraction-to-binary)
+  - [Sign](#sign)
+  - [Mantissa](#mantissa)
+  - [Exponent](#exponent)
   - [Result](#result)
 
 ---
 
-## The Equation
+## The equation
 
 Float and double types in memory is separated into parts of **Sign**,
 **Fraction** and **Exponent**.
@@ -38,7 +38,7 @@ Float and double types in memory is separated into parts of **Sign**,
 
 ---
 
-## Float Type
+## Float type
 
 ```c
 float f = 3.14f;  // suffix `f`
@@ -61,7 +61,7 @@ Sign: 1 bit Exponent: 8 bits Fraction: 23 bits
 
 ---
 
-## Double Type
+## Double type
 
 ```c
 double d = 3.14;
@@ -86,7 +86,7 @@ printf("%f", d); // used %f specifier even when printing double
 
 ---
 
-## Decimal to Binary
+## Decimal to binary
 
 ```text
 65.125
@@ -97,7 +97,7 @@ printf("%f", d); // used %f specifier even when printing double
             = 1.000001001 * 2^6 (2)  // normalization(정규화)
 ```
 
-### Fraction to Binary
+### Fraction to binary
 
 In Decimal fraction is `1/10`, `1/10^2`, `1/10^3`, ... so on. Same stuff for the
 binary:
@@ -121,14 +121,14 @@ Fraction part is all 0. We're done.
 ==> 001
 ```
 
-### 1. Sign
+### Sign
 
 - **-1** powered by `0` = **1** ==> `Positive`
 - **-1** powered by `1` = **-1** ==> `Negative`
 
 Sign: `0`
 
-### 2. Mantissa
+### Mantissa
 
 Or fraction.
 
@@ -139,7 +139,7 @@ Left over 14 bits will be filled with 0s.
 
 Fraction: `00000100100000000000000`
 
-### 3. Exponent
+### Exponent
 
 ```math
 Exponent = Bias + Real Exponent

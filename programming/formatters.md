@@ -6,7 +6,7 @@ My formatter style:
 - `4-space` indentation width.
 - Prefer `single quotes` when supported.
 
-## Table of Contents
+## Table of contents
 
 - [Editorconfig](#editorconfig)
 - [Lua](#lua)
@@ -48,7 +48,7 @@ indent_type = "Spaces"
 quote_style = "AutoPreferSingle"
 ```
 
-### Stylua Command
+### Stylua command
 
 ```sh
 stylua .
@@ -60,7 +60,7 @@ stylua .
 
 Formatter: [shfmt](https://github.com/patrickvane/shfmt)
 
-### Shfmt Command
+### Shfmt command
 
 ```sh
 # follow .editorconfig

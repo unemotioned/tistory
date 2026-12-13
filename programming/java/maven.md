@@ -2,17 +2,17 @@
 
 How to initialize **maven** project.
 
-## Reference
+## See also
 
 - [Apache Maven in 5 Minute](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 
-## Table of Contents
+## Table of contents
 
 - [Install Maven](#install-maven)
-- [Create Project](#create-project)
+- [Create project](#create-project)
 - [Compile](#compile)
 - [Exec Maven Plugin](#exec-maven-plugin)
-  - [Terminal Command](#terminal-command)
+  - [Terminal command](#terminal-command)
 - [Package](#package)
 
 ---
@@ -39,7 +39,7 @@ mvn --version
 
 ---
 
-## Create Project
+## Create project
 
 ```sh
 mvn archetype:generate \
@@ -86,7 +86,7 @@ mvn compile
 </plugin>
 ```
 
-### Terminal Command
+### Terminal command
 
 Compile first.
 

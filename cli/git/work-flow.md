@@ -1,4 +1,4 @@
-# Work Flow
+# Workflow
 
 ---
 
@@ -17,9 +17,9 @@ Drawn with [Draw.io](https://www.drawio.com/).
 
 ---
 
-## Common Commands
+## Common commands
 
-### Update Local with Remote
+### Update local with remote
 
 ```sh
 git switch main
@@ -34,7 +34,7 @@ git rebase main
 > [!TIP]
 > Prefer `switch` instead of `checkout` now a days.
 
-### Commit and Push
+### Commit and push
 
 ```sh
 git stage -A
@@ -50,7 +50,7 @@ git rebase dev
 git push
 ```
 
-### Abort Rebase
+### Abort rebase
 
 When there is conflict abort rebase:
 

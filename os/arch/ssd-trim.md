@@ -1,4 +1,4 @@
-# SSD Trim
+# SSD trim
 
 Enable trim to keep ssd healthy.
 

@@ -5,7 +5,7 @@ How to register finger prints on Linux with
 
 ---
 
-## Install Packages
+## Install packages
 
 ```sh
 sudo pacman -S fprintd libfprint
@@ -13,7 +13,7 @@ sudo pacman -S fprintd libfprint
 
 ---
 
-## Enable Service
+## Enable service
 
 ```sh
 sudo systemctl enable --now fprintd
@@ -21,7 +21,7 @@ sudo systemctl enable --now fprintd
 
 ---
 
-## Enroll
+## Enroll fingerprint
 
 Available fingers:
 
@@ -42,7 +42,7 @@ sudo fprintd-enroll -f right-index-finger
 
 ---
 
-## Verify
+## Verify fingerprint
 
 ```sh
 sudo fprintd-verify -f right-index-finger

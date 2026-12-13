@@ -1,10 +1,10 @@
-# Markdown Lint
+# markdownlint
 
 Configure markdown linter.
 
 ---
 
-## Line Length
+## Line length
 
 Inside `.markdownlint.json` or `.markdownlint.jsonc`:
 
@@ -26,7 +26,7 @@ Inside `.markdownlint.json` or `.markdownlint.jsonc`:
 
 ---
 
-## Line Change
+## Line change
 
 Inside `.prettierrc`:
 

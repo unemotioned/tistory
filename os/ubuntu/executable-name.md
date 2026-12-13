@@ -10,7 +10,7 @@ creating symbolic links.
 ## Table of contents
 
 - [Create symlinks](#create-symlinks)
-- [Symlink vs Alias](#symlink-vs-alias)
+- [Symlink vs alias](#symlink-vs-alias)
 
 ---
 
@@ -51,7 +51,7 @@ ln -sf "$(command -v fdfind)" ~/.local/bin/fd
 
 ---
 
-## Symlink vs Alias
+## Symlink vs alias
 
 | Feature                | Symlink | Alias        |
 | ---------------------- | ------- | ------------ |

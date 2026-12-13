@@ -2,24 +2,24 @@
 
 Predecessor of [MariaDB](https://mariadb.org/).
 
-## Reference
+## See also
 
 - [mysql.com](https://www.mysql.com/)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
-- [Initial Setup](#initial-setup)
-- [Start Database](#start-database)
-- [Connect to Root](#connect-to-root)
-- [Create Database](#create-database)
-- [Create User](#create-user)
+- [Installation](#installation)
+- [Initial setup](#initial-setup)
+- [Start database](#start-database)
+- [Connect to root](#connect-to-root)
+- [Create database](#create-database)
+- [Create user](#create-user)
 - [Privilege](#privilege)
 - [Drop](#drop)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo apt install mysql-server mysql-client mysql-common
@@ -27,7 +27,7 @@ sudo apt install mysql-server mysql-client mysql-common
 
 ---
 
-## Initial Setup
+## Initial setup
 
 ```sh
 sudo mysql_secure_installation
@@ -38,7 +38,7 @@ sudo mysql_secure_installation
 
 ---
 
-## Start Database
+## Start database
 
 - Check services:
 
@@ -66,7 +66,7 @@ systemctl restart mysql
 
 ---
 
-## Connect to Root
+## Connect to root
 
 User name and password in one line.
 
@@ -79,7 +79,7 @@ mysql -u root -p<password>
 
 ---
 
-## Create Database
+## Create database
 
 ```sql
 CREATE DATABASE <db_name>;
@@ -99,7 +99,7 @@ SELECT DATABASE();
 
 ---
 
-## Create User
+## Create user
 
 ```sql
 CREATE USER '<user_name>'@'localhost' IDENTIFIED BY '<password>';
@@ -127,7 +127,7 @@ Apply changes:
 FLUSH PRIVILEGES;
 ```
 
-## Root User's PW
+## Root user's password
 
 After fresh install when there was no prompt to set root PW and now you can't
 use MySQL.

@@ -2,7 +2,7 @@
 
 Monitor changes in source code and automatically restarts your program.
 
-## Also see
+## See also
 
 - [nodemon.io](https://nodemon.io/)
 

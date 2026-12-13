@@ -1,10 +1,10 @@
-# Command Line Arguments
+# Command line arguments
 
 How to pass arguments to a Java program from command line.
 
-## Table of Contents
+## Table of contents
 
-- [Main Method Parameter](#main-method-parameter)
+- [Main method parameter](#main-method-parameter)
 - [Javac](#javac)
 - [Maven](#maven)
 - [JAR](#jar)
@@ -12,7 +12,7 @@ How to pass arguments to a Java program from command line.
 
 ---
 
-## Main Method Parameter
+## Main method parameter
 
 ```java
 public class Main {

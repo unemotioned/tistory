@@ -2,20 +2,20 @@
 
 Faster linting and formatting tool chain.
 
-## Also see
+## See also
 
 - [biomejs.dev](https://biomejs.dev/)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Init](#init)
 - [Commands](#commands)
-- [Config](#config)
+- [Configuration](#configuration)
 
 ---
 
-## Install
+## Installation
 
 ### Globally
 
@@ -23,7 +23,7 @@ Faster linting and formatting tool chain.
 npm i -g @biomejs/biome
 ```
 
-### As Dependency
+### As dependency
 
 - `-D`: `--save-dev` - exclude from production
 - `-E`: `--save-exact` - exact version instead of a range
@@ -62,7 +62,7 @@ npx @biomejs/biome check --write .
 
 ---
 
-## Config
+## Configuration
 
 [Biome Configuration](https://biomejs.dev/reference/configuration/)
 
@@ -110,10 +110,10 @@ Inside `.biome.jsonc`:
 
 ### Prettier
 
-### Eslint
+### ESLint
 
 ---
 
 <!-- TODO: finish documenting github action -->
 
-## GitHub Action
+## GitHub action

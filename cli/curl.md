@@ -2,16 +2,16 @@
 
 Transfer data from or to server using URLs.
 
-## Also see
+## See also
 
 - [Curl Man Page](https://curl.se/docs/manpage.html)
 
 ## Table of contents
 
 - [Usage](#usage)
-  - [Continue](#continue)
-  - [Execute](#execute)
-  - [No options](#no-options)
+  - [Resume download](#resume-download)
+  - [Run remote script](#run-remote-script)
+  - [Print to stdout](#print-to-stdout)
 - [Send data](#send-data)
 
 ---
@@ -33,7 +33,7 @@ curl -fsSL <URL> -o <file>
 
 - `-o (--output)`: write output to given file instead of stdout
 
-### Continue
+### Resume download
 
 ```sh
 curl -C - -O <URL>
@@ -44,7 +44,7 @@ curl -C - -O <URL>
 
 - `-O (--remote-name)`: download using same name as remote
 
-### Execute
+### Run remote script
 
 > [!NOTE]
 > Not a safe method.
@@ -55,7 +55,7 @@ curl -fsSL <URL>/install.sh | sh
 
 - `| sh`: pipe data to `sh` to run stdin as shell script
 
-### No options
+### Print to stdout
 
 Print content of file on terminal as stdout:
 

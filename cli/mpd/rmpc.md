@@ -2,25 +2,25 @@
 
 Music player client written in Rust.
 
-## Also see
+## See also
 
 - [GitHub](https://github.com/mierak/rmpc)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Usage](#usage)
   - [Start](#start)
   - [Pause](#pause)
   - [Rescane](#rescane)
 - [Keybinds](#keybinds)
-  - [Queue](#queue)
-  - [Create Playlist](#create-playlist)
-  - [Playlist Reorderl](#reorder-playlist)
+  - [Add to queue](#add-to-queue)
+  - [Create playlist](#create-playlist)
+  - [Reorder playlist](#reorder-playlist)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -Syu rmpc
@@ -63,18 +63,18 @@ rmpc rescane
 
 ## Keybinds
 
-### Queue
+### Add to queue
 
 - `a`: Add a song at cursor
 - `A`: Add whole playlist
 
-### Create Playlist
+### Create playlist
 
 1. Search song from `Search` tab
 2. `Ctrl + S, A`
 3. Create new or add to existing one
 
-### Reorder Playlist
+### Reorder playlist
 
 - Move down
 

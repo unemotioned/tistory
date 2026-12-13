@@ -1,4 +1,4 @@
-# Gnome Desktop Manager
+# GNOME Display Manager
 
 Settings for GDM environment.
 
@@ -33,7 +33,7 @@ Settings for GDM environment.
 
 ---
 
-## Korean Input
+## Korean input
 
 From `gnome-terminal`:
 
@@ -54,7 +54,7 @@ Reboot for the `hangul` option to show up.
 
 ---
 
-## Keyboard Shortcuts
+## Keyboard shortcuts
 
 In Debian/Ubuntu the Windows key is called `Super`.
 

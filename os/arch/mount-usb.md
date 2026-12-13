@@ -2,12 +2,12 @@
 
 Mount and unmount external drives from terminal.
 
-## Table of Contents
+## Table of contents
 
 - [Prerequisite](#prerequisite)
-- [Find External Drive](#find-external-drive)
-- [Create Mount Directory](#create-mount-directory)
-- [Mount](#mount)
+- [Find external drive](#find-external-drive)
+- [Create mount directory](#create-mount-directory)
+- [Mount partition](#mount-partition)
 - [Unmount](#unmount)
 
 ---
@@ -18,7 +18,7 @@ Mount and unmount external drives from terminal.
 sudo pacman -Syu linux-headers
 ```
 
-## Find External Drive
+## Find external drive
 
 List block devices:
 
@@ -39,7 +39,7 @@ sdb      # entire disk
 
 ---
 
-## Create Mount Directory
+## Create mount directory
 
 Create a directory where the drive will be mounted:
 
@@ -49,7 +49,7 @@ sudo mkdir -p /mnt/usb
 
 ---
 
-## Mount
+## Mount partition
 
 Mount the partition (most common case):
 

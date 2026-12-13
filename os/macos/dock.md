@@ -4,7 +4,7 @@ Quality of life improvements for macOS dock.
 
 ---
 
-## Popout Speed
+## Popout speed
 
 - Popout speed to 0 second delay
 - Hide animation speed to 0.1 second
@@ -16,7 +16,7 @@ defaults write com.apple.dock autohide-time-modifier -float 0.1
 killall Dock
 ```
 
-### Reset Popout Speed
+### Reset popout speed
 
 Pass default values:
 
@@ -28,7 +28,7 @@ killall Dock
 
 ---
 
-## Create Transparent Spacer
+## Create transparent spacer
 
 ```sh
 defaults write com.apple.dock persistent-apps -array-add '{"tile-type"="small-spacer-tile";}'
@@ -37,7 +37,7 @@ killall Dock
 
 ---
 
-## Reset Dock
+## Reset dock
 
 Completely reset the dock.
 

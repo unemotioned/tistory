@@ -5,19 +5,19 @@ Software level keyboard remapping program.
 > [!NOTE]
 > Version 2 syntax
 
-## Also see
+## See also
 
 - [autohotkey.com](https://www.autohotkey.com/)
 
-## Table of Contents
+## Table of contents
 
-- [Caps Lock](#caps-lock)
+- [Caps lock](#caps-lock)
 - [ESC](#esc)
-- [Run on Startup](#run-on-startup)
+- [Run on startup](#run-on-startup)
 
 ---
 
-## Caps Lock
+## Caps lock
 
 `Caps Lock` to `Esc` when tapped and `Control` when held.
 
@@ -76,7 +76,7 @@ ImmGetDefaultIMEWnd(hWnd) {
 
 ---
 
-## Run On Startup
+## Run on startup
 
 1. Open the Run dialog with `Win + R`.
 2. Enter `shell:startup`.

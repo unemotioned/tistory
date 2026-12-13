@@ -2,67 +2,67 @@
 
 Open with `Ctrl + Shift + S` on Windows.
 
-## Table of Contents
+## Table of contents
 
-- [1. Tree Indent Guides](#1-tree-indent-guides)
-- [2. Inlay Usage & Code Author](#2-inlay-usage--code-author)
-- [3. Fold One-line Methods](#3-fold-one-line-methods)
-- [4. Caret Blink](#4-caret-blink)
-- [5. Open New Tab](#5-open-new-tab)
-- [6. Scroll Pass BOF](#6-scroll-pass-bof)
-- [7. Smooth Scrolling](#7-smooth-scrolling)
-- [8. Sticky Lines](#8-sticky-lines)
-- [9. Markdown Smart Enter](#9-markdown-smart-enter)
-- [10. Completion](#10-completion)
-- [11. Light Bulb](#11-light-bulb)
-- [12. Open with Single Click](#12-open-with-single-click)
-- [13. Memory Settings](#13-memory-settings)
-- [14. Palantir Java Format](#14-palantir-java-format)
+- [Tree indent guides](#tree-indent-guides)
+- [Inlay usage & code author](#inlay-usage--code-author)
+- [Fold one-line methods](#fold-one-line-methods)
+- [Caret blink](#caret-blink)
+- [Open new tab](#open-new-tab)
+- [Scroll pass BOF](#scroll-pass-bof)
+- [Smooth scrolling](#smooth-scrolling)
+- [Sticky lines](#sticky-lines)
+- [Markdown smart enter](#markdown-smart-enter)
+- [Completion](#completion)
+- [Light bulb](#light-bulb)
+- [Open with single click](#open-with-single-click)
+- [Memory settings](#memory-settings)
+- [Palantir Java Format](#palantir-java-format)
 
 ---
 
-## 1. Tree Indent Guides
+## Tree indent guides
 
 Settings > Appearance & Behavior > **Appearance** > _Tree Views_ > enable
 `Show indent guides`
 
 ---
 
-## 2. Inlay Usage & Code Author
+## Inlay usage & code author
 
 Settings > Editor > **Inlay Hints** > _Code vision_ > disable `Usages`,
 `Code author`
 
 ---
 
-## 3. Fold One-line Methods
+## Fold one-line methods
 
 Settings > Editor > General > **Code Folding** > Fold by default: >
 _Languages_ > disable `One-line methods`
 
 ---
 
-## 4. Caret Blink
+## Caret blink
 
 Settings > Editor > General > **Appearance** > disable `Caret blinking (ms):`
 
 ---
 
-## 5. Open New Tab
+## Open new tab
 
 Settings > Editor > General > **Editor Tabs** > _Tab Order_ > enable
 `Open new tabs at the end`
 
 ---
 
-## 6. Scroll Pass BOF
+## Scroll pass BOF
 
 Settings > Editor > **General** > _Virtual Space_ > enable
 `Show virtual space at the bottom of the file`
 
 ---
 
-## 7. Smooth Scrolling
+## Smooth scrolling
 
 - `Scroll wheel`: Settings > Appearance & Behavior > Appearance > _UI Options_ >
   disable `Smooth scrolling`
@@ -71,14 +71,14 @@ Settings > Editor > **General** > _Virtual Space_ > enable
 
 ---
 
-## 8. Sticky Lines
+## Sticky lines
 
 Settings > Editor > **General** > _Sticky Lines_ > disable
 `Show sticky lines while scrolling`
 
 ---
 
-## 9. Markdown Smart Enter
+## Markdown smart enter
 
 Autocompleting list item with `dash(-)` on new line.
 
@@ -87,7 +87,7 @@ Settings > Editor > General > **Smart Keys** > Markdown > _Lists_ > disable
 
 ---
 
-## 10. Completion
+## Completion
 
 - Show suggestions even when case of letter doesn't match.
 
@@ -102,14 +102,14 @@ Settings > Editor > General > Code Completion > **Popup**
 
 ---
 
-## 11. Light Bulb
+## Light bulb
 
 Settings > Editor > General > Appearance > _Code Assistance_ > disable
 `Show intension bulb`
 
 ---
 
-## 12. Open with Single Click
+## Open with single click
 
 Project window > 3 dot > Behavior > Open Files with Single Click, Open
 Directories with Single Click
@@ -119,14 +119,14 @@ Directories with Single Click
 
 ---
 
-## 13. Memory Settings
+## Memory settings
 
 Search `Change Memory Settings` from Actions (`Ctrl + Shift + A`) and change
 `Maximum Heap Size` to larger size to make IDE faster.
 
 ---
 
-## 14. Palantir Java Format
+## Palantir Java Format
 
 1. Install the `palantir-java-format` plugin.
 2. Settings > **Other Settings** > `Enable palantir-java-format Settings`

@@ -1,19 +1,19 @@
-# Grub
+# GRUB
 
 Customize the GRUB menu to have bigger text and just the items you need.
 
-## Table of Contents
+## Table of contents
 
-- [Hide Unnecessary Items](#hide-unnecessary-items)
-- [Reorder Items](#reorder-items)
-- [Cleaner Menu](#cleaner-menu)
-- [Menu Resolution](#menu-resolution)
-- [Reboot to Last OS](#reboot-to-last-os)
-- [Update Config](#update-config)
+- [Hide unnecessary items](#hide-unnecessary-items)
+- [Reorder items](#reorder-items)
+- [Cleaner menu](#cleaner-menu)
+- [Menu resolution](#menu-resolution)
+- [Reboot to last OS](#reboot-to-last-os)
+- [Update config](#update-config)
 
 ---
 
-## Hide Unnecessary Items
+## Hide unnecessary items
 
 Location of GRUB menu entries: `/etc/grub.d/`
 
@@ -39,7 +39,7 @@ sudo chmod -x <file-name>
 
 ---
 
-## Reorder Items
+## Reorder items
 
 Change index from `30_` to `09_` to put it above `10_linux`.
 
@@ -52,7 +52,7 @@ sudo mv 30_os-prober 09_os-prober
 
 ---
 
-## Cleaner Menu
+## Cleaner menu
 
 GRUB config file: `/etc/default/grub`
 
@@ -76,7 +76,7 @@ GRUB_DISABLE_RECOVERY=true
 
 ---
 
-## Menu Resolution
+## Menu resolution
 
 From the GRUB menu, press `c` to go into the terminal.
 
@@ -107,7 +107,7 @@ GRUB_GFXMODE=640x480
 
 ---
 
-## Reboot to Last OS
+## Reboot to last OS
 
 Automatically have the last boot method selected on the GRUB menu.
 
@@ -121,7 +121,7 @@ GRUB_SAVEDEFAULT=true
 
 ---
 
-## Update Config
+## Update config
 
 - Arch
 

@@ -4,7 +4,7 @@ Something close to **class** in objective programming.
 
 ---
 
-## Basic
+## Declaration
 
 - Don't forget the semi-colon at the end of declaration
 - Variable not initialized will automatically be assigned with value of `0`

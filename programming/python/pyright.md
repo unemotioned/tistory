@@ -3,7 +3,7 @@
 Fix import autocompletion by the LSP not getting the correct path when the
 `.git` directory and the actual project root do not match.
 
-## Reference
+## See also
 
 - [pyright configuration](https://github.com/microsoft/pyright/blob/main/docs/configuration.md)
 

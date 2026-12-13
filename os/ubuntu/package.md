@@ -4,7 +4,7 @@ Packages to install for general Ubuntu usage.
 
 ---
 
-## Recommended Packages
+## Recommended packages
 
 - `build-essential`: tools and libs for building software from source
 - `curl`: data transfer by URL
@@ -21,7 +21,7 @@ sudo apt install build-essential curl git git-delta tree eza zoxide
 
 ---
 
-## Deb Packages
+## Deb packages
 
 - [Google Chrome](https://www.google.com/chrome/)
 - [Visual Studio Code](https://code.visualstudio.com/thank-you?dv=linux64_deb)

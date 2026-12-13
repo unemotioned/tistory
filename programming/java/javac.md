@@ -1,4 +1,4 @@
-# Java Compiler
+# Java compiler
 
 Compile and run without build tools.
 
@@ -24,7 +24,7 @@ javac -d out $(find src -name "*.java")
 java -cp out src.main.java.com.unemotioned.englishtest.App
 ```
 
-### One Liner
+### One liner
 
 ```sh
 javac -d out $(find src -name "*.java") && java -cp out src.main.java.com.unemotioned.englishtest.App

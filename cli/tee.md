@@ -2,13 +2,13 @@
 
 Copies standard input to standard output.
 
-## Reference
+## See also
 
 - [10 Linux Tricks I WISH I Knew Snooner](https://www.youtube.com/watch?v=JjnICN3yW4E)
 
 ---
 
-## The Problem
+## Permission denied
 
 Not being able to write to root files even with `sudo`.
 
@@ -20,7 +20,7 @@ sudo echo "10.0.0.5 db" >> /etc/hosts
 
 ---
 
-## Usage
+## Write to root file
 
 ```sh
 echo "10.0.0.5 db" | sudo tee -a /etc/hosts

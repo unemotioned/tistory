@@ -2,26 +2,26 @@
 
 Find and fix problems in your JavaScript code.
 
-## Also see
+## See also
 
 - [eslint.org](https://eslint.org/)
 - [ESLint Quickstart - find errors automatically - freeCodeCamp.org](https://www.youtube.com/watch?v=qhuFviJn-es&t=2s)
 - [How to Setup ESLint in 2026! (Beginner's Guide) - The Common Coder](https://www.youtube.com/watch?v=eieTlMwCwWU)
 
-## Table of Contents
+## Table of contents
 
-- [Create Project](#create-project)
-- [Install](#install)
+- [Create project](#create-project)
+- [Installation](#installation)
 - [Initialize](#initialize)
 - [Lint it](#lint-it)
-- [Configure Rules](#configure-rules)
-  - [No Unused Vars](#no-unused-vars)
-  - [Arrow Body Function](#arrow-body-function)
+- [Configure rules](#configure-rules)
+  - [No unused variables](#no-unused-variables)
+  - [Arrow body function](#arrow-body-function)
   - [jQuery](#jquery)
 
 ---
 
-## Create Project
+## Create project
 
 Initialize a new Node project:
 
@@ -31,7 +31,7 @@ cd node-project
 npm init # or with -y flag
 ```
 
-## Install
+## Installation
 
 ```sh
 npm install --save-dev eslint
@@ -59,7 +59,7 @@ npm init @eslint/config@latest
 npx eslint
 ```
 
-### Lint Script
+### Lint script
 
 Inside `package.json`, add `lint` inside the `scripts` block:
 
@@ -79,13 +79,13 @@ npm run lint
 
 ---
 
-## Configure Rules
+## Configure rules
 
 Inside `eslint.config.mjs` after the `files {}` block inside `defineConfig([])`:
 
 [no-unused-vars options](https://eslint.org/docs/latest/rules/no-unused-vars#options)
 
-### No Unused Vars
+### No unused variables
 
 [configure rules](https://eslint.org/docs/latest/use/configure/rules)
 
@@ -103,7 +103,7 @@ Inside `eslint.config.mjs` after the `files {}` block inside `defineConfig([])`:
 ]
 ```
 
-### Arrow Body Function
+### Arrow body function
 
 Can be fixed with the `--fix` flag:
 

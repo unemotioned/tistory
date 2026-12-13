@@ -1,10 +1,10 @@
-# Key Repeat Speed
+# Key repeat speed
 
 Key `repeat` and `delay` times shorter than can be set from `Settings`.
 
 ---
 
-## Commands
+## Set repeat speed
 
 ```sh
 # Set delay before repeat starts (lower = faster)
@@ -19,7 +19,7 @@ defaults write -g KeyRepeat -int 1
 
 ---
 
-## Check Current Values
+## Check current values
 
 ```sh
 defaults read -g InitialKeyRepeat
@@ -29,7 +29,7 @@ defaults read -g KeyRepeat
 
 ---
 
-## Revert to Defaults
+## Revert to defaults
 
 ```sh
 defaults delete -g InitialKeyRepeat
@@ -38,7 +38,7 @@ defaults delete -g KeyRepeat
 
 ---
 
-## Values
+## Value reference
 
 ### InitialKeyRepeat
 

@@ -1,4 +1,4 @@
-# GTK Theme
+# GTK theme
 
 Apply a GTK theme to applications such as `Nautilus` on Hyprland.
 
@@ -14,13 +14,13 @@ yay -S catppuccin-gtk-theme-mocha
 
 ## Configuration
 
-### Find Name
+### Find name
 
 ```sh
 ls /usr/share/themes | grep -i catppuccin
 ```
 
-### Set Theme
+### Set theme
 
 Inside `~/.config/hypr/hyprland.conf`:
 
@@ -30,7 +30,7 @@ env = GTK_THEME, catppuccin-mocha-pink-standard+default
 
 ---
 
-## Unset
+## Reset theme
 
 To revert to the default theme (`Adwaita`):
 

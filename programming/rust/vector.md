@@ -2,13 +2,13 @@
 
 If number of elements is fixed at compiled time then consider using array.
 
-## Table of Contents
+## Table of contents
 
 - [Initialize](#initialize)
 - [Append](#append)
 - [Access](#access)
 - [Iterate](#iterate)
-- [Array to Vec](#array-to-vec)
+- [Array to vec](#array-to-vec)
 
 ---
 
@@ -76,7 +76,7 @@ for i in &mut v {
 
 ---
 
-## Array to Vec
+## Array to vec
 
 ```rust
 let arr = [1, 2, 3];

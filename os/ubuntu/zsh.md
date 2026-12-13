@@ -18,7 +18,7 @@ chsh -s $(which zsh)
 
 ---
 
-## Install Oh My ZSH
+## Install Oh My Zsh
 
 [OMZ](https://ohmyz.sh/): ZSH framework
 
@@ -28,7 +28,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 ---
 
-## Install Plugins
+## Install plugins
 
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k): prompt theme
 

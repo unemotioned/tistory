@@ -2,16 +2,16 @@
 
 A modern application launcher for Wayland.
 
-## References
+## See also
 
 - [GitHub](https://github.com/abenz1267/walker)
 - [Official Website](https://walkerlauncher.com/)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
   - [Providers](#providers)
-  - [Restart](#restart)
+  - [Restart elephant](#restart-elephant)
 - [Autostart](#autostart)
 - [Launch](#launch)
   - [Module](#module)
@@ -20,7 +20,7 @@ A modern application launcher for Wayland.
 
 ---
 
-## Install
+## Installation
 
 Launcher itself:
 
@@ -44,7 +44,7 @@ yay -S \
     elephant-websearch
 ```
 
-### Restart
+### Restart elephant
 
 Restart `elephant` after installing providers
 

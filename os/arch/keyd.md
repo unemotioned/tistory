@@ -5,7 +5,7 @@ Remap laptop's builtin keyboard and trackball's buttons with
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -S keyd
@@ -74,7 +74,7 @@ mouse1 = rightmouse
 
 ---
 
-## Reload
+## Reload keyd
 
 ```sh
 sudo keyd reload

@@ -2,14 +2,14 @@
 
 Git TUI wrapper.
 
-## Reference
+## See also
 
 - [github - debian and ubuntu](https://github.com/jesseduffield/lazygit?tab=readme-ov-file#debian-and-ubuntu)
 - [github - config](https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md)
 
 ---
 
-## Install
+## Installation
 
 ```bash
 LAZYGIT_VERSION=$(curl -s "https://api.github.com/repos/jesseduffield/lazygit/releases/latest" | \grep -Po '"tag_name": *"v\K[^"]*')
@@ -26,7 +26,7 @@ rm ~/lazygit ~/lazygit.tar.gz
 
 ---
 
-## Update
+## Reinstall
 
 Remove `lazygit` at `/usr/local/bin` and run the install scripts again.
 

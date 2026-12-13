@@ -1,10 +1,10 @@
-# PowerShell Execution Policy
+# PowerShell execution policy
 
 Fix the `npm` command not working on **Windows PowerShell**.
 
 ---
 
-## Check Current Policy
+## Check current policy
 
 Open `PowerShell` or `cmd` with **Admin Privilege**.
 
@@ -14,7 +14,7 @@ Get-ExecutionPolicy
 
 Output would be `Restricted`.
 
-## Allow for Current User
+## Allow for current user
 
 ```sh
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
@@ -22,7 +22,7 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 
 Enter `Y`.
 
-## Check Functionality
+## Check functionality
 
 Now `npm` commands should work.
 

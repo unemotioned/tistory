@@ -1,4 +1,4 @@
-# Macro as Assert
+# Macro as assert
 
 Assert macro to tell assertion has failed from where(file, line) and under what
 condition.

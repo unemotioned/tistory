@@ -9,13 +9,13 @@ How to remove and recover the `recovery partition`.
 
 ## Table of contents
 
-- [Preparation](#preparation)
+- [Prepare disk](#prepare-disk)
 - [Delete](#delete)
 - [Recover](#recover)
 
 ---
 
-## Preparation
+## Prepare disk
 
 Open `cmd` with admin privilege:
 

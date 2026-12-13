@@ -2,7 +2,7 @@
 
 Some Windows settings.
 
-## Table of Contents
+## Table of contents
 
 - [Bluetooth 및 시스템](#bluetooth-및-시스템)
 - [시스템](#시스템)

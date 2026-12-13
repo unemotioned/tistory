@@ -2,12 +2,12 @@
 
 Complex rules `Karabiner-elements`.
 
-## Table of Contents
+## Table of contents
 
 - [Caps Lock](#caps-lock)
-- [ESC to Caps](#esc-to-caps)
+- [Esc to Caps](#esc-to-caps)
 - [Right Command](#right-command)
-- [Media Control](#media-control)
+- [Media control](#media-control)
 
 ---
 
@@ -45,7 +45,7 @@ Complex rules `Karabiner-elements`.
 
 ---
 
-## ESC to Caps
+## Esc to Caps
 
 ```json
 {
@@ -98,7 +98,7 @@ cool.
 
 ---
 
-## Media Control
+## Media control
 
 - `fn + space`: play / pause
 - `fn + left`: prev

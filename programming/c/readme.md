@@ -1,14 +1,14 @@
-# C Programming Language
+# C programming language
 
 Let's go low level.
 
-## Reference
+## See also
 
 [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/split/index.html)
 
 ---
 
-## Documentations
+## Documentation
 
 - [GCC](./gcc.md)
 - [Clangd](./clangd.md)
@@ -32,7 +32,7 @@ Let's go low level.
 
 ---
 
-## Questions
+## Topics to document
 
 - type conversion
 

@@ -1,22 +1,22 @@
 # QMK
 
-## Reference
+## See also
 
 - [Setting Up Your QMK Environment](https://docs.qmk.fm/newbs_getting_started)
 
-## Table of Contents
+## Table of contents
 
-- [1. Install](#1-install)
-- [2. Setup](#2-setup)
-- [3. Find Keyboard](#3-find-keyboard)
-- [4. Create Keymap](#4-create-keymap)
-- [5. Flash](#5-flash)
+- [Installation](#installation)
+- [Set up environment](#set-up-environment)
+- [Find keyboard](#find-keyboard)
+- [Create keymap](#create-keymap)
+- [Flash](#flash)
 - [Troubleshooting](#troubleshooting)
   - [MODE Sonnet](#mode-sonnet)
 
 ---
 
-## 1. Install
+## Installation
 
 ```sh
 curl -fsSL https://install.qmk.fm | sh
@@ -24,7 +24,7 @@ curl -fsSL https://install.qmk.fm | sh
 
 ---
 
-## 2. Setup
+## Set up environment
 
 ```sh
 qmk setup
@@ -32,7 +32,7 @@ qmk setup
 
 ---
 
-## 3. Find Keyboard
+## Find keyboard
 
 Example: [MODE Sonnet](https://modedesigns.com/products/sonnet)
 
@@ -44,7 +44,7 @@ qmk list-keyboards | grep -i "mode/m75h"
 
 ---
 
-## 4. Create Keymap
+## Create keymap
 
 - `mode/m75h`: Result of `list-keyboards` command.
 - `sonnet`: Name your choice. Which will the the final directory.
@@ -53,7 +53,7 @@ qmk list-keyboards | grep -i "mode/m75h"
 qmk new-keymap -kb mode/m75h -km sonnet
 ```
 
-### Keymap Directory
+### Keymap directory
 
 Save this directory at somewhere.
 
@@ -79,7 +79,7 @@ qmk compile -kb mode/m75h -km sonnet
 
 ---
 
-## 5. Flash
+## Flash
 
 Compile and flash if the keyboard is in bootloader mode.
 
@@ -96,7 +96,9 @@ qmk flash -kb mode/m75h -km sonnet
 The mode sonnet does not shows up on finder like other keyboards when reset
 button is pressed.
 
-#### [VIA](https://www.usevia.app/)
+#### VIA
+
+See [VIA](https://www.usevia.app/) for more information.
 
 Enable QMK for VIA so you can use both QMK and VIA for mapping the keyboard.
 
@@ -107,7 +109,9 @@ VIA_ENABLE = yes
 1. Map a `Reset` key to the layout.
 2. Compile the keymap into a `.bin` file at `~/qmk_firmware`.
 
-#### [QMK Toolbox](https://qmk.fm/toolbox)
+#### QMK Toolbox
+
+See [QMK Toolbox](https://qmk.fm/toolbox) for more information.
 
 1. Select the compiled `.bin` file at `~/qmk_firmware`.
 2. Select `ATmega32U2` for the `Sonnet`.

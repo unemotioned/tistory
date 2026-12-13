@@ -2,25 +2,25 @@
 
 Refactoring without plugins.
 
-## Reference
+## See also
 
 [3 Levels of Vim Refactoring - typecraft](https://www.youtube.com/watch?v=oQB8lYUZtrY)
 
 ---
 
-## 1. Find RegEx from File Types
+## Find RegEx from file types
 
 ```sh
 :vimgrep /kr.or.iei/ `find . -type f`
 ```
 
-## 2. Open Quick-fix List
+## Open quick-fix list
 
 ```sh
 :copen
 ```
 
-## 3. Edit Quick-fix List with Substitute
+## Edit quick-fix list with substitute
 
 ```sh
 :cdo %s/kr.or.iei/com.unemotioned/gc

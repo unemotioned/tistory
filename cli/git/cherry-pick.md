@@ -1,4 +1,4 @@
-# Cherry Pick
+# Cherry-pick
 
 Apply a past commit's changes again.
 

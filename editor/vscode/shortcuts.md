@@ -5,7 +5,7 @@ Followings are
 
 ---
 
-## Open
+## File and folder
 
 | Shortcut    | Action               |
 | ----------- | -------------------- |
@@ -62,7 +62,7 @@ Followings are
 | Alt + Left Click      | `Insert cursor`             |
 | Ctrl + Alt + Up/Down  | `Insert cursor above/below` |
 
-## LSP Action
+## LSP action
 
 | Shortcut          | Action                 |
 | ----------------- | ---------------------- |
@@ -86,7 +86,7 @@ Followings are
 
 ---
 
-## See Also
+## See also
 
 - [macOS shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
 - [Linux shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)

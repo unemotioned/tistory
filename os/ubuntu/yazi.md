@@ -25,7 +25,7 @@ sudo apt install 7zip fd-find ffmpeg fzf jq poppler-utils ripgrep zoxide
 
 ---
 
-## Install
+## Installation
 
 ```sh
 curl -fsSL https://yazi-rs.github.io/builds/yazi-keyring.gpg | sudo tee /usr/share/keyrings/yazi-keyring.gpg >/dev/null

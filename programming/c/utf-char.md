@@ -1,17 +1,17 @@
-# UTF-8 Character
+# UTF-8 character
 
 Not every Korean characters are 3 bytes long.
 
-## Table of Contents
+## Table of contents
 
-- [Basic](#basic)
-- [Wide Char](#wide-char)
-- [Edit](#edit)
+- [Narrow char](#narrow-char)
+- [Wide char](#wide-char)
+- [Edit wide char](#edit-wide-char)
 - [Troubleshooting](#troubleshooting)
 
 ---
 
-## Basic
+## Narrow char
 
 Using normal `char` type.
 
@@ -42,7 +42,7 @@ Character too large for enclosing character literal type
 
 ---
 
-## Wide Char
+## Wide char
 
 ```c
 #include <locale.h>
@@ -78,7 +78,7 @@ int main() {
 
 ---
 
-## Edit
+## Edit wide char
 
 Convert normal input of bytes into wide char string and edit them.
 

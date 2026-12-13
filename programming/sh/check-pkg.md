@@ -1,4 +1,4 @@
-# Check Package
+# Check package
 
 ```sh
 if ! command -Qi nvim &>/dev/null; then

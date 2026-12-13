@@ -9,9 +9,9 @@ BASH uses same keybindings EMACS since their both GNU programs.
 ## Table of contents
 
 - [Navigation](#navigation)
-- [Edit](#edit)
+- [Editing](#editing)
 - [History](#history)
-- [Job Control](#job-control)
+- [Job control](#job-control)
 
 ---
 
@@ -31,7 +31,7 @@ BASH uses same keybindings EMACS since their both GNU programs.
 
 ---
 
-## Edit
+## Editing
 
 | Key        | Action                                 |
 | ---------- | -------------------------------------- |
@@ -62,7 +62,7 @@ sudo !! # expands to `sudo nvim /etc`
 
 ---
 
-## Job Control
+## Job control
 
 | Key        | Action                                                 |
 | ---------- | ------------------------------------------------------ |

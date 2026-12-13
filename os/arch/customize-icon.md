@@ -1,11 +1,11 @@
-# Customize Icon
+# Customize icon
 
 Customize application's icon by override system-wide desktop entries with
 user-specific desktop entries.
 
 ---
 
-## Copy Desktop Entry
+## Copy desktop entry
 
 ```sh
 # create local applications directory
@@ -17,7 +17,7 @@ cp /usr/share/applications/kitty.desktop ~/.local/share/applications
 
 ---
 
-## Edit Icon Path
+## Edit icon path
 
 Inside the copied desktop file, replace the value of `Icon` to point to your
 custom icon's path.
@@ -40,7 +40,7 @@ Icon=/home/unemotioned/.icons/kitty-icon.png
 
 ---
 
-## Update Desktop Database
+## Update desktop database
 
 ```sh
 update-desktop-database ~/.local/share/applications

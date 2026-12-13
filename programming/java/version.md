@@ -2,7 +2,7 @@
 
 Change Java version when there is multiple JDKs installed.
 
-## Table of Contents
+## Table of contents
 
 - [macOS](#macos)
 - [Arch](#arch)

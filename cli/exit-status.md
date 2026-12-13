@@ -1,4 +1,4 @@
-# Exit Status
+# Exit status
 
 Exit status of most recent command.
 

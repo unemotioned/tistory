@@ -8,7 +8,7 @@ sudo chmod 644 /usr/share/keyrings/wezterm-fury.gpg
 
 ---
 
-## Numbers
+## Numeric values
 
 | Permission | Value |
 | ---------- | ----- |
@@ -21,7 +21,7 @@ sudo chmod 644 /usr/share/keyrings/wezterm-fury.gpg
 
 ---
 
-## By Digits
+## Digit positions
 
 | Digit | Applies to |
 | ----- | ---------- |
@@ -35,7 +35,7 @@ sudo chmod 644 /usr/share/keyrings/wezterm-fury.gpg
 
 ---
 
-## Check Privileges
+## Check privileges
 
 Do `ls -l` to see permission for each file:
 
@@ -49,7 +49,7 @@ Do `ls -l` to see permission for each file:
 -rwx-rw-rw-
 ```
 
-### First Character
+### File type
 
 The very first character indicates the file type.
 

@@ -4,13 +4,13 @@
 :g/<pattern>/<cmd>
 ```
 
-## Print
+## Print matching lines
 
 `p` at cmd, or nothing, will print by default.
 
 ---
 
-## Delete
+## Delete matching lines
 
 Delete every line with a matching pattern:
 
@@ -23,7 +23,7 @@ Delete every line with a matching pattern:
 
 ---
 
-## Normal
+## Run normal commands
 
 You can use the `normal` command with `global`:
 
@@ -35,7 +35,7 @@ You can use the `normal` command with `global`:
 
 ---
 
-## Reverse
+## Delete non-matching lines
 
 Delete every line that does not contain the string `vim`:
 

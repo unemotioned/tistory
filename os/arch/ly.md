@@ -2,13 +2,13 @@
 
 Minimal display manager.
 
-## Reference
+## See also
 
 - [GitHub](https://github.com/fairyglade/ly)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -S ly

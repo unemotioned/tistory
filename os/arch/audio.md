@@ -4,7 +4,7 @@ Setup [PipeWire](https://pipewire.org/) audio stack.
 
 ---
 
-## Install
+## Installation
 
 - `pipewire-audio`: PipeWire audio stack
   - `pipewire`: core audio server
@@ -19,7 +19,7 @@ sudo pacman -S pipewire-audio pavucontrol bolt
 
 ---
 
-## Enable Services
+## Enable services
 
 ```sh
 systemctl --user enable --now pipewire pipewire-pulse wireplumber

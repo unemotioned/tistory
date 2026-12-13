@@ -6,7 +6,7 @@ getting input from user via terminal
 use std::io::{self, Write};
 ```
 
-## Table of Contents
+## Table of contents
 
 - [String](#string)
 - [Integer](#integer)
@@ -65,7 +65,7 @@ fn get_int() {
 }
 ```
 
-### Multiple Integers
+### Multiple integers
 
 ```rust
 fn get_multi_ints() {

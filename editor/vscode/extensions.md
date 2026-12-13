@@ -66,7 +66,7 @@ Node package related auto completions
 
 [vscodethemes.com](https://vscodethemes.com/)
 
-### My Recommendations
+### My recommendations
 
 - Catppuccin
 - Github

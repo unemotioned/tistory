@@ -9,7 +9,7 @@ Configure advanced settings.
 - [Disable fullscreen notification](#disable-fullscreen-notification)
 - [Disable menubar](#disable-menubar)
 - [Set to default](#set-to-default)
-- [Also read](#also-read)
+- [See also](#see-also)
 
 ---
 
@@ -75,6 +75,6 @@ xdg-settings set default-web-browser firefox.desktop
 
 ---
 
-## Also read
+## See also
 
 [betterfox.md](./betterfox.md)

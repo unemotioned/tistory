@@ -1,4 +1,4 @@
-# GPGME Error
+# GPGME error
 
 Pacman could not find or process valid GPG because of the following possible
 reasons:
@@ -21,20 +21,20 @@ error: GPGME error: No data
 
 ---
 
-## 1. Back-up Mirrorlist
+## Back-up mirrorlist
 
 ```sh
 sudo mv /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.bak
 ```
 
-## 2. Remove Stored Secrets
+## Remove stored secrets
 
 ```sh
 sudo rm -rf /etc/pacman.d/gnupg
 sudo rm -R /var/lib/pacman/sync
 ```
 
-## 3. Re-generate Keys
+## Re-generate keys
 
 Initialize and re-generate the trust roots:
 
@@ -43,7 +43,7 @@ sudo pacman-key --init
 sudo pacman-key --populate
 ```
 
-## 4. Update Pacman
+## Update Pacman
 
 ```sh
 sudo pacman -Syyu

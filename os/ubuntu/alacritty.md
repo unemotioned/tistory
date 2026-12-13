@@ -9,7 +9,7 @@ A fast, cross-platform, [OpenGL](https://www.opengl.org/) terminal emulator.
 
 ---
 
-## Install
+## Installation
 
 Install latest version by adding PPA (Personal Package Archive).
 

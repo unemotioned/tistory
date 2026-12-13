@@ -7,7 +7,7 @@ import java.io.FileReader;
 
 ---
 
-## Read File
+## Read file
 
 ```java
 public void readFile(String fileName) {

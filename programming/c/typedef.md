@@ -2,13 +2,13 @@
 
 Creating your own types.
 
-## Reference
+## See also
 
 [how to start programming c - Magicalbat](https://www.youtube.com/watch?v=4-0GTazM5rY&t)
 
 ---
 
-## Example
+## Fixed-width types
 
 To have guaranteed size on different platforms.
 

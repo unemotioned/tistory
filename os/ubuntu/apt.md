@@ -1,18 +1,18 @@
-# Advanced Package Tool
+# Advanced package tool
 
 Package manager for debian based linux distributions.
 
-## Table of Contents
+## Table of contents
 
-- [General Usage](#general-usage)
-  - [Flags](#flags)
+- [Basic commands](#basic-commands)
+  - [Options](#options)
 - [Cleanup](#cleanup)
-- [Pin Version](#pin-version)
-- [Fix Package](#fix-package)
+- [Pin version](#pin-version)
+- [Fix package](#fix-package)
 
 ---
 
-## General Usage
+## Basic commands
 
 - Update local package index:
 
@@ -60,7 +60,7 @@ sudo apt purge <pkg-name>
 > [!TIP]
 > You can pass multiple arguments to commands such as `install` and `remove`.
 
-### Flags
+### Options
 
 - `--yes` / `-y`: automatic yes to prompts
 - `--quiet` / `-q`: quieter output
@@ -85,7 +85,7 @@ sudo apt clean
 
 ---
 
-## Pin Version
+## Pin version
 
 Keep package from being upgraded.
 
@@ -107,7 +107,7 @@ apt-mark showhold
 
 ---
 
-## Fix Package
+## Fix package
 
 ```sh
 # fix broken dependencies

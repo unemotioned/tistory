@@ -1,28 +1,28 @@
-# TMUX
+# tmux
 
 Terminal Multiplexer.
 
-## Also see
+## See also
 
 - [GitHub](https://github.com/tmux/tmux)
 
-## Table of Contents
+## Table of contents
 
-- [Install with Package Manager](#install-with-package-manager)
+- [Install with package manager](#install-with-package-manager)
   - [macOS](#macos)
   - [Arch Linux](#arch-linux)
   - [Ubuntu](#ubuntu)
 - [TPM](#tpm)
-- [Local Build](#local-build)
-  - [1. Prerequisite](#1-prerequisite)
-  - [2. Download](#2-download)
-  - [3. Unzip Archive](#3-unzip-archive)
-  - [4. Install](#4-install)
+- [Local build](#local-build)
+  - [Prerequisite](#prerequisite)
+  - [Download](#download)
+  - [Unzip archive](#unzip-archive)
+  - [Install](#install)
   - [Uninstall](#uninstall)
 
 ---
 
-## Install with Package Manager
+## Install with package manager
 
 ### macOS
 
@@ -58,7 +58,7 @@ sudo apt install tmux
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-### Usage
+### Plugin configuration
 
 Add following lines inside `~/.tmux.conf`:
 
@@ -71,7 +71,7 @@ set -g @plugin 'tmux-plugins/tpm'
 run -b '~/.tmux/plugins/tpm/tpm'
 ```
 
-### Keybinds
+### TPM keybinds
 
 Inside tmux session:
 
@@ -80,21 +80,21 @@ Inside tmux session:
 
 ---
 
-## Local Build
+## Local build
 
 Build `tmux` locally from an archive file.
 
-### 1. Prerequisite
+### Prerequisite
 
 ```sh
 brew install pkgconf libevent ncurses autoconf
 ```
 
-### 2. Download
+### Download
 
 Download `tar.gz` from [github release](https://github.com/tmux/tmux/releases).
 
-### 3. Unzip Archive
+### Unzip archive
 
 Go to directory where the `tmux-x.x.tar.gz` is at unzip and move into it.
 
@@ -107,7 +107,7 @@ tar -zxf tmux-3.6b.tar.gz
 cd tmux-3.6b
 ```
 
-### 4. Install
+### Install
 
 ```sh
 ./configure CPPFLAGS="-I/opt/homebrew/include" LDFLAGS="-L/opt/homebrew/lib" --enable-utf8proc

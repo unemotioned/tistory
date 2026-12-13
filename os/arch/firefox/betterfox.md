@@ -2,14 +2,14 @@
 
 `about:config` tweaks to enhance _Firefox_ without using third-party codes.
 
-## References
+## See also
 
 - [Betterfox](https://github.com/yokoffing/Betterfox)
 - [tony](https://www.youtube.com/watch?v=w2WhisIOxiE&t=377s)
 
 ---
 
-## 1. Download user.js
+## Download user.js
 
 Download `user.js` from the repository.
 
@@ -19,7 +19,7 @@ wget https://github.com/yokoffing/Betterfox/blob/main/user.js
 
 ---
 
-## 2. Get profile directory
+## Get profile directory
 
 From firefox url open:
 
@@ -31,7 +31,7 @@ Copy path of `Profile Directory`.
 
 ---
 
-## 3. Move user.js to profile directory
+## Move user.js to profile directory
 
 Move downloaded `user.js` file to profile directory:
 

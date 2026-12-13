@@ -1,4 +1,4 @@
-# Script Path
+# Script path
 
 1. get parent directory of script file
 2. move into it

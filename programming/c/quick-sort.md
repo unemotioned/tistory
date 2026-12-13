@@ -1,4 +1,4 @@
-# Quick Sort
+# Quick sort
 
 How to write compare function for `qsort()`.
 
@@ -28,7 +28,7 @@ Arguments in order:
 
 ---
 
-## Compare Function
+## Compare function
 
 ```c
 int compare(const void *a, const void *b) {

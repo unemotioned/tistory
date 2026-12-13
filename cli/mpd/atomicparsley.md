@@ -1,14 +1,14 @@
-# Atomicparley
+# AtomicParsley
 
 How to setup album art for **M4A file**(apple music).
 
-## Also see
+## See also
 
 - [GitHub](https://github.com/wez/atomicparsley)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -Syu atomicparsley

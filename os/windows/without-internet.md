@@ -1,4 +1,4 @@
-# Without Internet
+# Without internet
 
 How to bypass internet connection when installing windows.
 

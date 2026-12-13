@@ -1,8 +1,8 @@
-# Method Reference
+# Method reference
 
 Passing a reference of a method without invoking it.
 
-## Reference
+## See also
 
 [Geeks for Geeks - Java Method Reference](https://www.geeksforgeeks.org/java/java-method-references/)
 

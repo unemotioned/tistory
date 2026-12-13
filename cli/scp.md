@@ -4,7 +4,7 @@ Move file / directory between local and SSH machine.
 
 ---
 
-## File
+## Copy file
 
 From local to remote machine.
 
@@ -20,7 +20,7 @@ scp ~/myfolder/myfile user@ip_addr:/path/to/destination/filename
 
 ---
 
-## Directory
+## Copy directory
 
 Copy directory with the `recursive` flag.
 
@@ -30,7 +30,7 @@ scp -r ~/myfolder user@ip_addr:/path/to/destination/
 
 ---
 
-## Remote to Local
+## Copy from remote
 
 Just flip the source and destination.
 

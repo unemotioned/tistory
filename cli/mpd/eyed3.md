@@ -2,19 +2,19 @@
 
 Editing `ID3` metadata of MP3 file.
 
-## Reference
+## See also
 
-[readthedoc - eyed3](https://eyed3.readthedocs.io/)
+- [readthedoc - eyed3](https://eyed3.readthedocs.io/)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Metadata](#metadata)
-- [Album Art](#album-art)
+- [Album art](#album-art)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 yay -Syu python-eyed3
@@ -38,7 +38,7 @@ Now you can search from `rmpc` with tags.
 
 ---
 
-## Album Art
+## Album art
 
 Download a album art first.
 

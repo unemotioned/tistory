@@ -4,7 +4,7 @@ Python linter remote control
 
 ---
 
-## Suppress Warnings
+## Suppress warnings
 
 Inside `.pylintrc`:
 

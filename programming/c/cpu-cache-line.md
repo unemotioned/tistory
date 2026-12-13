@@ -1,4 +1,4 @@
-# CPU Cache Line
+# CPU cache line
 
 Cache Line:
 
@@ -8,13 +8,13 @@ Cache Line:
 Order member of struct from large data types to small to minimize padding when
 CPU reads from RAM.
 
-## Reference
+## See also
 
 [C Struct Alignment and Padding](https://www.w3schools.com/c/c_structs_padding.php)
 
 ---
 
-## Data Layout Optimization
+## Data layout optimization
 
 **Struct Padding**:
 

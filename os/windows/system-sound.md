@@ -1,4 +1,4 @@
-# System Sound
+# System sound
 
 Turn off annoying alert sound.
 

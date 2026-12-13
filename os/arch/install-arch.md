@@ -14,8 +14,8 @@ How to install Arch linux.
 - [Network](#network)
 - [NTP](#ntp)
 - [Partition](#partition)
-- [Format](#format)
-- [Mount](#mount)
+- [Format partitions](#format-partitions)
+- [Mount partitions](#mount-partitions)
 - [Sort mirrors](#sort-mirrors)
 - [Pacstrap](#pacstrap)
   - [Nvidia graphics card](#nvidia-graphics-card)
@@ -31,7 +31,7 @@ How to install Arch linux.
   - [User to superuser](#user-to-superuser)
 - [Bootloader](#bootloader)
   - [Install GRUB](#install-grub)
-  - [OS Prober](#os-prober)
+  - [os-prober](#os-prober)
   - [Generate GRUB config](#generate-grub-config)
 - [Install window manager](#install-window-manager)
   - [Install i3](#install-i3)
@@ -149,7 +149,7 @@ cfdisk /dev/nvme0n1
 
 ---
 
-## Format
+## Format partitions
 
 ```sh
 # root
@@ -164,7 +164,7 @@ mkswap /dev/nvme0n1p2
 
 ---
 
-## Mount
+## Mount partitions
 
 > [!IMPORTANT]
 > Mount **Root** before **EFI**, so it won't get shadowed by **EFI** partition.
@@ -478,7 +478,7 @@ For **_Legacy Boot_** system:
 grub-install --target=i386-pc /dev/sda
 ```
 
-### OS Prober
+### os-prober
 
 To add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
 

@@ -2,7 +2,7 @@
 
 `Arch User Repository` helper.
 
-## Reference
+## See also
 
 - [How to install and use yay: The best AUR Helper for Arch Linux - DenshiVideo](https://www.youtube.com/watch?v=NzNuFN9hqjI)
 
@@ -16,7 +16,7 @@ sudo pacman -S git
 
 ---
 
-## Install
+## Installation
 
 ```sh
 git clone https://aur.archlinux.org/yay.git
@@ -29,7 +29,7 @@ makepkg -si
 
 ---
 
-## Check
+## Upgrade
 
 Also updates `yay` itself and upgrades other packages.
 
@@ -39,12 +39,12 @@ yay
 
 ---
 
-### Clean Build
+### Clean build
 
 Delete old build files rebuild from scratch. Prevents issues by leftover files
 or outdated libraries.
 
-### Diffs to Show
+### Diffs to show
 
 Show changes in `PKGBUILD` before building AUR packages. For `security` and
 `transparency`.

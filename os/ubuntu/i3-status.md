@@ -1,10 +1,10 @@
-# i3 Status
+# i3status
 
 Default status bar for i3wm.
 
 ---
 
-## Config File
+## Configuration file
 
 Copy the default config to `~/.config/i3status`:
 
@@ -28,7 +28,7 @@ bar {
 
 ---
 
-## Alternatives
+## Alternative status bars
 
 - [i3status-rs](https://github.com/greshake/i3status-rust)
 - [i3blocks](https://github.com/vivien/i3blocks)

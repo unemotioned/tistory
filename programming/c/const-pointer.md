@@ -1,4 +1,4 @@
-# Constant and Pointer
+# Constant and pointer
 
 > _If you change how constantly the constants change constantly then why change
 > anything?_
@@ -13,21 +13,21 @@
 
 ---
 
-## Reference
+## See also
 
 [Constant Pointer VS. Pointer To A Constant](https://www.youtube.com/watch?v=egvGq3WSF9Y)
 
-## Table of Contents
+## Table of contents
 
-- [Const Pointer](#const-pointer)
-- [Pointer to Const](#pointer-to-const)
-- [Const Pointer to Const](#const-pointer-to-const)
-  - [Correct Way](#correct-way)
+- [Const pointer](#const-pointer)
+- [Pointer to const](#pointer-to-const)
+- [Const pointer to const](#const-pointer-to-const)
+  - [Correct way](#correct-way)
 - [Summary](#summary)
 
 ---
 
-## Const Pointer
+## Const pointer
 
 pointer is constant
 
@@ -47,7 +47,7 @@ a_p1 = &b; // Error
 
 ---
 
-## Pointer to Const
+## Pointer to const
 
 cannot change value via the pointer
 
@@ -68,7 +68,7 @@ a_p2 = &b; // Valid
 
 ---
 
-## Const Pointer to Const
+## Const pointer to const
 
 pointer to const must honor its constness
 
@@ -91,7 +91,7 @@ y_p = &z; // Valid
   - still can point to other address
   - but not allowed to change dereferenced value
 
-### Correct Way
+### Correct way
 
 ```c
 const char *const z_p = &z;

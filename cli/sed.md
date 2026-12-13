@@ -2,7 +2,7 @@
 
 Parsing and transforming text.
 
-## Reference
+## See also
 
 - [Man Page](https://man7.org/linux/man-pages/man1/sed.1.html)
 

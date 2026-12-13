@@ -1,12 +1,12 @@
 # Bluetooth
 
-## Reference
+## See also
 
 - [How to Use Bluetooth on Arch Linux - Eric Murphy](https://www.youtube.com/watch?v=rOL-T31l0lQ)
 
 ---
 
-## Install
+## Installation
 
 - `Arch`
 
@@ -22,7 +22,7 @@ sudo apt install bluetooth bluez blueman
 
 ---
 
-## Enable Service
+## Enable service
 
 ```sh
 sudo systemctl enable --now bluetooth

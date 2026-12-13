@@ -1,4 +1,4 @@
-# Screenshot Shadow
+# Screenshot shadow
 
 Remove shadow from screenshot of whole window.
 

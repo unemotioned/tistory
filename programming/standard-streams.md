@@ -1,4 +1,4 @@
-# Standard Streams
+# Standard streams
 
 Default channels a program uses to receive input, produce output and report
 errors. That can be redirected to fies or other programs.
@@ -15,7 +15,7 @@ errors. That can be redirected to fies or other programs.
 
 ---
 
-## File Descriptor
+## File descriptor
 
 File descriptors 0, 1 and 2 is reserved as POSIX convention.
 
@@ -43,7 +43,7 @@ File descriptor: 3
 
 ---
 
-## Redirection Operator
+## Redirection operator
 
 | Operator | Meaning                                        | Example                  |
 | -------- | ---------------------------------------------- | ------------------------ |
@@ -56,7 +56,7 @@ File descriptor: 3
 | `2>&1`   | redirect stderr to where stdout currently goes | `command > all.txt 2>&1` |
 | `\|`     | pipe stdout into another command's stdin       | `ls \| grep txt`         |
 
-### Redirect Output
+### Redirect output
 
 ```sh
 ./foobar > output.txt 2> error.txt

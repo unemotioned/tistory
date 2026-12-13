@@ -8,20 +8,20 @@ A [cat](https://www.man7.org/linux/man-pages/man1/cat.1.html) clone with wings.
 > [!NOTE]
 > `cat` is not just an file previewer though.
 
-## Also see
+## See also
 
 - [GitHub](https://github.com/sharkdp/bat)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Theme](#theme)
-- [Preparation](#preparation)
+- [Configure default theme](#configure-default-theme)
 - [Usage](#usage)
 
 ---
 
-## Install
+## Installation
 
 Pacman:
 
@@ -47,14 +47,14 @@ batcat --version
 
 Color schemes to use on code preview.
 
-### Create Theme Directory
+### Create theme directory
 
 ```sh
 mkdir -p "$(bat --config-dir)/themes" # ~/.config/bat/themes
 cd "$(bat --config-dir)/themes"
 ```
 
-### Install Theme
+### Install theme
 
 From the themes directory, download a theme.
 
@@ -66,7 +66,7 @@ curl -O https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/subl
 
 ---
 
-## Preparation
+## Configure default theme
 
 Inside `.bashrc` or `.zshrc`, set `bat` to use the installed theme:
 

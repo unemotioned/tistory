@@ -2,13 +2,13 @@
 
 Application launcher.
 
-## Reference
+## See also
 
 - [GitHub](https://github.com/davatorium/rofi)
 
 ---
 
-## Install
+## Installation
 
 - `rofimoji`: Nerd Fonts and emojis
 

@@ -2,7 +2,7 @@
 
 Music Player Daemon.
 
-## Also see
+## See also
 
 - [musicpd.org](https://www.musicpd.org/)
 - [the dream music player, finally. - Bread on Penguins](https://www.youtube.com/watch?v=oTOu7VfXnl8)
@@ -17,7 +17,7 @@ sudo pacman -Syu mpd
 
 --
 
-## Config
+## Configuration
 
 Inside `~/.config/mpd/mpd.conf`:
 

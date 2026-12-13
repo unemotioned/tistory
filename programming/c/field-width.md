@@ -1,4 +1,4 @@
-# Field Width
+# Field width
 
 Minimum width to print including the text. Does not truncate longer text.
 

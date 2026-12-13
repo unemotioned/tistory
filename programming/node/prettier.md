@@ -2,7 +2,7 @@
 
 Formatter for HTML, CSS, JavaScript, Markdown, JSON ETC.
 
-## Reference
+## See also
 
 - [prettier.io](https://prettier.io/)
 
@@ -41,7 +41,7 @@ specific files:
 
 ---
 
-### Command
+### Format files
 
 Recursively format every file. Follow `.prettierrc` if it exists.
 

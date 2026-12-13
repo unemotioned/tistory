@@ -8,18 +8,18 @@ Windows file system management cli tool.
 
 ## Table of contents
 
-- [Basic usage](#basic-usage)
+- [Basic commands](#basic-commands)
 - [Shrink](#shrink)
 - [Extend](#extend)
 - [Delete partition](#delete-partition)
 - [Clean disk](#clean-disk)
 - [New partition](#new-partition)
-- [Format](#format)
+- [Format partition](#format-partition)
   - [Remove letter](#remove-letter)
 
 ---
 
-## Basic usage
+## Basic commands
 
 > [!NOTE]
 > Open `cmd` with admin privilege to use `diskpart`.
@@ -150,7 +150,7 @@ create partition primary size=262144
 
 ---
 
-## Format
+## Format partition
 
 After creating new partition.
 

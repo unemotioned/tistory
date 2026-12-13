@@ -1,4 +1,4 @@
-# Reset Commit History
+# Reset commit history
 
 > [!WARNING]
 > Nuclear launch detected.

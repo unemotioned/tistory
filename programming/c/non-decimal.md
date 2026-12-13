@@ -2,13 +2,13 @@
 
 How to assign integer type with binary, octal and hexadecimal literals.
 
-## Table of Contents
+## Table of contents
 
 - [Binary](#binary)
 - [Octal](#octal)
 - [Hexadecimal](#hexadecimal)
-- [How to Count](#how-to-count)
-- [How to Convert](#how-to-convert)
+- [Counting](#counting)
+- [Conversion](#conversion)
 
 ---
 
@@ -42,7 +42,7 @@ int hex = 0xA; // 10 (16)
 
 ---
 
-## How to Count
+## Counting
 
 | Decimal | Octal | Hexadecimal |
 | ------- | ----- | ----------- |
@@ -68,7 +68,7 @@ int hex = 0xA; // 10 (16)
 
 ---
 
-## How to Convert
+## Conversion
 
 <!-- TODO: doc how to convert from dec to others -->
 

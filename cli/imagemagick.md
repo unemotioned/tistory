@@ -1,18 +1,22 @@
 # ImageMagick
 
-Edit images with [ImageMagick](https://github.com/ImageMagick/ImageMagick).
+Image editing cli tool.
 
-## Table of Contents
+## See also
 
-- [Identify](#identify)
-- [Convert](#convert)
+- [ImageMagick](https://github.com/ImageMagick/ImageMagick)
+
+## Table of contents
+
+- [Inspect image](#inspect-image)
+- [Change format](#change-format)
 - [Rotate](#rotate)
 - [Resize](#resize)
-- [Quality](#quality)
+- [Change quality](#change-quality)
 
 ---
 
-## Identify
+## Inspect image
 
 Get image size and properties:
 
@@ -22,7 +26,7 @@ magick identify input.png
 
 ---
 
-## Convert
+## Change format
 
 Changing file format.
 
@@ -71,7 +75,7 @@ magick input.png -resize 512x512\> output.png
 
 ---
 
-## Quality
+## Change quality
 
 Change image quality:
 

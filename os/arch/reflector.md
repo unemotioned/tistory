@@ -2,23 +2,23 @@
 
 Mirror list manager.
 
-## Reference
+## See also
 
 - [ArchWiki](https://wiki.archlinux.org/title/Reflector)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
-- [Update Mirror List](#update-mirror-list)
+- [Installation](#installation)
+- [Update mirror list](#update-mirror-list)
 - [Timer](#timer)
-  - [Add Schedule](#add-schedule)
-  - [Check Schedule](#check-schedule)
-  - [Validate Timer](#validate-timer)
-  - [Edit Arguments](#edit-arguments)
+  - [Add schedule](#add-schedule)
+  - [Check schedule](#check-schedule)
+  - [Validate timer](#validate-timer)
+  - [Edit arguments](#edit-arguments)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -Syu reflector
@@ -30,7 +30,7 @@ reflector --version
 
 ---
 
-## Update Mirror List
+## Update mirror list
 
 ```sh
 sudo reflector \
@@ -48,7 +48,7 @@ sudo reflector \
 
 ## Timer
 
-### Add Schedule
+### Add schedule
 
 ```sh
 sudo systemctl edit reflector.timer
@@ -76,13 +76,13 @@ sudo systemctl enable reflector.timer
 sudo systemctl restart reflector.timer
 ```
 
-### Check Schedule
+### Check schedule
 
 ```sh
 systemctl list-timers reflector.timer
 ```
 
-### Validate Timer
+### Validate timer
 
 ```sh
 sudo systemd-analyze verify reflector.timer
@@ -90,7 +90,7 @@ sudo systemd-analyze verify reflector.timer
 
 - No output means nothing wrong.
 
-### Edit Arguments
+### Edit arguments
 
 Reflecotr arguments to run on scheduled time.
 

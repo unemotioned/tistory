@@ -2,14 +2,14 @@
 
 Keybinds in insert mode. Which resembles Emacs keybindings.
 
-## Reference
+## See also
 
 - [Stop leaving Insert mode - Vimothee](https://www.youtube.com/watch?v=srthFK9hr_M)
 - [programming/sh/keybindings.md](../../programming/sh/keybindings.md)
 
 ---
 
-## Navigation
+## Move lines
 
 | Key           | Action         |
 | ------------- | -------------- |
@@ -18,7 +18,7 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ---
 
-## Insertion
+## Insert text
 
 | Key        | Action                                                     |
 | ---------- | ---------------------------------------------------------- |
@@ -34,7 +34,7 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ---
 
-## Deletion
+## Delete text
 
 | Key        | Action                       |
 | ---------- | ---------------------------- |
@@ -43,7 +43,7 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ---
 
-## Indentation
+## Indent lines
 
 | Key        | Action  |
 | ---------- | ------- |
@@ -54,7 +54,7 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ---
 
-## Register
+## Registers
 
 | Key        | Action               |
 | ---------- | -------------------- |
@@ -74,7 +74,7 @@ List register:
 
 ---
 
-## Mode Switching
+## Mode switching
 
 | Key        | Action                                        |
 | ---------- | --------------------------------------------- |

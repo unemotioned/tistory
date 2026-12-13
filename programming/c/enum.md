@@ -2,16 +2,16 @@
 
 Represent fixed set of integer constants using meaningful names.
 
-## Table of Content
+## Table of contents
 
-- [Basic](#basic)
+- [Declaration](#declaration)
 - [Typedef](#typedef)
-- [Switch Case](#switch-case)
-- [Manually Setting Values](#manually-setting-values)
+- [Switch case](#switch-case)
+- [Manually setting values](#manually-setting-values)
 
 ---
 
-## Basic
+## Declaration
 
 ```c
 enum Color {
@@ -74,7 +74,7 @@ int main(void) {
 
 ---
 
-## Switch Case
+## Switch case
 
 `clangd` will warn unhandled enum values.
 
@@ -95,7 +95,7 @@ case BLUE:
 
 ---
 
-## Manually Setting Values
+## Manually setting values
 
 ```c
 typedef enum {

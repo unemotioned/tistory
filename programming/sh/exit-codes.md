@@ -1,4 +1,4 @@
-# Exit Codes
+# Exit codes
 
 `0 ~ 255`: Any none-zero value signals an error.
 

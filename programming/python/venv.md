@@ -1,16 +1,16 @@
-# Python Virtual Environment
+# Python virtual environment
 
-## Table of Contents
+## Table of contents
 
-- [Install PIP](#install-pip)
+- [Install pip](#install-pip)
 - [Create venv](#create-venv)
 - [Activate](#activate)
-- [Install Modules](#install-modules)
+- [Install modules](#install-modules)
 - [Freeze](#freeze)
 
 ---
 
-## Install PIP
+## Install pip
 
 Python package manager:
 
@@ -48,13 +48,13 @@ deactivate
 
 ---
 
-## Install Modules
+## Install modules
 
 ```sh
 pip3 install numpy
 ```
 
-### Update PIP
+### Update pip
 
 ```sh
 sudo pip3 install --upgrade pip

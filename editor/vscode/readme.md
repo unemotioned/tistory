@@ -9,7 +9,7 @@ Download from : [code.visualstudio.com](https://code.visualstudio.com/)
 
 ---
 
-## Terminal Commands
+## Terminal commands
 
 ```ps1
 # open current directory with new window
@@ -25,7 +25,7 @@ Read [os/windows/powershell.md](/os/windows/powershell.md) for more.
 
 ---
 
-## Documentations
+## Documentation
 
 - [shortcuts.md](./shortcuts.md)
 - [extensions.md](./extensions.md)

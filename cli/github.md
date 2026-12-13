@@ -2,17 +2,17 @@
 
 Interact with GitHub from terminal.
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Authenticate](#authenticate)
 - [Clone](#clone)
-- [Create Repository](#create-repository)
-- [Open Remote](#open-remote)
+- [Create repository](#create-repository)
+- [Open remote](#open-remote)
 
 ---
 
-## Install
+## Installation
 
 From AUR:
 
@@ -47,7 +47,7 @@ gh repo clone <repo>
 
 ---
 
-## Create Repository
+## Create repository
 
 Create GitHub repository from local Git repository with at least one commit
 history.
@@ -62,7 +62,7 @@ gh repo create <repo-name> --source=. --public --push
 
 ---
 
-## Open Remote
+## Open remote
 
 Open repository page on GitHub.
 

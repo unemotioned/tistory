@@ -2,7 +2,7 @@
 
 Your next last editor.
 
-## Also see
+## See also
 
 - [zed.dev](https://zed.dev/)
 

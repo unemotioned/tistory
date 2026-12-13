@@ -1,4 +1,4 @@
-# Shallow Clone
+# Shallow clone
 
 When cloning a super heavy project.
 

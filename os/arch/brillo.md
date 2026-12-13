@@ -2,7 +2,7 @@
 
 Human eye friendly brightness control by changing brightness exponentially.
 
-## Also see
+## See also
 
 - [GitLab](https://gitlab.com/cameronnemo/brillo)
 - [You're Probably Doing Screen Brightness in Arch Linux Wrong - Eric Murphy](https://www.youtube.com/watch?v=pGOaSS8nEQA)
@@ -11,13 +11,13 @@ Human eye friendly brightness control by changing brightness exponentially.
 
 ## Installation
 
-### 1. Dependency
+### Dependency
 
 ```sh
 sudo pacman -S go-md2man
 ```
 
-### 2. Build
+### Build
 
 ```sh
 git clone https://gitlab.com/cameronnemo/brillo.git
@@ -25,7 +25,7 @@ cd brillo
 make
 ```
 
-### 3. Install
+### Install
 
 With `setgid`, every user can use it without extra permissions:
 

@@ -1,4 +1,4 @@
-# Macro Condition
+# Macro condition
 
 `Conditional Compilation Directives`: Preprocessor to include or exclude codes
 before compilation.

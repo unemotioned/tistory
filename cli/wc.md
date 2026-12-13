@@ -1,16 +1,16 @@
-# Word Count
+# Word count
 
 Find files and directories with [fd](https://github.com/sharkdp/fd) and pipe it
 to [wc](https://man7.org/linux/man-pages/man1/wc.1.html) to count them.
 
-## Table of Contents
+## Table of contents
 
-- [Words in File](#words-in-file)
-- [Files and Directories](#files-and-directories)
+- [Words in file](#words-in-file)
+- [Files and directories](#files-and-directories)
 
 ---
 
-## Words in File
+## Words in file
 
 ### Bytes
 
@@ -46,7 +46,7 @@ wc -l file.txt
 
 ---
 
-## Files and Directories
+## Files and directories
 
 `fd` handles file names with spaces better compared to `ls`.
 
@@ -56,7 +56,7 @@ fd | wc -l
 
 This will sum up all the files and directories.
 
-### Include Hidden
+### Include hidden
 
 - Hidden
 - No ignore (ex: `.gitignore`, `.fdignore`)
@@ -65,7 +65,7 @@ This will sum up all the files and directories.
 fd --hidden --no-ignore | wc -l
 ```
 
-### Specify Type
+### Specify type
 
 ```sh
 # directory only
@@ -75,14 +75,14 @@ fd --type d | wc -l
 fd --type f | wc -l
 ```
 
-### Max Depth
+### Max depth
 
 ```sh
 # only from current directory
 fd --max-depth 1 | wc -l
 ```
 
-### Go To
+### Go to
 
 - Count every files and files only from current directory.
 

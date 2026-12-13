@@ -2,11 +2,11 @@
 
 Difference between string as character array and pointer.
 
-## Reference
+## See also
 
 [String In Char Array VS. Pointer To String Literal](https://youtu.be/Qp3WatLL_Hc)
 
-## Table of Contents
+## Table of contents
 
 - [Declare](#declare)
 - [Modify](#modify)

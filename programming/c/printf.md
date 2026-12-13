@@ -4,7 +4,7 @@ How to print each data type.
 
 ---
 
-## Basic Specifiers
+## Basic specifiers
 
 | Type      | Printf       |
 | --------- | ------------ |
@@ -35,7 +35,7 @@ const float pi = 3.14F;
 printf("%.3f\n", pi);
 ```
 
-### Variable Precision
+### Variable precision
 
 ```c
 int precision = 10;
@@ -55,7 +55,7 @@ printf("%.*f\n", precision, pi);
 | unsigned long long | `%llu` |
 | unsigned char      | `%hhu` |
 
-### Signed Char
+### Signed char
 
 | Type        | Printf |
 | ----------- | ------ |

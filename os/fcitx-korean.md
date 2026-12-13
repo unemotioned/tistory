@@ -3,17 +3,17 @@
 Korean input method on `Arch` and `Ubuntu` Linux with
 [fcitx5](https://github.com/fcitx/fcitx5).
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
-- [Config](#config)
+- [Installation](#installation)
+- [Configuration](#configuration)
 - [Autostart](#autostart)
   - [Hyprland](#hyprland)
   - [i3](#i3)
 
 ---
 
-## Install
+## Installation
 
 - `Arch`
 
@@ -34,18 +34,18 @@ sudo apt install fonts-noto-cjk
 
 ---
 
-## Config
+## Configuration
 
 ### Launch
 
 - Arch: `fcitx5-configtool`
 - Ubuntu: `fcitx5-config-qt`
 
-### Input Method Tab
+### Input method tab
 
 - Add `Hangul` to the **Current Input Method** list.
 
-### Global Options Tab
+### Global options tab
 
 - Set `Trigger Input Method` to **Right Alt (R_Alt)**
 - Disable `Show Input Method Information when switch input method`.

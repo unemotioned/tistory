@@ -10,13 +10,13 @@ Formatter for C and C++.
 - Opening Brace: `Same Line`
 - Pointer Alignment: `Right`
 
-## Also see
+## See also
 
 - [LLVM ClangFormatStyleOptions](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
 
 ---
 
-## Config
+## Configuration
 
 Inside `.clang-format`:
 
@@ -49,7 +49,7 @@ PointerAlignment: Right
 
 ---
 
-## Commands
+## Format files
 
 Format file and write directly:
 

@@ -2,20 +2,20 @@
 
 System information fetch program.
 
-## Reference
+## See also
 
 - [GitHub](https://github.com/fastfetch-cli/fastfetch)
 
 ## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Uninstall](#uninstall)
 - [Modules](#modules)
 - [Presets](#presets)
 
 ---
 
-## Install
+## Installation
 
 Install latest version by adding PPA (Personal Package Archive).
 

@@ -5,7 +5,7 @@ A web browser built for speed, simplicity and security.
 > [!NOTE]
 > You cannot even login to `Chromium`.
 
-## Chromium VS Firefox
+## Chromium vs Firefox
 
 1. Chromium hides cursor automatically if needed when focus is changed to
    monkeytype or YouTube. While firefox won't.
@@ -17,12 +17,12 @@ A web browser built for speed, simplicity and security.
 > [!IMPORTANT]
 > Swipe to go back history dose not work on `Chromium`.
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Settings](#settings)
 - [Favorites](#favorites)
-  - [Naver](#naver)
+  - [NAVER](#naver)
   - [YouTube](#youtube)
 - [Extensions](#extensions)
   - [uBlock Origin](#ublock-origin)
@@ -34,7 +34,7 @@ A web browser built for speed, simplicity and security.
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -S chromium

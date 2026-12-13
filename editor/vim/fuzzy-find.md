@@ -1,8 +1,8 @@
-# Fuzzy Find
+# Fuzzy find
 
 Built in fuzzy find.
 
-## Reference
+## See also
 
 - [You Might Not Need a Fuzzy Finder - Marco Peluso](https://www.youtube.com/watch?v=eXo7Yo0Uc-w)
 

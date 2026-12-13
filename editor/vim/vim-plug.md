@@ -1,10 +1,10 @@
-# Vim Plug
+# vim-plug
 
 Built-in plugin manager.
 
 ---
 
-## Install
+## Installation
 
 Install vim-plug at `~/.vim/autoload/plug.vim`:
 

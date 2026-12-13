@@ -2,10 +2,10 @@
 
 Build from source to get the latest versions on Ubuntu.
 
-## Table of Contents
+## Table of contents
 
 - [Dependencies](#dependencies)
-- [Build](#build)
+- [Build from source](#build-from-source)
 - [Update](#update)
 - [Uninstall](#uninstall)
 
@@ -33,7 +33,7 @@ curl -fsSL https://bun.sh/install | bash
 
 ---
 
-## Build
+## Build from source
 
 If neovim is already installed with apt, remove it before build.
 

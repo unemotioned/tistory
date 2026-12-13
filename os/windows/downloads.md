@@ -4,7 +4,7 @@ All in one place of hyperlinks for programs to download.
 
 ---
 
-## General
+## General software
 
 - [chrome](https://www.google.com/chrome/)
 - [google drive](https://ipv4.google.com/intl/en_zm/drive/download/)
@@ -12,7 +12,7 @@ All in one place of hyperlinks for programs to download.
 
 ---
 
-## Utility
+## Utilities
 
 - [balena etcher](https://etcher.balena.io/)
 - [bandizip](https://en.bandisoft.com/bandizip/)

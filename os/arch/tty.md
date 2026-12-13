@@ -1,4 +1,4 @@
-# TeleTypeWriter
+# Teletypewriter
 
 - Originally physical typewriter terminals connected to computers
 - Now virtual consoles built into Linux that provide a basic text interface
@@ -15,13 +15,13 @@
 
 ---
 
-## Keyboard Shortcut
+## Keyboard shortcut
 
 `Ctrl + Alt` + `F1` ~ `F7`
 
 ---
 
-## Terminal Command
+## Terminal command
 
 Switch to `TTY2`:
 

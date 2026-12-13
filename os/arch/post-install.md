@@ -1,21 +1,21 @@
-# Post Install
+# Post install
 
-## Reference
+## See also
 
 - [10 things you must do after installing arch linux (2023) - Ksk Royal](https://www.youtube.com/watch?v=odgD_RdJjCU)
 
-## Table of Contents
+## Table of contents
 
 - [Pacman](#pacman)
-  - [I Love Candy](#i-love-candy)
-  - [Mirror List](#mirror-list)
-- [Additional Kernel](#additional-kernel)
+  - [I love candy](#i-love-candy)
+  - [Mirror list](#mirror-list)
+- [Additional kernel](#additional-kernel)
 
 ---
 
 ## Pacman
 
-### I Love Candy
+### I love candy
 
 Open `/etc/pacman.conf` with sudo privileges:
 
@@ -32,7 +32,7 @@ then update pacman:
 sudo pacman -Sy
 ```
 
-### Mirror List
+### Mirror list
 
 Install `reflector` with pacman:
 
@@ -56,7 +56,7 @@ and update pacman again.
 
 ---
 
-## Additional Kernel
+## Additional kernel
 
 Install LTS as a backup:
 

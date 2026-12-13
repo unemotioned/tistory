@@ -4,7 +4,7 @@ Different ways to ignore directories.
 
 ---
 
-## Itself and Everything
+## Directory and contents
 
 Cannot re-include file or directory under it.
 
@@ -14,7 +14,7 @@ Cannot re-include file or directory under it.
 
 ---
 
-## Directly Under
+## Direct children
 
 Can re-include file and directory under it.
 
@@ -25,7 +25,7 @@ Can re-include file and directory under it.
 
 ---
 
-## Recursively
+## Recursive contents
 
 Can re-include file under it but not directory.
 

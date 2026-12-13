@@ -1,21 +1,21 @@
-# YT DLP
+# yt-dlp
 
 A feature-rich command-line video/audio downloader.
 
-## Also see
+## See also
 
 - [GitHub](https://github.com/yt-dlp/yt-dlp)
 
-## Table of Content
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Download](#download)
-- [Extract Audio](#extract-audio)
-- [Config](#config)
+- [Extract audio](#extract-audio)
+- [Configuration](#configuration)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 sudo pacman -Syu yt-dlp
@@ -50,7 +50,7 @@ yt-dlp <video-url> -k
 
 ---
 
-## Extract Audio
+## Extract audio
 
 ```sh
 yt-dlp -x --audio-format mp3 "<URL>"
@@ -61,7 +61,7 @@ yt-dlp -x --audio-format mp3 "<URL>"
 
 ---
 
-## Config
+## Configuration
 
 To guarantee output in **MP4** format.
 

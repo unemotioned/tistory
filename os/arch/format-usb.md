@@ -2,13 +2,13 @@
 
 From install media to normal storage USB on Arch.
 
-## Table of Contents
+## Table of contents
 
 - [Prerequisite](#prerequisite)
-- [1. Check USB Partition](#1-check-usb-partition)
-- [2. Unmount Partitions](#2-unmount-partitions)
-- [3. New Partition Table](#3-new-partition-table)
-- [4. Format Partition](#4-format-partition)
+- [Check USB partition](#check-usb-partition)
+- [Unmount partitions](#unmount-partitions)
+- [New partition table](#new-partition-table)
+- [Format partition](#format-partition)
 
 ---
 
@@ -22,7 +22,7 @@ sudo pacman -Syu exfatprogs
 
 ---
 
-## 1. Check USB Partition
+## Check USB partition
 
 ```sh
 lsblk
@@ -41,7 +41,7 @@ sda           8:0    1 114.6G  0 disk
 
 ---
 
-## 2. Unmount Partitions
+## Unmount partitions
 
 Unmount all partitions inside the USB:
 
@@ -51,7 +51,7 @@ sudo umount /dev/sda*
 
 ---
 
-## 3. New Partition Table
+## New partition table
 
 ```sh
 sudo fdisk /dev/sda
@@ -64,7 +64,7 @@ sudo fdisk /dev/sda
 
 ---
 
-## 4. Format Partition
+## Format partition
 
 ```sh
 sudo mkfs.exfat /dev/sda1

@@ -2,11 +2,11 @@
 
 Searches for patterns in each file.
 
-## Also see
+## See also
 
 - [Man Page - grep](https://man7.org/linux/man-pages/man1/grep.1.html)
 
-## Find String Inside Files
+## Find string inside files
 
 ```sh
 grep -r "<string>" .

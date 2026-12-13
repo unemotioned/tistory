@@ -1,4 +1,4 @@
-# Stop Tracking Ignored
+# Stop tracking ignored
 
 After adding files to `.gitignore` which are already being tracked.
 

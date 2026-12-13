@@ -2,7 +2,7 @@
 
 An extremely fast Python linter and code formatter, written in Rust.
 
-## Also see
+## See also
 
 - [astral.sh](https://docs.astral.sh/ruff/)
 
@@ -17,7 +17,7 @@ An extremely fast Python linter and code formatter, written in Rust.
 
 ## Configuration
 
-### Ruff
+### ruff.toml
 
 Inside `ruff.toml`:
 
@@ -30,7 +30,7 @@ quote-style = "single"
 indent-style = "space"
 ```
 
-### Pyproject
+### pyproject.toml
 
 Inside `pyproject.toml`:
 
@@ -46,7 +46,7 @@ indent-style = "space"
 
 ---
 
-## Command
+## Format files
 
 Format every file recursively:
 

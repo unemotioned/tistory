@@ -1,20 +1,20 @@
-# Powershell
+# PowerShell
 
 Windows powershell commands. Which is different from `CMD`.
 
-## Table of Contents
+## Table of contents
 
-- [Get Child](#get-child)
-- [Set Location](#set-location)
-- [New](#new)
-- [Rename](#rename)
-- [Move](#move)
-- [Remove](#remove)
-- [Copy](#copy)
+- [Get child](#get-child)
+- [Set location](#set-location)
+- [Create file or folder](#create-file-or-folder)
+- [Rename file or folder](#rename-file-or-folder)
+- [Move file or folder](#move-file-or-folder)
+- [Delete file or folder](#delete-file-or-folder)
+- [Copy file or folder](#copy-file-or-folder)
 
 ---
 
-## Get Child
+## Get child
 
 List folders and files inside current path.
 
@@ -27,7 +27,7 @@ ls # unix alias
 
 ---
 
-## Set Location
+## Set location
 
 Move into other folder.
 
@@ -46,7 +46,7 @@ pwd # print working directory
 
 ---
 
-## New
+## Create file or folder
 
 Create new folder or file.
 
@@ -73,7 +73,7 @@ ni new-file.txt
 
 ---
 
-## Rename
+## Rename file or folder
 
 ```ps1
 Rename-Item "before" "after"
@@ -90,7 +90,7 @@ ren "before.txt" "after.txt"
 
 ---
 
-## Move
+## Move file or folder
 
 Relocate folder or file to another path.
 
@@ -103,7 +103,7 @@ mv "original-path" "new-path"
 
 ---
 
-## Remove
+## Delete file or folder
 
 - **Folder**
   - `-Recurse`: for none-empty folder
@@ -126,7 +126,7 @@ rm "file-name.txt" -Force # if hidden/read-only
 
 ---
 
-## Copy
+## Copy file or folder
 
 ```ps1
 Copy-Item "C:\source\folder" "C:\destination" -Recurse

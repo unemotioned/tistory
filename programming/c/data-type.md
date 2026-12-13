@@ -1,6 +1,6 @@
-# Data Type
+# Data type
 
-## Table of Contents
+## Table of contents
 
 - [Declarations](#declarations)
   - [Integers](#integers)
@@ -10,7 +10,7 @@
   - [String](#string)
   - [size_t](#size_t)
 - [Sizes](#sizes)
-- [Min Max](#min-max)
+- [Min max](#min-max)
 - [Signedness](#signedness)
 
 ---
@@ -111,7 +111,7 @@ On a 32-bit architecture, pointers are 32 bits wide.
 
 ---
 
-## Min Max
+## Min max
 
 `n`: The number of bits in the data type.
 

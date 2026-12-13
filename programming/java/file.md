@@ -4,16 +4,16 @@
 import java.io.File;
 ```
 
-## Table of Contents
+## Table of contents
 
-- [Check](#check)
-- [Create File](#create-file)
-- [Create Directory](#create-directory)
-  - [Directories](#directories)
+- [Check existence](#check-existence)
+- [Create file](#create-file)
+- [Create directory](#create-directory)
+  - [Parent directories](#parent-directories)
 
 ---
 
-## Check
+## Check existence
 
 ```java
 public void checkFile(String fileName) {
@@ -31,7 +31,7 @@ public void checkFile(String fileName) {
 
 ---
 
-## Create File
+## Create file
 
 ```java
 public void createFile(String fileName) {
@@ -49,7 +49,7 @@ public void createFile(String fileName) {
 
 ---
 
-## Create Directory
+## Create directory
 
 ```java
 public void makeDirectory(String dir) {
@@ -61,7 +61,7 @@ public void makeDirectory(String dir) {
 }
 ```
 
-### Directories
+### Parent directories
 
 create missing parent directories too
 

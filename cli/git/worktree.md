@@ -2,16 +2,16 @@
 
 When you have uncommitted changes but have to work on something else.
 
-## Table of Contents
+## Table of contents
 
-- [List](#list)
-- [Create](#create)
-- [Remote](#remove)
+- [List worktrees](#list-worktrees)
+- [Create worktree](#create-worktree)
+- [Remove worktree](#remove-worktree)
 - [Prune](#prune)
 
 ---
 
-## List
+## List worktrees
 
 ```sh
 git worktree list
@@ -19,7 +19,7 @@ git worktree list
 
 ---
 
-## Create
+## Create worktree
 
 Create `foo` project that have `feature/bar` branch checked out.
 
@@ -36,7 +36,7 @@ git worktree add ../foo # new worktree that create and checkout branch foo
 
 ---
 
-## Remove
+## Remove worktree
 
 ```sh
 git worktree remove ../foo

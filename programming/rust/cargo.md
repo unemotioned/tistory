@@ -2,28 +2,28 @@
 
 How to use cargo with rust project.
 
-## Table of Contents
+## Table of contents
 
-- [Download](#download)
-- [Create Project](#create-project)
+- [Install toolchain](#install-toolchain)
+- [Create project](#create-project)
 - [Run](#run)
 - [Build](#build)
-- [Install](#install)
+- [Install binary](#install-binary)
 - [Uninstall](#uninstall)
-- [Clean](#clean)
-- [Check](#check)
+- [Clean build artifacts](#clean-build-artifacts)
+- [Check compilation](#check-compilation)
 - [Test](#test)
 - [Format](#format)
-- [Dependency](#dependency)
-  - [Add Dependency](#add-dependency)
-  - [Remove Dependency](#remove-dependency)
-  - [Outdated Dependency](#outdated-dependency)
-  - [Update Dependency](#update-dependency)
-- [Update](#update)
+- [Dependencies](#dependencies)
+  - [Add dependency](#add-dependency)
+  - [Remove dependency](#remove-dependency)
+  - [Outdated dependency](#outdated-dependency)
+  - [Update dependency](#update-dependency)
+- [Update toolchain](#update-toolchain)
 
 ---
 
-## Download
+## Install toolchain
 
 Download from [rust-lang.org/install-rust](https://rust-lang.org/tools/install/)
 if using Windows.
@@ -37,7 +37,7 @@ cargo --version
 
 ---
 
-## Create Project
+## Create project
 
 ```sh
 cargo new <project-name>
@@ -78,7 +78,7 @@ for `Compile vs Build`.
 
 ---
 
-## Install
+## Install binary
 
 Inside `Cargo.toml`:
 
@@ -113,7 +113,7 @@ cargo uninstall foo
 
 ---
 
-## Clean
+## Clean build artifacts
 
 Remove `target` directory and build artifacts.
 
@@ -123,7 +123,7 @@ cargo clean
 
 ---
 
-## Check
+## Check compilation
 
 Check project compile without error, faster than `cargo build`.
 
@@ -156,21 +156,21 @@ cargo fmt --check
 
 ---
 
-## Dependency
+## Dependencies
 
-### Add Dependency
+### Add dependency
 
 ```sh
 cargo add <dependency-name>
 ```
 
-### Remove Dependency
+### Remove dependency
 
 ```sh
 cargo remove <dependency-name>
 ```
 
-### Outdated Dependency
+### Outdated dependency
 
 ```sh
 # install the tool
@@ -180,7 +180,7 @@ cargo install cargo-outdated
 cargo outdated
 ```
 
-### Update Dependency
+### Update dependency
 
 ```sh
 # update outdated dependencies
@@ -192,7 +192,7 @@ cargo update -p <dependency-name>
 
 ---
 
-## Update
+## Update toolchain
 
 Cargo/Rust toolchain itself.
 

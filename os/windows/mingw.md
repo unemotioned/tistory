@@ -2,19 +2,19 @@
 
 Install `g++` and `mingw32-make` to build and run C++ projects.
 
-## Reference
+## See also
 
 - [VSCode - GCC on Windows](https://code.visualstudio.com/docs/cpp/config-mingw)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
+- [Installation](#installation)
 - [Add to PATH](#add-to-path)
 - [VSCode](#vscode)
 
 ---
 
-## Install
+## Installation
 
 download and install [MSYS2](https://www.msys2.org/)
 

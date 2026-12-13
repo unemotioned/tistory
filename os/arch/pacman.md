@@ -2,26 +2,26 @@
 
 How to use the package manager for Arch.
 
-## Reference
+## See also
 
 - [ArchWiki](https://wiki.archlinux.org/title/Pacman)
 
-## Table of Contents
+## Table of contents
 
-- [Install](#install)
-- [Update](#update)
-- [Remove](#remove)
+- [Installation](#installation)
+- [Update packages](#update-packages)
+- [Remove packages](#remove-packages)
   - [Remove orphaned](#remove-orphaned)
-  - [Remove Dependencies](#remove-dependencies)
-  - [Remove Parent Package](#remove-parent-package)
-- [Search](#search)
-  - [From Database](#from-database)
-  - [From Installed](#from-installed)
-- [Clear Cache](#clear-cache)
+  - [Remove dependencies](#remove-dependencies)
+  - [Remove parent package](#remove-parent-package)
+- [Search packages](#search-packages)
+  - [From database](#from-database)
+  - [From installed](#from-installed)
+- [Clear cache](#clear-cache)
 
 ---
 
-## Install
+## Installation
 
 ```sh
 # normal install
@@ -36,7 +36,7 @@ sudo pacman -S --needed emacs
 
 ---
 
-## Update
+## Update packages
 
 ```sh
 # full upgrade (recommended)
@@ -64,7 +64,7 @@ sudo pacman -Sy <pkg-name>
 
 ---
 
-## Remove
+## Remove packages
 
 ```sh
 # specified package
@@ -77,7 +77,7 @@ sudo pacman -Rs nano
 sudo pacman -Rns code
 ```
 
-### Remove Orphaned
+### Remove orphaned
 
 List orphaned:
 
@@ -96,7 +96,7 @@ pacman -Qtdq
 sudo pacman -Rns $(pacman -Qtdq)
 ```
 
-### Remove Dependencies
+### Remove dependencies
 
 List dependent packages:
 
@@ -104,7 +104,7 @@ List dependent packages:
 pacman -Qi <pkg-name>
 ```
 
-### Remove Parent Package
+### Remove parent package
 
 Remove without dependency check.
 
@@ -117,15 +117,15 @@ sudo pacman -Rdd <pkg-name>
 
 ---
 
-## Search
+## Search packages
 
-### From Database
+### From database
 
 ```sh
 pacman -Ss <pkg-name>
 ```
 
-### From Installed
+### From installed
 
 ```sh
 # query every installed packages
@@ -140,7 +140,7 @@ pacman -Qd
 
 ---
 
-## Clear Cache
+## Clear cache
 
 ```sh
 # remove outdated

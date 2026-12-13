@@ -6,17 +6,17 @@ Package manager for macOS.
 
 - [brew.sh](https://brew.sh/)
 
-## Table of Contents
+## Table of contents
 
 - [Install Homebrew](#install-homebrew)
 - [Usage](#usage)
-  - [Etc](#etc)
-- [Dependency](#dependency)
-  - [Reverse Dependency](#reverse-dependency)
-  - [Remove Orphaned](#remove-orphaned-packages)
-- [Pin Package Version](#pin-package-version)
-  - [Unpin Package](#unpin-package)
-- [Save Installed Packages](#save-installed-packages)
+  - [Maintenance](#maintenance)
+- [Dependencies](#dependencies)
+  - [Reverse dependency](#reverse-dependency)
+  - [Remove orphaned packages](#remove-orphaned-packages)
+- [Pin package version](#pin-package-version)
+  - [Unpin package](#unpin-package)
+- [Save installed packages](#save-installed-packages)
 - [Tap](#tap)
 
 ---
@@ -64,7 +64,7 @@ brew update
 brew upgrade
 ```
 
-### Etc
+### Maintenance
 
 ```sh
 # clear cache
@@ -76,7 +76,7 @@ brew doctor
 
 ---
 
-## Dependency
+## Dependencies
 
 Dependencies of package
 
@@ -87,7 +87,7 @@ brew deps --tree <pkg>
 brew deps --recursive <pkg>
 ```
 
-### Reverse Dependency
+### Reverse dependency
 
 Packages that depends on a package.
 
@@ -95,7 +95,7 @@ Packages that depends on a package.
 brew uses <pkg>
 ```
 
-### Remove Orphaned Packages
+### Remove orphaned packages
 
 ```sh
 brew autoremove --dry-run
@@ -104,7 +104,7 @@ brew autoremove
 
 ---
 
-## Pin Package Version
+## Pin package version
 
 Keep `brew upgrade` from updating the package:
 
@@ -124,7 +124,7 @@ Or list outdated packages before `upgrade`:
 brew outdated
 ```
 
-### Unpin Package
+### Unpin package
 
 ```sh
 brew unpin openjdk@17
@@ -132,7 +132,7 @@ brew unpin openjdk@17
 
 ---
 
-## Save Installed Packages
+## Save installed packages
 
 Create a `Brewfile` where the command was executed:
 
@@ -152,25 +152,25 @@ brew bundle install
 
 Commands for third-party taps.
 
-### List All Taps
+### List all taps
 
 ```sh
 brew tap
 ```
 
-### Add Tap
+### Add tap
 
 ```sh
 brew tap <username>/<repository>
 ```
 
-### Remove Tap
+### Remove tap
 
 ```sh
 brew untap <username>/<repository>
 ```
 
-### Trust Tap
+### Trust tap
 
 ````sh
 brew trust <username>/<repository>
