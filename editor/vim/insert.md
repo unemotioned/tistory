@@ -5,7 +5,7 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 ## Reference
 
 - [Stop leaving Insert mode - Vimothee](https://www.youtube.com/watch?v=srthFK9hr_M)
-- [cli/shell-keybindings.md](/cli/shell-keybindings.md)
+- [programming/sh/keybindings.md](../../programming/sh/keybindings.md)
 
 ---
 
