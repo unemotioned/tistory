@@ -12,17 +12,17 @@ Fixed width fonts for programming.
 
 You can install most fonts with package managers.
 
-- [D2KodingLigature Nerd Font (D2Coding)](https://github.com/naver/d2-coding-font)
-- [FiraCode Nerd Font](https://github.com/tonsky/firacode)
-- [GeistMono Nerd Font](https://github.com/vercel/geist-font)
-- [Hack Nerd Font](https://github.com/source-foundry/hack)
+- [GitHub – D2KodingLigature Nerd Font (D2Coding)](https://github.com/naver/d2-coding-font)
+- [GitHub – FiraCode Nerd Font](https://github.com/tonsky/firacode)
+- [GitHub – GeistMono Nerd Font](https://github.com/vercel/geist-font)
+- [GitHub – Hack Nerd Font](https://github.com/source-foundry/hack)
 - [Input Mono](https://input.djr.com/)
-- [Iosevka Nerd Font](https://github.com/be5invis/iosevka)
-- [JetbrainsMono Nerd Font](https://github.com/jetbrains/jetbrainsmono)
-- [Lilex Nerd Font (.ZedMono)](https://github.com/mishamyrt/Lilex)
-- [MesloLGS Nerd Font](https://github.com/andreberg/Meslo-Font)
-- [Monaspice Nerd Font (Monaspace)](https://github.com/githubnext/monaspace)
-- [RobotoMono Nerd Font](https://fonts.google.com/specimen/Roboto)
+- [GitHub – Iosevka Nerd Font](https://github.com/be5invis/iosevka)
+- [GitHub – JetbrainsMono Nerd Font](https://github.com/jetbrains/jetbrainsmono)
+- [GitHub – Lilex Nerd Font (.ZedMono)](https://github.com/mishamyrt/Lilex)
+- [GitHub – MesloLGS Nerd Font](https://github.com/andreberg/Meslo-Font)
+- [GitHub – Monaspice Nerd Font (Monaspace)](https://github.com/githubnext/monaspace)
+- [Google Fonts – RobotoMono Nerd Font](https://fonts.google.com/specimen/Roboto)
 
 ### Normal font
 

@@ -2,7 +2,7 @@
 
 ## See also
 
-- [How to Use Bluetooth on Arch Linux - Eric Murphy](https://www.youtube.com/watch?v=rOL-T31l0lQ)
+- [YouTube – How to Use Bluetooth on Arch Linux - Eric Murphy](https://www.youtube.com/watch?v=rOL-T31l0lQ)
 
 ---
 

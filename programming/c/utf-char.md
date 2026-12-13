@@ -172,4 +172,4 @@ int main() {
 }
 ```
 
-More about [Macro Condition](./macro-condition.md).
+More about [c/macro-condition.md](./macro-condition.md).

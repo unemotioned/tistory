@@ -39,7 +39,7 @@ indent_size = 2
 
 ## Lua
 
-Formatter: [StyLua](https://github.com/JohnnyMorganz/StyLua)
+Formatter: [GitHub – StyLua](https://github.com/JohnnyMorganz/StyLua)
 
 `.stylua.toml`:
 
@@ -58,7 +58,7 @@ stylua .
 
 ## Shell
 
-Formatter: [shfmt](https://github.com/patrickvane/shfmt)
+Formatter: [GitHub – shfmt](https://github.com/patrickvane/shfmt)
 
 ### Shfmt command
 

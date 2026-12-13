@@ -10,7 +10,7 @@ CPU reads from RAM.
 
 ## See also
 
-[C Struct Alignment and Padding](https://www.w3schools.com/c/c_structs_padding.php)
+[W3Schools – C Struct Alignment and Padding](https://www.w3schools.com/c/c_structs_padding.php)
 
 ---
 

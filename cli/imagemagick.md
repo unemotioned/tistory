@@ -4,7 +4,7 @@ Image editing cli tool.
 
 ## See also
 
-- [ImageMagick](https://github.com/ImageMagick/ImageMagick)
+- [GitHub – ImageMagick](https://github.com/ImageMagick/ImageMagick)
 
 ## Table of contents
 

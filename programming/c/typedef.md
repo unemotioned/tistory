@@ -4,7 +4,7 @@ Creating your own types.
 
 ## See also
 
-[how to start programming c - Magicalbat](https://www.youtube.com/watch?v=4-0GTazM5rY&t)
+[YouTube – how to start programming c - Magicalbat](https://www.youtube.com/watch?v=4-0GTazM5rY&t)
 
 ---
 
@@ -45,5 +45,5 @@ printf("sizeof x: %zu\n", sizeof(x)); // 4
 
 ---
 
-- Tyepdef with [enum](./enum.md#typedef)
-- Typedef with [struct](./struct.md#typedef)
+- Tyepdef with [c/enum.md](./enum.md#typedef)
+- Typedef with [c/struct.md](./struct.md#typedef)

@@ -10,7 +10,7 @@ A [cat](https://www.man7.org/linux/man-pages/man1/cat.1.html) clone with wings.
 
 ## See also
 
-- [GitHub](https://github.com/sharkdp/bat)
+- [GitHub – sharkdp/bat](https://github.com/sharkdp/bat)
 
 ## Table of contents
 

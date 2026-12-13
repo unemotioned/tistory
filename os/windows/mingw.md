@@ -4,7 +4,7 @@ Install `g++` and `mingw32-make` to build and run C++ projects.
 
 ## See also
 
-- [VSCode - GCC on Windows](https://code.visualstudio.com/docs/cpp/config-mingw)
+- [Visual Studio Code - GCC on Windows](https://code.visualstudio.com/docs/cpp/config-mingw)
 
 ## Table of contents
 

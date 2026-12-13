@@ -5,7 +5,7 @@ Fix import autocompletion by the LSP not getting the correct path when the
 
 ## See also
 
-- [pyright configuration](https://github.com/microsoft/pyright/blob/main/docs/configuration.md)
+- [GitHub – pyright configuration](https://github.com/microsoft/pyright/blob/main/docs/configuration.md)
 
 ---
 

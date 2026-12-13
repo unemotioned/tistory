@@ -15,6 +15,7 @@ Predecessor of [MariaDB](https://mariadb.org/).
 - [Create database](#create-database)
 - [Create user](#create-user)
 - [Privilege](#privilege)
+- [Root user's password](#root-users-password)
 - [Drop](#drop)
 
 ---

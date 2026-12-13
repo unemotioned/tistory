@@ -4,8 +4,8 @@
 
 ## See also
 
-- [Betterfox](https://github.com/yokoffing/Betterfox)
-- [tony](https://www.youtube.com/watch?v=w2WhisIOxiE&t=377s)
+- [GitHub – Betterfox](https://github.com/yokoffing/Betterfox)
+- [YouTube – tony](https://www.youtube.com/watch?v=w2WhisIOxiE&t=377s)
 
 ---
 

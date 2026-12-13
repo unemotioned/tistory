@@ -5,7 +5,7 @@ creating symbolic links.
 
 ## See also
 
-- [Man Page - ln](https://www.man7.org/linux/man-pages/man1/ln.1.html)
+- [man7.org - ln](https://www.man7.org/linux/man-pages/man1/ln.1.html)
 
 ## Table of contents
 

@@ -11,6 +11,10 @@ Git repository inside git repository.
 - [Clone repository with submodules](#clone-repository-with-submodules)
 - [Check status](#check-status)
 - [Update submodules](#update-submodules)
+- [Add submodules](#add-submodules)
+- [Remove submodules](#remove-submodules)
+- [Work on submodules](#work-on-submodules)
+- [Manage multiple submodules](#manage-multiple-submodules)
 - [Fix corrupt submodules](#fix-corrupt-submodules)
 
 ---

@@ -4,7 +4,7 @@ Mirror list manager.
 
 ## See also
 
-- [ArchWiki](https://wiki.archlinux.org/title/Reflector)
+- [ArchWiki – Reflector](https://wiki.archlinux.org/title/Reflector)
 
 ## Table of contents
 

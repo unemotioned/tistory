@@ -4,7 +4,7 @@ Built in fuzzy find.
 
 ## See also
 
-- [You Might Not Need a Fuzzy Finder - Marco Peluso](https://www.youtube.com/watch?v=eXo7Yo0Uc-w)
+- [YouTube – You Might Not Need a Fuzzy Finder - Marco Peluso](https://www.youtube.com/watch?v=eXo7Yo0Uc-w)
 
 ---
 

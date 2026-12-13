@@ -4,8 +4,8 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ## See also
 
-- [Stop leaving Insert mode - Vimothee](https://www.youtube.com/watch?v=srthFK9hr_M)
-- [programming/sh/keybindings.md](../../programming/sh/keybindings.md)
+- [YouTube – Stop leaving Insert mode - Vimothee](https://www.youtube.com/watch?v=srthFK9hr_M)
+- [sh/keybindings.md](../../programming/sh/keybindings.md)
 
 ---
 

@@ -1,10 +1,10 @@
-# tmux
+# TMUX
 
 Terminal Multiplexer.
 
 ## See also
 
-- [GitHub](https://github.com/tmux/tmux)
+- [GitHub – tmux/tmux](https://github.com/tmux/tmux)
 
 ## Table of contents
 
@@ -48,7 +48,7 @@ sudo apt install tmux
 
 ## TPM
 
-[TMUX Plugin Manager](https://github.com/tmux-plugins/tpm)
+[GitHub – tmux-plugins/tpm](https://github.com/tmux-plugins/tpm)
 
 ### Clone
 
@@ -92,7 +92,7 @@ brew install pkgconf libevent ncurses autoconf
 
 ### Download
 
-Download `tar.gz` from [github release](https://github.com/tmux/tmux/releases).
+Download `tar.gz` from [GitHub tmux/tmux releases](https://github.com/tmux/tmux/releases).
 
 ### Unzip archive
 

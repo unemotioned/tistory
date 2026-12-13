@@ -4,7 +4,7 @@ How to use the package manager for Arch.
 
 ## See also
 
-- [ArchWiki](https://wiki.archlinux.org/title/Pacman)
+- [ArchWiki – Pacman](https://wiki.archlinux.org/title/Pacman)
 
 ## Table of contents
 

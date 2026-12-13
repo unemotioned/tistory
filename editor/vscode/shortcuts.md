@@ -1,7 +1,7 @@
 # Shortcuts
 
 Followings are
-[Windows shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
+[Visual Studio Code – Windows shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
 
 ---
 
@@ -88,5 +88,5 @@ Followings are
 
 ## See also
 
-- [macOS shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
-- [Linux shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
+- [Visual Studio Code – macOS shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
+- [Visual Studio Code – Linux shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)

@@ -4,7 +4,7 @@ Application launcher.
 
 ## See also
 
-- [GitHub](https://github.com/davatorium/rofi)
+- [GitHub – davatorium/rofi](https://github.com/davatorium/rofi)
 
 ---
 

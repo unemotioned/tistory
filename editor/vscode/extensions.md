@@ -37,7 +37,7 @@ Show diagnostics on editor window.
 
 JavaScript linting.
 
-Read [programming/node/eslint.md](../../programming/node/eslint.md) for more.
+Read [node/eslint.md](../../programming/node/eslint.md) for more.
 
 ## JavaScript(ES6) code snippets
 
@@ -51,7 +51,7 @@ Open HTML files on localhost.
 
 HTML, CSS, JavaScript, Markdown, JSON, etc file formatter.
 
-Read [programming/node/prettier.md](../../programming/node/prettier.md) for
+Read [node/prettier.md](../../programming/node/prettier.md) for
 more.
 
 ## Tabout

@@ -9,13 +9,13 @@
   <img src="../../assets/constant-zach.png" alt="constant-zach.png" width="512px"/>
 </p>
 
-[The day that addition was invented - Zach Star Himself](https://www.youtube.com/watch?v=SYHEdko6RcI)
+[YouTube – The day that addition was invented - Zach Star Himself](https://www.youtube.com/watch?v=SYHEdko6RcI)
 
 ---
 
 ## See also
 
-[Constant Pointer VS. Pointer To A Constant](https://www.youtube.com/watch?v=egvGq3WSF9Y)
+[YouTube – Constant Pointer VS. Pointer To A Constant](https://www.youtube.com/watch?v=egvGq3WSF9Y)
 
 ## Table of contents
 

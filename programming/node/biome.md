@@ -12,6 +12,8 @@ Faster linting and formatting tool chain.
 - [Init](#init)
 - [Commands](#commands)
 - [Configuration](#configuration)
+- [Migration](#migration)
+- [GitHub action](#github-action)
 
 ---
 

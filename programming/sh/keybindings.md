@@ -4,7 +4,7 @@ BASH uses same keybindings EMACS since their both GNU programs.
 
 ## See also
 
-- [Essential Keybindings For Bash, Fish and Zsh - DistroTube](https://www.youtube.com/watch?v=XY5qCQcrHns)
+- [YouTube – Essential Keybindings For Bash, Fish and Zsh - DistroTube](https://www.youtube.com/watch?v=XY5qCQcrHns)
 
 ## Table of contents
 

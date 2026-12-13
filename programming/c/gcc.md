@@ -4,7 +4,7 @@ GNU C Compiler.
 
 ## See also
 
-[gcc(1) - Linux manual page](https://man7.org/linux/man-pages/man1/gcc.1.html)
+[man7.org – gcc](https://man7.org/linux/man-pages/man1/gcc.1.html)
 
 ---
 

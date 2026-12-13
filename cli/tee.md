@@ -4,7 +4,7 @@ Copies standard input to standard output.
 
 ## See also
 
-- [10 Linux Tricks I WISH I Knew Snooner](https://www.youtube.com/watch?v=JjnICN3yW4E)
+- [YouTube – 10 Linux Tricks I WISH I Knew Snooner - StackMonsters](https://www.youtube.com/watch?v=JjnICN3yW4E)
 
 ---
 

@@ -23,4 +23,4 @@ CompileFlags:
 
 ---
 
-Check out [gcc.md](./gcc.md) for more about compile flags.
+Check out [c/gcc.md](./gcc.md) for more about compile flags.

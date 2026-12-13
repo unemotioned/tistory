@@ -1,7 +1,7 @@
 # Keyd
 
 Remap laptop's builtin keyboard and trackball's buttons with
-[keyd](https://github.com/rvaiya/keyd).
+[GitHub – keyd](https://github.com/rvaiya/keyd).
 
 ---
 

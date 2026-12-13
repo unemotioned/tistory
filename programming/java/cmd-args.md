@@ -37,7 +37,7 @@ public class Main {
 
 ## Javac
 
-More about javac from [javac.md](./javac.md)
+More about javac from [java/javac.md](./javac.md)
 
 Compile:
 
@@ -69,7 +69,7 @@ args 2: 123
 ## Maven
 
 Run with
-[exec-maven-plugin](https://mvnrepository.com/artifact/org.codehaus.mojo/exec-maven-plugin):
+[MvnRepository – exec-maven-plugin](https://mvnrepository.com/artifact/org.codehaus.mojo/exec-maven-plugin):
 
 ```sh
 mvn compile
@@ -102,8 +102,8 @@ java -jar target/my-app-1.0.jar foo bar 123
 
 Java libraries for parsing command line arguments.
 
-- [Apache Commons](https://mvnrepository.com/artifact/net.sourceforge.argparse4j/argparse4j)
-- [Argparse4j](https://mvnrepository.com/artifact/net.sourceforge.argparse4j/argparse4j)
-- [Args4j](https://mvnrepository.com/artifact/args4j/args4j)
-- [JCommander](https://mvnrepository.com/artifact/org.jcommander/jcommander)
-- [Picocli](https://mvnrepository.com/artifact/info.picocli/picocli)
+- [MvnRepository – Apache Commons](https://mvnrepository.com/artifact/net.sourceforge.argparse4j/argparse4j)
+- [MvnRepository – Argparse4j](https://mvnrepository.com/artifact/net.sourceforge.argparse4j/argparse4j)
+- [MvnRepository – Args4j](https://mvnrepository.com/artifact/args4j/args4j)
+- [MvnRepository – JCommander](https://mvnrepository.com/artifact/org.jcommander/jcommander)
+- [MvnRepository – Picocli](https://mvnrepository.com/artifact/info.picocli/picocli)

@@ -1,21 +1,23 @@
 # Git
 
-[Official website](https://git-scm.com/)
-
 Version control system developed by
 [Linus Torvalds](https://github.com/torvalds) just about in 2 weeks.
+
+## See also
+
+- [git-scm.com](https://git-scm.com/)
 
 ---
 
 ## Documentation
 
-- [Cherry pick](./cherry-pick.md)
-- [Ignore](./ignore.md)
-- [Pull remote branch](./pull-remote-branch.md)
-- [Reset commit history](./reset-commit-history.md)
-- [Shallow clone](./shallow-clone.md)
-- [Stop tracking ignored](./stop-tracking-ignored.md)
-- [Submodule](./submodule.md)
-- [Upstream](./upstream.md)
-- [Work flow](./work-flow.md)
-- [Worktree](./worktree.md)
+- [git/cherry-pick.md](./cherry-pick.md)
+- [git/ignore.md](./ignore.md)
+- [git/pull-remote-branch.md](./pull-remote-branch.md)
+- [git/reset-commit-history.md](./reset-commit-history.md)
+- [git/shallow-clone.md](./shallow-clone.md)
+- [git/stop-tracking-ignored.md](./stop-tracking-ignored.md)
+- [git/submodule.md](./submodule.md)
+- [git/upstream.md](./upstream.md)
+- [git/work-flow.md](./work-flow.md)
+- [git/worktree.md](./worktree.md)

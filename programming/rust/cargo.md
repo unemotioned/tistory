@@ -73,7 +73,7 @@ cargo build --release
 ```
 
 Checkout
-[unemotioned/guessing-game.rs](https://github.com/unemotioned/guessing-game.rs#guessing-game)
+[GitHub – unemotioned/guessing-game.rs](https://github.com/unemotioned/guessing-game.rs#guessing-game)
 for `Compile vs Build`.
 
 ---

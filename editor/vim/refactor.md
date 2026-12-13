@@ -4,7 +4,7 @@ Refactoring without plugins.
 
 ## See also
 
-[3 Levels of Vim Refactoring - typecraft](https://www.youtube.com/watch?v=oQB8lYUZtrY)
+[YouTube – 3 Levels of Vim Refactoring - typecraft](https://www.youtube.com/watch?v=oQB8lYUZtrY)
 
 ---
 

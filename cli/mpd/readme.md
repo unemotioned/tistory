@@ -4,8 +4,8 @@ Music Player Daemon.
 
 ## See also
 
-- [musicpd.org](https://www.musicpd.org/)
-- [the dream music player, finally. - Bread on Penguins](https://www.youtube.com/watch?v=oTOu7VfXnl8)
+- [Music Player Daemon – musicpd.org](https://www.musicpd.org/)
+- [YouTube – the dream music player, finally. - Bread on Penguins](https://www.youtube.com/watch?v=oTOu7VfXnl8)
 
 ---
 
@@ -38,10 +38,10 @@ audio_output {
 
 ---
 
-1. Download music with [yl-dp](./yt-dlp.md)
+1. Download music with [mpd/yt-dlp.md](./yt-dlp.md)
 
-2. Edit metadata with [eyed3](./eyed3.md)
+2. Edit metadata with [mpd/eyed3.md](./eyed3.md)
    - Set album art for **M4A**(Apple Music) with
-     [atomicparley](./atomicparsley.md)
+     [mpd/atomicparsley.md](./atomicparsley.md)
 
-3. Create playlist and play them with [rmpc](./rmpc.md)
+3. Create playlist and play them with [mpd/rmpc.md](./rmpc.md)

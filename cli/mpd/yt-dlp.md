@@ -4,7 +4,7 @@ A feature-rich command-line video/audio downloader.
 
 ## See also
 
-- [GitHub](https://github.com/yt-dlp/yt-dlp)
+- [GitHub – yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 ## Table of contents
 

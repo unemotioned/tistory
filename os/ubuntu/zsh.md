@@ -20,7 +20,7 @@ chsh -s $(which zsh)
 
 ## Install Oh My Zsh
 
-[OMZ](https://ohmyz.sh/): ZSH framework
+[Oh My Zsh](https://ohmyz.sh/): ZSH framework
 
 ```sh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
@@ -30,12 +30,12 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 ## Install plugins
 
-- [Powerlevel10k](https://github.com/romkatv/powerlevel10k): prompt theme
+- [GitHub – Powerlevel10k](https://github.com/romkatv/powerlevel10k): prompt theme
 
-- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): `FISH`
+- [GitHub – zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): `FISH`
   like suggestions
 
-- [fast syntax highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting):
+- [GitHub – fast syntax highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting):
   faster syntax highlighting compare to `zsh-syntax-highlighting`
 
 ```sh

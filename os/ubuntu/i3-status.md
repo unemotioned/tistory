@@ -30,5 +30,5 @@ bar {
 
 ## Alternative status bars
 
-- [i3status-rs](https://github.com/greshake/i3status-rust)
-- [i3blocks](https://github.com/vivien/i3blocks)
+- [GitHub – i3status-rs](https://github.com/greshake/i3status-rust)
+- [GitHub – i3blocks](https://github.com/vivien/i3blocks)

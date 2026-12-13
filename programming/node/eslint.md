@@ -5,8 +5,8 @@ Find and fix problems in your JavaScript code.
 ## See also
 
 - [eslint.org](https://eslint.org/)
-- [ESLint Quickstart - find errors automatically - freeCodeCamp.org](https://www.youtube.com/watch?v=qhuFviJn-es&t=2s)
-- [How to Setup ESLint in 2026! (Beginner's Guide) - The Common Coder](https://www.youtube.com/watch?v=eieTlMwCwWU)
+- [YouTube – ESLint Quickstart - find errors automatically - freeCodeCamp.org](https://www.youtube.com/watch?v=qhuFviJn-es&t=2s)
+- [YouTube – How to Setup ESLint in 2026! (Beginner's Guide) - The Common Coder](https://www.youtube.com/watch?v=eieTlMwCwWU)
 
 ## Table of contents
 
@@ -83,11 +83,11 @@ npm run lint
 
 Inside `eslint.config.mjs` after the `files {}` block inside `defineConfig([])`:
 
-[no-unused-vars options](https://eslint.org/docs/latest/rules/no-unused-vars#options)
+[ESLint – no-unused-vars options](https://eslint.org/docs/latest/rules/no-unused-vars#options)
 
 ### No unused variables
 
-[configure rules](https://eslint.org/docs/latest/use/configure/rules)
+[ESLint – configure rules](https://eslint.org/docs/latest/use/configure/rules)
 
 - `off`: turn off the rule
 - `warn`: do not trigger exit code 1
@@ -111,7 +111,7 @@ Can be fixed with the `--fix` flag:
 npx eslint --fix
 ```
 
-[rules reference](https://eslint.org/docs/latest/rules/)
+[ESLint – rules reference](https://eslint.org/docs/latest/rules/)
 
 ```json
 [

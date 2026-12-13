@@ -4,7 +4,7 @@ Package manager for macOS.
 
 ## See also
 
-- [brew.sh](https://brew.sh/)
+- [Homebrew – brew.sh](https://brew.sh/)
 
 ## Table of contents
 
@@ -172,7 +172,6 @@ brew untap <username>/<repository>
 
 ### Trust tap
 
-````sh
+```sh
 brew trust <username>/<repository>
-```w trust <username>/<repository>
-````
+```

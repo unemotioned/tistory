@@ -4,8 +4,8 @@ A modern application launcher for Wayland.
 
 ## See also
 
-- [GitHub](https://github.com/abenz1267/walker)
-- [Official Website](https://walkerlauncher.com/)
+- [GitHub – abenz1267/walker](https://github.com/abenz1267/walker)
+- [Walker – Official Website](https://walkerlauncher.com/)
 
 ## Table of contents
 
@@ -33,7 +33,7 @@ yay -S walker-bin
 
 ### Providers
 
-- [GitHub](https://github.com/abenz1267/walker/#features)
+- [GitHub – abenz1267/walker](https://github.com/abenz1267/walker/#features)
 
 ```sh
 yay -S \

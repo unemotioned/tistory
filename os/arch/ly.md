@@ -4,7 +4,7 @@ Minimal display manager.
 
 ## See also
 
-- [GitHub](https://github.com/fairyglade/ly)
+- [GitHub – fairyglade/ly](https://github.com/fairyglade/ly)
 
 ---
 

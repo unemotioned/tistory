@@ -1,7 +1,7 @@
 # Float in binary
 
 C stores floating-point numbers using the
-[IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) standard.
+[Wikipedia – IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) standard.
 
 ## See also
 

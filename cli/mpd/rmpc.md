@@ -4,7 +4,7 @@ Music player client written in Rust.
 
 ## See also
 
-- [GitHub](https://github.com/mierak/rmpc)
+- [GitHub – mierak/rmpc](https://github.com/mierak/rmpc)
 
 ## Table of contents
 

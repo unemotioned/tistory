@@ -4,8 +4,8 @@ Terminal file explorer written in rust.
 
 ## See also
 
-- [Installation](https://yazi-rs.github.io/docs/installation/)
-- [Installation APT](https://yazi-rs.github.io/docs/installation/#apt)
+- [Yazi – Installation](https://yazi-rs.github.io/docs/installation/)
+- [Yazi – Installation APT](https://yazi-rs.github.io/docs/installation/#apt)
 
 ---
 

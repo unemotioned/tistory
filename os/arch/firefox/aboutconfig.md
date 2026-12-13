@@ -77,4 +77,4 @@ xdg-settings set default-web-browser firefox.desktop
 
 ## See also
 
-[betterfox.md](./betterfox.md)
+[firefox/betterfox.md](./betterfox.md)

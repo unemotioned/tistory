@@ -4,7 +4,7 @@ Difference between string as character array and pointer.
 
 ## See also
 
-[String In Char Array VS. Pointer To String Literal](https://youtu.be/Qp3WatLL_Hc)
+[YouTube – String In Char Array VS. Pointer To String Literal](https://youtu.be/Qp3WatLL_Hc)
 
 ## Table of contents
 
@@ -121,4 +121,4 @@ printf("y: %zu\n", strlen(y));
 
 ---
 
-Check out [const pointer](./const-pointer.md) for more.
+Check out [c/const-pointer.md](./const-pointer.md) for more.

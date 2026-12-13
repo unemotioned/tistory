@@ -34,7 +34,7 @@ qmk setup
 
 ## Find keyboard
 
-Example: [MODE Sonnet](https://modedesigns.com/products/sonnet)
+Example: [Mode Designs – MODE Sonnet](https://modedesigns.com/products/sonnet)
 
 `mode/m75h` for hotswap
 

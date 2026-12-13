@@ -6,7 +6,7 @@ All in one place of hyperlinks for programs to download.
 
 ## General software
 
-- [chrome](https://www.google.com/chrome/)
+- [Google – chrome](https://www.google.com/chrome/)
 - [google drive](https://ipv4.google.com/intl/en_zm/drive/download/)
 - [kakaotalk](https://www.kakaocorp.com/page/service/service/KakaoTalk?lang=ko)
 
@@ -29,7 +29,7 @@ All in one place of hyperlinks for programs to download.
 ## Hardware
 
 - [fancontrol](https://getfancontrol.com/)
-- [hardware monitor](https://www.cpuid.com/softwares/hwmonitor.html)
+- [CPUID – hardware monitor](https://www.cpuid.com/softwares/hwmonitor.html)
 - [msi afterburner](https://www.msi.com/Landing/afterburner/graphics-cards)
 - [nvidia experience](https://www.nvidia.com/en-eu/software/nvidia-app/)
 - [openrgb](https://openrgb.org/)
@@ -38,7 +38,7 @@ All in one place of hyperlinks for programs to download.
 
 ## Gaming
 
-- [blizzard](https://download.battle.net/en-us/desktop)
+- [Battle.net – blizzard](https://download.battle.net/en-us/desktop)
 - [discord](https://discord.com/)
 - [steam](https://store.steampowered.com/about/)
 
@@ -46,16 +46,16 @@ All in one place of hyperlinks for programs to download.
 
 ## Development
 
-- [amazon corretto 17](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+- [AWS – amazon corretto 17](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 - [autohotkey](https://www.autohotkey.com/)
 - [eclipse](https://eclipseide.org/)
 - [git](https://git-scm.com/install/windows)
-- [glazewm](https://github.com/glzr-io/glazewm/releases)
-- [intellij](https://www.jetbrains.com/idea/download/?section=windows)
+- [GitHub – glazewm](https://github.com/glzr-io/glazewm/releases)
+- [JetBrains – intellij](https://www.jetbrains.com/idea/download/?section=windows)
 - [nodejs](https://nodejs.org/en)
 - [python](https://www.python.org/downloads/)
 - [sourcetree](https://www.sourcetreeapp.com/)
-- [vscode](https://code.visualstudio.com/download)
+- [Visual Studio Code – vscode](https://code.visualstudio.com/download)
 - [nerdfonts](https://www.nerdfonts.com/font-downloads)
   - firamono nerd font
   - geistmono nerd font

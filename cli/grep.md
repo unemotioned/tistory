@@ -4,7 +4,7 @@ Searches for patterns in each file.
 
 ## See also
 
-- [Man Page - grep](https://man7.org/linux/man-pages/man1/grep.1.html)
+- [man7.org - grep](https://man7.org/linux/man-pages/man1/grep.1.html)
 
 ## Find string inside files
 

@@ -4,7 +4,7 @@ System information fetch program.
 
 ## See also
 
-- [GitHub](https://github.com/fastfetch-cli/fastfetch)
+- [GitHub – fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch)
 
 ## Table of contents
 

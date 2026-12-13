@@ -5,7 +5,7 @@ time from local time to UTC like in Linux.
 
 ## See also
 
-- [Fix time on dual boot - TroubleChute](https://www.youtube.com/watch?v=xO0lPxrtFCw)
+- [YouTube – Fix time on dual boot - TroubleChute](https://www.youtube.com/watch?v=xO0lPxrtFCw)
 
 ---
 

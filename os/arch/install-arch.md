@@ -5,7 +5,7 @@ How to install Arch linux.
 ## See also
 
 - [Arch Wiki - Installation guide](https://wiki.archlinux.org/title/Installation_guide)
-- [How to Install Arch Linux - tony](https://www.youtube.com/watch?v=oeDbo-HRaZo)
+- [YouTube – How to Install Arch Linux - tony](https://www.youtube.com/watch?v=oeDbo-HRaZo)
 
 ## Table of contents
 
@@ -231,14 +231,14 @@ pacstrap -K /mnt base linux linux-firmware intel-ucode xf86-video-intel sudo vim
 
 - `-K`: initialize with fresh pacman keyring
 
-- [`base`](https://archlinux.org/packages/core/any/base)
+- [Arch Linux – `base`](https://archlinux.org/packages/core/any/base)
   : essential userspace utilities for minimal linux system
 
 - `linux`: standard linux kernel
 
 - `linux-firmware`: firmware for gpu, wifi, bt and hardwares
 
-- `intel-ucode`: [microcode](https://wiki.archlinux.org/title/Microcode) for
+- `intel-ucode`: [ArchWiki – microcode](https://wiki.archlinux.org/title/Microcode) for
   intel cpu (`amd-ucode` for amd)
 
 - `xf86-video-intel`: gpu driver for integrated intel gpu (`xf86-video-amdgpu`

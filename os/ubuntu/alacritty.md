@@ -5,7 +5,7 @@ A fast, cross-platform, [OpenGL](https://www.opengl.org/) terminal emulator.
 ## See also
 
 - [alacritty.org](https://alacritty.org/)
-- [GitHub](https://github.com/alacritty/alacritty)
+- [GitHub – alacritty/alacritty](https://github.com/alacritty/alacritty)
 
 ---
 
