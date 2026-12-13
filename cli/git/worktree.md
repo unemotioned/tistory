@@ -1,11 +1,16 @@
 # Worktree
 
-When you have uncommitted changes but have to work on something else.
+Work on other task when there is uncommitted changes.
+
+## See also
+
+- [Git - worktree](https://git-scm.com/docs/git-worktree)
 
 ## Table of contents
 
 - [List worktrees](#list-worktrees)
 - [Create worktree](#create-worktree)
+- [Merge changes](#merge-changes)
 - [Remove worktree](#remove-worktree)
 - [Prune](#prune)
 
@@ -21,18 +26,28 @@ git worktree list
 
 ## Create worktree
 
-Create `foo` project that have `feature/bar` branch checked out.
-
 ```sh
-git worktree add ../foo -b feature/bar
+# Add worktree with branch named after the worktree
+git worktree add ../foo
 
-git worktree add ../foo feature/bazz # use existing branch (must be different branch from current one)
+# Add worktree using existing branch
+git worktree add ../baz feature/baz
 
-git worktree add ../foo # new worktree that create and checkout branch foo
+# Create new branch when adding worktree
+git worktree add ../bar -b feature/bar
 ```
 
-1. Open the worktree as separate project.
-2. Edit and commit normally from new worktree.
+`cd` into newly created worktree and work as regular repository.
+
+> [!NOTE]
+> Different worktrees cannot check out the same branch simultaneously.
+
+---
+
+## Merge changes
+
+1. Navigate back to the original worktree.
+2. `merge` or `rebase` commits from worktree as regular branch.
 
 ---
 
@@ -41,16 +56,17 @@ git worktree add ../foo # new worktree that create and checkout branch foo
 ```sh
 git worktree remove ../foo
 
-git branch -d feature/bar # remove merged
-
-git branch -D feature/bar # or remove unmerged
+# Delete branch afterward
+git branch -d foo
 ```
 
 ---
 
 ## Prune
 
-Clean up stale worktree metadata.
+When worktree directory is removed with `rm -rf` instead of `git worktree remove`.
+
+Remove stale worktree metadata:
 
 ```sh
 git worktree prune
