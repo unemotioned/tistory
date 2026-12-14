@@ -2,6 +2,11 @@
 
 From install media to normal storage USB on Arch.
 
+## See also
+
+- [man7.org - cfdisk(8)](https://man7.org/linux/man-pages/man8/cfdisk.8.html)
+- [man7.org - lsblk(8)](https://man7.org/linux/man-pages/man8/lsblk.8.html)
+
 ## Table of contents
 
 - [Prerequisite](#prerequisite)
@@ -14,7 +19,13 @@ From install media to normal storage USB on Arch.
 
 ## Prerequisite
 
-- `exfatprogs`: exFAT utility
+Check `mkfs.extfat` is available:
+
+```sh
+which mkfs.exfat
+```
+
+Install `exfatprogs` (exFAT utility) if needed:
 
 ```sh
 sudo pacman -Syu exfatprogs
@@ -43,10 +54,19 @@ sda           8:0    1 114.6G  0 disk
 
 ## Unmount partitions
 
+> [!IMPORTANT]
+> Replace disk name `sda` with your actual device name. Such as `sdb` or `nvme`.
+
 Unmount all partitions inside the USB:
 
 ```sh
 sudo umount /dev/sda*
+```
+
+Or explicitly:
+
+```sh
+sudo umount /dev/sda1 /dev/sda2 /dev/sda3 /dev/sda4
 ```
 
 ---
@@ -54,13 +74,18 @@ sudo umount /dev/sda*
 ## New partition table
 
 ```sh
-sudo fdisk /dev/sda
+sudo cfdisk /dev/sda
 ```
 
-1. Press `g`: new GPT partition
-2. Press `n`: new partition
-3. Press `Enter` x3: USB into one partition
-4. Press `w`: write and exit
+> [!TIP]
+> Navigate with `H, J, K and L` or arrow keys. Select menu by typing first letter
+> of menu as capital (e.g. `Shift + W` to select `Write`).
+
+1. If prompted to select a label type select `gpt`.
+2. Create new partition.
+3. Select `Microsoft basic data` for type. To format with `efFAT` which is cross
+   compatible.
+4. Write and quit.
 
 ---
 
@@ -68,4 +93,20 @@ sudo fdisk /dev/sda
 
 ```sh
 sudo mkfs.exfat /dev/sda1
+```
+
+Verify:
+
+```sh
+lsblk -f
+```
+
+- `-f (--fs)`: output filesystem info
+
+Example output:
+
+```text
+NAME        FSTYPE LABEL UUID
+sda
+└─sda1 exfat        xxxx-xxxx
 ```
