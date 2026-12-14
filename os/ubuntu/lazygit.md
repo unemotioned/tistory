@@ -4,32 +4,27 @@ Git TUI wrapper.
 
 ## See also
 
-- [github - debian and ubuntu](https://github.com/jesseduffield/lazygit?tab=readme-ov-file#debian-and-ubuntu)
-- [github - config](https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md)
+- [GitHub - jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)
+  - [Binary Releases](https://github.com/jesseduffield/lazygit?tab=readme-ov-file#binary-releases)
+  - [User Config](https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md)
 
 ---
 
-## Installation
+## Install
 
-```bash
-LAZYGIT_VERSION=$(curl -s "https://api.github.com/repos/jesseduffield/lazygit/releases/latest" | \grep -Po '"tag_name": *"v\K[^"]*')
-curl -Lo lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/download/v${LAZYGIT_VERSION}/lazygit_${LAZYGIT_VERSION}_Linux_x86_64.tar.gz"
-tar xf lazygit.tar.gz lazygit
-sudo install lazygit -D -t /usr/local/bin/
-```
+> [!NOTE]
+> Uninstall `lazygit` installed with package manager first.
 
-Remove temporary files after install:
+Install from binary release to get latest version:
 
 ```sh
-rm ~/lazygit ~/lazygit.tar.gz
+curl -fsSL https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/install.sh | sh
 ```
 
 ---
 
-## Reinstall
-
-Remove `lazygit` at `/usr/local/bin` and run the install scripts again.
+## Uninstall
 
 ```sh
-sudo rm /usr/local/bin/lazygit
+sudo rm -rf $(which lazygit)
 ```
