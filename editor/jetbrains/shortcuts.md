@@ -20,8 +20,8 @@
 | 16  | Show Context Actions | `Alt + Enter`              | `Opt + Enter`              |
 | 17  | Next Error           | `F2`                       | -                          |
 | 18  | Prev Error           | `Shift + F2`               | -                          |
-| 19  | Next Change          | `Ctl + Alt + Shift + Up`   | `Opt + Cmd + Shift + Up`   |
-| 20  | Prev Change          | `Ctl + Alt + Shift + Down` | `Opt + Cmd + Shift + Down` |
+| 19  | Next Change          | `Ctrl + Alt + Shift + Up`   | `Opt + Cmd + Shift + Up`   |
+| 20  | Prev Change          | `Ctrl + Alt + Shift + Down` | `Opt + Cmd + Shift + Down` |
 
 > [!NOTE]
 > `-` means same shortcut.

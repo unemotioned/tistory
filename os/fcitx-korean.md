@@ -50,7 +50,7 @@ sudo apt install fonts-noto-cjk
 - Set `Trigger Input Method` to **Right Alt (R_Alt)**
 - Disable `Show Input Method Information when switch input method`.
 
-![fcitx-config](../assets/fcitx-config.png)
+![fcitx-config](/assets/fcitx-config.png)
 
 ---
 

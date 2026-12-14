@@ -38,10 +38,10 @@ audio_output {
 
 ---
 
-1. Download music with [mpd/yt-dlp.md](./yt-dlp.md)
+1. Download music with [yt-dlp](yt-dlp.md)
 
-2. Edit metadata with [mpd/eyed3.md](./eyed3.md)
+2. Edit metadata with [eyed3](eyed3.md)
    - Set album art for **M4A**(Apple Music) with
-     [mpd/atomicparsley.md](./atomicparsley.md)
+     [atomicparsley](atomicparsley.md)
 
-3. Create playlist and play them with [mpd/rmpc.md](./rmpc.md)
+3. Create playlist and play them with [rmpc.md](rmpc.md)

@@ -4,7 +4,7 @@ Windows filesystem management command-line utility.
 
 ## See also
 
-- [windows/recovery-part.md](./recovery-part.md)
+- [recovery-part.md](recovery-part.md)
 
 ## Table of contents
 
@@ -103,7 +103,7 @@ select partition 3
 delete partition
 ```
 
-Override to delete protected partition (e.g EFI):
+Override to delete protected partition (e.g. EFI):
 
 ```ps1
 delete partition override
@@ -116,7 +116,7 @@ delete partition override
 > [!WARNING]
 > `clean` command will delete every data from the disk.
 
-Remove every partitions from the disk.
+Remove every partition from the disk.
 
 ```ps1
 select disk 4

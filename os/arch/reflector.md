@@ -92,7 +92,7 @@ sudo systemd-analyze verify reflector.timer
 
 ### Edit arguments
 
-Reflecotr arguments to run on scheduled time.
+Reflector arguments to run on scheduled time.
 
 Edit arguments inside `/etc/xdg/reflector/reflector.conf` to match command from
 [Update Mirror List](#update-mirror-list).

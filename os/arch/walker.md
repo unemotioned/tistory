@@ -106,7 +106,7 @@ hl.bind(mainMod .. ' + C', hl.dsp.exec_cmd('walker -m calc'))
 Use provider after launcher default walker.
 
 - **Calculator**: `=`
-- **Clipboard Historyi**: `:`
-- **Symbol Pikceri**: `.`
-- **Provider Listi**: `;`
+- **Clipboard History**: `:`
+- **Symbol Picker**: `.`
+- **Provider List**: `;`
 - **Websearch**: just search

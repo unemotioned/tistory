@@ -11,7 +11,7 @@ Using **Boolean** type in C.
 ```
 
 - `false`: 0
-- `true`: Anything else then 0, but 1 conventionally.
+- `true`: Anything else than 0, but 1 conventionally.
 
 ```c
 bool im_ready = true;

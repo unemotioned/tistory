@@ -47,7 +47,7 @@ qmk list-keyboards | grep -i "mode/m75h"
 ## Create keymap
 
 - `mode/m75h`: Result of `list-keyboards` command.
-- `sonnet`: Name your choice. Which will the the final directory.
+- `sonnet`: Name your choice. Which will be the final directory.
 
 ```sh
 qmk new-keymap -kb mode/m75h -km sonnet
@@ -55,7 +55,7 @@ qmk new-keymap -kb mode/m75h -km sonnet
 
 ### Keymap directory
 
-Save this directory at somewhere.
+Save this directory somewhere.
 
 ```sh
 /Users/unemotioned/qmk_firmware/keyboards/mode/m75h/keymaps/sonnet
@@ -93,7 +93,7 @@ qmk flash -kb mode/m75h -km sonnet
 
 ### MODE Sonnet
 
-The mode sonnet does not shows up on finder like other keyboards when reset
+The Mode Sonnet does not show up in Finder like other keyboards when reset
 button is pressed.
 
 #### VIA

@@ -16,6 +16,8 @@ Open help document:
 :h find<CR>
 ```
 
+## Starstar
+
 Fuzzy search file:
 
 ```vim
@@ -33,13 +35,17 @@ Add downward path:
 > [!NOTE]
 > Read `:h starstar` for more.
 
-Open in hor/vert split:
+## Open in split
+
+Open in horizontal split:
 
 ```vim
-" open in horizontal split
 :sfin bar.md<CR>
+```
 
-" open in vertical split
+Open in vertical split:
+
+```vim
 :vertical sfin baz.md<CR>
 ```
 

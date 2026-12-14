@@ -18,7 +18,7 @@ must be configured directly through the X server.
 
 ## Xorg config directory
 
-Create the directory if it does not exists already:
+Create the directory if it does not exist already:
 
 ```sh
 sudo mkdir -p /etc/X11/xorg.conf.d/
@@ -82,7 +82,7 @@ sudo touch /usr/X11/xorg.conf.d/20-intel.conf
 Add the following content:
 
 > [!IMPORTANT]
-> Set the value fo the `Backlight` option to the output of the
+> Set the value of the `Backlight` option to the output of the
 > [Find backlight device](#find-backlight-device) command.
 
 ```conf

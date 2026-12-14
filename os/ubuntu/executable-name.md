@@ -46,7 +46,7 @@ ln -sf "$(command -v fdfind)" ~/.local/bin/fd
 ```
 
 - `ln (Link Name)`: make links between files
-- `-s (--Symbolic)`: make symbolic link instead of hard mark
+- `-s (--Symbolic)`: make symbolic link instead of hard link
 - `-f (--Force)`: remove existing destination files
 
 ---

@@ -1,7 +1,12 @@
 # Shortcuts
 
-Followings are
+The following are
 [Visual Studio Code – Windows shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
+
+## See also
+
+- [Visual Studio Code – macOS shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
+- [Visual Studio Code – Linux shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
 
 ---
 
@@ -39,7 +44,7 @@ Followings are
 | Shortcut                | Action                   |
 | ----------------------- | ------------------------ |
 | Ctrl + W                | `Close tab`              |
-| Ctrl + Shift + W        | `Close every tabs`       |
+| Ctrl + Shift + W        | `Close all tabs`         |
 | Ctrl + Shift + T        | `Reopen closed tab`      |
 | Ctrl + 1/2/3...         | `Select pane`            |
 | Ctrl + \ (backslash)    | `Duplicate tab to right` |
@@ -83,10 +88,3 @@ Followings are
 | Ctrl + K, Z                                    | `Zen mode`      |
 | Command Palette → View: Toggle Centered Layout | `Center editor` |
 | Command Palette → Developer: Reload Window     | `Reload`        |
-
----
-
-## See also
-
-- [Visual Studio Code – macOS shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf)
-- [Visual Studio Code – Linux shortcuts](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)

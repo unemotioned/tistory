@@ -53,10 +53,10 @@ npx @biomejs/biome init
 
 ```sh
 # format
-npx @biomjsbiome format --write .
+npx @biomejs/biome format --write .
 
 # lint and apply safe fix
-npx @biomjsbiome lint --write .
+npx @biomejs/biome lint --write .
 
 # format, organize imports and lint
 npx @biomejs/biome check --write .

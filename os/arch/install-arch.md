@@ -56,7 +56,7 @@ Choose available font from `/usr/share/kbd/consolefonts/`
 setfont ter-132b
 ```
 
-- `ter`: termius font family
+- `ter`: Terminus font family
 - `132`: font size
 - `b`: bold
 
@@ -183,7 +183,7 @@ swapon /dev/nvme0n1p2
 - `/mnt`: temporary mounting point for filesystem which will become `/` after
   installation
 
-- `--mkdir (-m)`: make the directory mounting to if it doesn't exists
+- `--mkdir (-m)`: make the directory to mount if it doesn't exist
 
 ---
 
@@ -236,7 +236,7 @@ pacstrap -K /mnt base linux linux-firmware intel-ucode xf86-video-intel sudo vim
 
 - `linux`: standard linux kernel
 
-- `linux-firmware`: firmware for gpu, wifi, bt and hardwares
+- `linux-firmware`: firmware for gpu, wifi, bt and hardware
 
 - `intel-ucode`: [ArchWiki – microcode](https://wiki.archlinux.org/title/Microcode) for
   intel cpu (`amd-ucode` for amd)
@@ -263,7 +263,7 @@ pacstrap -K /mnt nvidia-open nvidia-utils nvidia-settings mesa
 pacstrap -K /mnt vulkan-radeon lib32-mesa lib32-vulkan-radeon
 ```
 
-- `volkan-radeon`: Vulkan driver
+- `vulkan-radeon`: Vulkan driver
 - `lib32-mesa`: 32-bit OpenGL support
 - `lib32-vulkan-radeon`: 32-bit Vulkan support
 
@@ -486,7 +486,7 @@ To add `Windows Boot Manager` to GRUB menu for dual-booting Windows and Linux
 pacman -S os-prober
 ```
 
-Uncommnet the following line from `/etc/default/grub`
+Uncomment the following line from `/etc/default/grub`
 
 ```sh
 GRUB_DISABLE_OS_PROBER=false
@@ -528,17 +528,17 @@ pacman -S \
 ```
 
 - `xorg-server`: X11 display server
-- `xorg-xiint`: provide `startx` to start X11 session manually
+- `xorg-xinit`: provide `startx` to start X11 session manually
 
 ### Install hyprland
 
 Install hyprland and some necessary packages:
 
 ```sh
-pacman -S hyprland xorg-xhyprland networkmanager brightnessctl git kitty ttf-jetbrains-mono-nerd
+pacman -S hyprland xorg-xwayland networkmanager brightnessctl git kitty ttf-jetbrains-mono-nerd
 ```
 
-- `xorg-xhyprland`: compatibility with X11 window manager on hyprland
+- `xorg-xwayland`: compatibility with X11 window manager on hyprland
 
 ### Enable networkmanager
 

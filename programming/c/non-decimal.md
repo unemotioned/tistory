@@ -75,4 +75,4 @@ int hex = 0xA; // 10 (16)
 ---
 
 How to print in **Binary**, **Octal** or **Hexadecimal**:
-[c/printf.md](./printf.md#non-decimal)
+[printf.md](printf.md#non-decimal)

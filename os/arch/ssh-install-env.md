@@ -96,5 +96,5 @@ IP address with `UP` status is the one.
 ssh root@192.168.0.25
 ```
 
-1. accept host fingerprint if need to
+1. accept host fingerprint if needed
 2. enter root password of machine you ssh into

@@ -30,7 +30,7 @@ You can install most fonts with package managers.
 Variable width font.
 
 - `Times New Roman`: Try this on graphical code editors, such as VSCode
-- `Times Newer Roman`: Slightly wider then _Times New Roman_
+- `Times Newer Roman`: Slightly wider than _Times New Roman_
 
 ---
 

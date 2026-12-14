@@ -105,7 +105,7 @@ Settings > Editor > General > Code Completion > **Popup**
 ## Light bulb
 
 Settings > Editor > General > Appearance > _Code Assistance_ > disable
-`Show intension bulb`
+`Show intention bulb`
 
 ---
 

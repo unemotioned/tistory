@@ -5,7 +5,7 @@ How to remove and recover the `recovery partition`.
 ## See also
 
 - [YouTube – Fix "Can't Extend C Drive with Unallocated Space" in Windows 10/11 - Techy Druid](https://www.youtube.com/watch?v=K76z0gQm9oA)
-- [windows/diskpart.md](./diskpart.md)
+- [diskpart.md](diskpart.md)
 
 ## Table of contents
 
@@ -68,7 +68,7 @@ Then assign previously used `ID` and `Attributes` values:
 ```ps1
 set id={copied-id-value}
 
-gpt attributes={copied-attirb-value}
+gpt attributes={copied-attr-value}
 
 exit
 

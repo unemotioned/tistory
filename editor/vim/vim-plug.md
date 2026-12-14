@@ -32,6 +32,6 @@ call plug#end()
 Source `.vimrc` and install:
 
 ```sh
-:source ~/.vimrc # or :so
+:source ~/.vimrc # or :so %
 :PlugInstall
 ```

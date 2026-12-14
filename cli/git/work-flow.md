@@ -8,7 +8,7 @@ Commit, pull and push workflow using a tracking (main) and local (dev) branch.
 
 Drawn with [Draw.io](https://www.drawio.com/).
 
-![git-flow.png](../../assets/git-flow.png)
+![git-flow.png](/assets/git-flow.png)
 
 > [!NOTE]
 > Not necessarily have to pull again right after confirming that there was no
@@ -32,7 +32,7 @@ git rebase main
 ```
 
 > [!TIP]
-> Prefer `switch` instead of `checkout` now a days.
+> Prefer `switch` instead of `checkout` nowadays.
 
 ### Commit and push
 

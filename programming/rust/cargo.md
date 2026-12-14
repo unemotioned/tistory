@@ -42,7 +42,7 @@ cargo --version
 ```sh
 cargo new <project-name>
 
-# inside a existing directory
+# inside an existing directory
 cargo init
 ```
 
@@ -125,7 +125,7 @@ cargo clean
 
 ## Check compilation
 
-Check project compile without error, faster than `cargo build`.
+Check the project compiles without error, faster than `cargo build`.
 
 ```sh
 cargo check

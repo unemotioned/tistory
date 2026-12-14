@@ -1,11 +1,11 @@
-# Insert
+# Insert mode
 
 Keybinds in insert mode. Which resembles Emacs keybindings.
 
 ## See also
 
 - [YouTube – Stop leaving Insert mode - Vimothee](https://www.youtube.com/watch?v=srthFK9hr_M)
-- [sh/keybindings.md](../../programming/sh/keybindings.md)
+- [sh/keybindings.md](/programming/sh/keybindings.md)
 
 ---
 
@@ -50,7 +50,7 @@ Keybinds in insert mode. Which resembles Emacs keybindings.
 | `ctrl + t` | Indent  |
 | `ctrl + d` | Outdent |
 
-- Where ever your cursor position is on the line.
+- Wherever your cursor position is on the line.
 
 ---
 

@@ -1,6 +1,6 @@
 # Exit codes
 
-`0 ~ 255`: Any none-zero value signals an error.
+`0 ~ 255`: Any non-zero value signals an error.
 
 | Code  | Meaning                       |
 | ----- | ----------------------------- |

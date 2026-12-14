@@ -24,7 +24,7 @@ public void checkFile(String fileName) {
   } else if (file.isDirectory()) {
     System.out.println(file + " is a directory");
   } else if (!file.exists()) {
-    System.out.println(file + " doesn't exists");
+    System.out.println(file + " doesn't exist");
   }
 }
 ```

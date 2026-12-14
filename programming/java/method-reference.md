@@ -4,7 +4,7 @@ Passing a reference of a method without invoking it.
 
 ## See also
 
-[Geeks for Geeks - Java Method Reference](https://www.geeksforgeeks.org/java/java-method-references/)
+- [Geeks for Geeks - Java Method Reference](https://www.geeksforgeeks.org/java/java-method-references/)
 
 ---
 

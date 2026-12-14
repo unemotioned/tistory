@@ -1,6 +1,6 @@
 # Version
 
-Change Java version when there is multiple JDKs installed.
+Change Java version when multiple JDKs are installed.
 
 ## Table of contents
 

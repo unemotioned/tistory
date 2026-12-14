@@ -1,6 +1,6 @@
 # Fprint
 
-How to register finger prints on Linux with
+How to register fingerprints on Linux with
 [fprint](https://fprint.freedesktop.org/).
 
 ---

@@ -57,7 +57,7 @@ int main(void){
 
 ## Typedef
 
-- Declare anonymous enum and then give it a alias.
+- Declare anonymous enum and then give it an alias.
 - Later you can reference it without `enum` keyword.
 
 ```c

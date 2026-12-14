@@ -1,6 +1,6 @@
 # Struct
 
-Something close to **class** in objective programming.
+Something close to **class** in object-oriented programming.
 
 ---
 

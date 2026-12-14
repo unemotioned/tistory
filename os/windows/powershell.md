@@ -106,7 +106,7 @@ mv "original-path" "new-path"
 ## Delete file or folder
 
 - **Folder**
-  - `-Recurse`: for none-empty folder
+  - `-Recurse`: for non-empty folder
   - `-Force`: hidden/read-only files
 
 ```ps1

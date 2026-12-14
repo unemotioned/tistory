@@ -24,7 +24,7 @@ Arguments in order:
 - `Base`: Array to sort.
 - `NumOfElements`: Number of elements in the base array.
 - `SizeOfElements`: Data type size of elements.
-- `CompareFunction`: How to compare each elements which return int type.
+- `CompareFunction`: How to compare each element which returns int type.
 
 ---
 

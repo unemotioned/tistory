@@ -7,4 +7,4 @@ fi
 ```
 
 - `&>`: redirect both stdout and stderr
-- `/dev/null`: discord output
+- `/dev/null`: discard output

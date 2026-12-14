@@ -5,6 +5,7 @@ Terminal Multiplexer.
 ## See also
 
 - [GitHub – tmux/tmux](https://github.com/tmux/tmux)
+- [YouTub - you need to learn tmux RIGHT NOW!! - NetworkChuck](https://www.youtube.com/watch?v=nTqu6w2wc68)
 
 ## Table of contents
 
@@ -65,7 +66,7 @@ Add following lines inside `~/.tmux.conf`:
 ```conf
 set -g @plugin 'tmux-plugins/tpm'
 
-# 3rd party plugins and its config goes here
+# third-party plugins and their config go here
 
 # make sure this line is at bottom of file
 run -b '~/.tmux/plugins/tpm/tpm'

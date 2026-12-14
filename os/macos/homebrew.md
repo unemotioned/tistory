@@ -89,7 +89,7 @@ brew deps --recursive <pkg>
 
 ### Reverse dependency
 
-Packages that depends on a package.
+Packages that depend on a package.
 
 ```sh
 brew uses <pkg>

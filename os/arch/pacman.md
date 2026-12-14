@@ -47,7 +47,7 @@ sudo pacman -Syyu
 ```
 
 > [!TIP]
-> Reboot is recommended for upgrades to upply to the system.
+> Reboot is recommended for upgrades to apply to the system.
 
 Recommended way to install packages:
 
@@ -128,7 +128,7 @@ pacman -Ss <pkg-name>
 ### From installed
 
 ```sh
-# query every installed packages
+# query all installed packages
 pacman -Q
 
 # explicitly installed

@@ -65,7 +65,7 @@ yt-dlp -x --audio-format mp3 "<URL>"
 
 To guarantee output in **MP4** format.
 
-Inside `~./config/yt-dlp/config`:
+Inside `~/.config/yt-dlp/config`:
 
 ```txt
 -f "bv[ext=mp4]+ba[ext=m4a]/b[ext=mp4]"

@@ -2,6 +2,10 @@
 
 Configure advanced settings.
 
+## See also
+
+[betterfox.md](betterfox.md)
+
 ## Table of contents
 
 - [Advanced settings](#advanced-settings)
@@ -9,7 +13,6 @@ Configure advanced settings.
 - [Disable fullscreen notification](#disable-fullscreen-notification)
 - [Disable menubar](#disable-menubar)
 - [Set to default](#set-to-default)
-- [See also](#see-also)
 
 ---
 
@@ -25,7 +28,7 @@ about:config
 
 ## Open tabs in background
 
-Middle clicking items in the bookmark while staying in current tab.
+Middle-clicking items in the bookmark while staying in current tab.
 
 Search:
 
@@ -72,9 +75,3 @@ xdg-settings get default-web-browser
 # set default browser to firefox
 xdg-settings set default-web-browser firefox.desktop
 ```
-
----
-
-## See also
-
-[firefox/betterfox.md](./betterfox.md)

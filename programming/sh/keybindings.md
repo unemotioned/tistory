@@ -1,6 +1,6 @@
 # Keybindings
 
-BASH uses same keybindings EMACS since their both GNU programs.
+BASH uses the same keybindings as Emacs since they're both GNU programs.
 
 ## See also
 

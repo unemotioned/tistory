@@ -62,6 +62,6 @@ All in one place of hyperlinks for programs to download.
   - hack nerd font
   - iosevka nerd font
   - jetbrainsmono nerd font
-  - meslolg nerd font
+  - MesloLGS nerd font
   - robotomono nerd font
   - symbols nerd font

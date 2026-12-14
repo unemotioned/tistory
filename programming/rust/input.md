@@ -40,7 +40,7 @@ fn get_user_input() {
   `expect("Failed to flush stdout")`
 - `&mut input` mutable reference to input variable to borrow and edit without
   owning it
-- `trim()` return `&str` slice without leading and trailing whitespaces
+- `trim()` returns `&str` slice without leading and trailing whitespaces
 
 ```rust
 // into owned string
@@ -61,7 +61,7 @@ fn get_int() {
     .read_line(&mut input)
     .expect("Failed to read line");
 
-  let n: i32 = input.trim().parse().expect("Enter a integer type");
+  let n: i32 = input.trim().parse().expect("Enter an integer type");
 }
 ```
 

@@ -68,7 +68,7 @@ fastfetch --help <module>-format
 fastfetch -h disk-format
 ```
 
-- Change `<module>` to module names from `--list-modules` all in lower cases.
+- Change `<module>` to module names from `--list-modules` all in lowercase.
 
 ---
 

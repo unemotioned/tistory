@@ -49,7 +49,7 @@ git submodule status
 
 ## Update submodules
 
-To commit recorded by the parent repository:
+Update to the commit recorded by the parent repository:
 
 ```sh
 git submodule update --init --recursive

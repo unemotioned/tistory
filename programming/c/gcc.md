@@ -4,7 +4,7 @@ GNU C Compiler.
 
 ## See also
 
-[man7.org – gcc](https://man7.org/linux/man-pages/man1/gcc.1.html)
+- [man7.org – gcc](https://man7.org/linux/man-pages/man1/gcc.1.html)
 
 ---
 
@@ -15,7 +15,7 @@ gcc -std=c23 -Wall -Wextra -pedantic -O2 main.c -o a
 ```
 
 - `-std=`: determines the language standard
-  - `c99`: no need to `return 0;` at then end of main
+  - `c99`: no need to `return 0;` at the end of main
   - `c11`: portable and modern enough without being too new
   - `c23`: `void` and empty params behaves exactly the same
 

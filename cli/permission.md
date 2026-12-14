@@ -56,7 +56,7 @@ The very first character indicates the file type.
 - `-`: regular file
 - `d`: directory
 - `l`: symbolic link
-- `c`: character device - **stream** transfer data one character/byte at a time
+- `c`: character device - **stream** transfers data one character/byte at a time
 - `b`: block device - **storage device**
 - `s`: socket - communication between processes
 - `p`: named pipe (FIFO) - methods for processes to send data to each other

@@ -1,7 +1,7 @@
 # Standard streams
 
 Default channels a program uses to receive input, produce output and report
-errors. That can be redirected to fies or other programs.
+errors. That can be redirected to files or other programs.
 
 ---
 
@@ -17,7 +17,7 @@ errors. That can be redirected to fies or other programs.
 
 ## File descriptor
 
-File descriptors 0, 1 and 2 is reserved as POSIX convention.
+File descriptors 0, 1 and 2 are reserved as POSIX convention.
 
 ```c
 #include <fcntl.h>

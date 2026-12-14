@@ -12,7 +12,7 @@ Music player client written in Rust.
 - [Usage](#usage)
   - [Start](#start)
   - [Pause](#pause)
-  - [Rescane](#rescane)
+  - [Rescan](#rescan)
 - [Keybinds](#keybinds)
   - [Add to queue](#add-to-queue)
   - [Create playlist](#create-playlist)
@@ -51,12 +51,12 @@ pkill mpd
 > [!NOTE]
 > You must restart the `mpd` manually after this to listen to this again.
 
-### Rescane
+### Rescan
 
 Rescan music library after downloading music or relocating them.
 
 ```sh
-rmpc rescane
+rmpc rescan
 ```
 
 ---

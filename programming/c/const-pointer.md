@@ -6,7 +6,7 @@
 > _Because it changes everything_
 
 <p align="center">
-  <img src="../../assets/constant-zach.png" alt="constant-zach.png" width="512px"/>
+  <img src="/assets/constant-zach.png" alt="constant-zach.png" width="512px"/>
 </p>
 
 [YouTube – The day that addition was invented - Zach Star Himself](https://www.youtube.com/watch?v=SYHEdko6RcI)
@@ -110,6 +110,6 @@ z_p = &x; // Error
 
 | Type                         | Value     | Pointer   |
 | ---------------------------- | --------- | --------- |
-| `Const Pointer to Non-Const` | Mutable   | Imutable  |
+| `Const Pointer to Non-Const` | Mutable   | Immutable |
 | `Pointer to Const`           | Immutable | Mutable   |
 | `Const Pointer to Const`     | Immutable | Immutable |

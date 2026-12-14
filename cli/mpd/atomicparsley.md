@@ -1,6 +1,6 @@
 # AtomicParsley
 
-How to setup album art for **M4A file**(apple music).
+How to setup album art for **M4A file** (Apple Music).
 
 ## See also
 
@@ -24,4 +24,4 @@ atomicparsley '01 CLOUDS.m4a' --artwork clouds.png
 
 set `cloud.png` image as artwork of `01 CLOUDS.m4a` music file.
 
-You can use [mpd/eyed3.md](./eyed3.md) to set album art for MP3 or MP4 files.
+You can use [eyed3.md](eyed3.md) to set album art for MP3 or MP4 files.

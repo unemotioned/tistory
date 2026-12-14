@@ -1,12 +1,24 @@
 # Global
 
+## Synopsis
+
 ```vim
 :g/<pattern>/<cmd>
 ```
 
+## See also
+
+- [YouTube - Mastering The :g Command - Vim Tips & Tricks - Marco Peluso](https://www.youtube.com/watch?v=PDYpP22wAow)
+
+---
+
 ## Print matching lines
 
-`p` at cmd, or nothing, will print by default.
+```vim
+:g/foobar/p
+```
+
+- you can omit `p` and still it will print by default
 
 ---
 
@@ -17,7 +29,7 @@ Delete every line with a matching pattern:
 ```vim
 :g/vscode/d
 
-" case insensitive with "i" option
+" case insensitive with `i` option
 :g/vscode/id
 ```
 
@@ -31,7 +43,8 @@ You can use the `normal` command with `global`:
 :g/neovim/norm A is awesome
 ```
 
-- Add `A is Awesome` at the end of lines that contain `neovim`.
+- `A`: insert mode at the end of line
+- add `is Awesome` at the end of lines that contain `neovim`
 
 ---
 
@@ -42,3 +55,5 @@ Delete every line that does not contain the string `vim`:
 ```vim
 :v/vim/d
 ```
+
+- `v`: reverse

@@ -7,6 +7,10 @@ Download from : [Visual Studio Code – code.visualstudio.com](https://code.visu
 > [!NOTE]
 > **Visual Studio** and **Visual Studio Code** are different programs.
 
+## See also
+
+- [Visual Studio Code documentation](https://code.visualstudio.com/docs)
+
 ---
 
 ## Terminal commands
@@ -27,13 +31,7 @@ Read [windows/powershell.md](/os/windows/powershell.md) for more.
 
 ## Documentation
 
-- [vscode/shortcuts.md](./shortcuts.md)
-- [vscode/extensions.md](./extensions.md)
-- [vscode/settings.md](./settings.md)
-- [vscode/keyboard-shortcuts.md](./keyboard-shortcuts.md)
-
----
-
-## See also
-
-- [Visual Studio Code documentation](https://code.visualstudio.com/docs)
+- [shortcuts.md](shortcuts.md)
+- [extensions.md](extensions.md)
+- [settings.md](settings.md)
+- [keyboard-shortcuts.md](keyboard-shortcuts.md)

@@ -12,7 +12,7 @@ Enable the service:
 sudo systemctl enable --now fstrim.timer
 ```
 
-- will trim ssd every once a week
+- will trim the SSD once a week
 
 Check the service status:
 

@@ -8,9 +8,46 @@ Parsing and transforming text.
 
 ---
 
-| Uses                  | syntax                        |
-| --------------------- | ----------------------------- |
-| Substitution          | `sed 's/old/new' file.txt`    |
-| In-place substitution | `sed -i 's/old/new' file.txt` |
-| Delete line           | `sed '/pattern/d' file.txt`   |
-| Print specific lines  | `sed -n 's/old/new' file.txt` |
+## Substitution
+
+Prints the modified content without actually modifying the file.
+
+```sh
+sed 's/old/new' file.txt
+```
+
+---
+
+## In-place substitution
+
+Actually modifies the file.
+
+```sh
+sed -i 's/old/new' file.txt
+```
+
+- `-i (--in-place)`: edit files in place
+
+---
+
+## Delete line
+
+```sh
+sed -i '/pattern/d' file.txt
+```
+
+> [!NOTE]
+> Without the `-i` flag it will print the file's content without modifying the
+> file.
+
+---
+
+## Print specific lines
+
+Print lines where substitution happened.
+
+```sh
+sed -n 's/old/new' file.txt
+```
+
+- `-n (--quiet, --silent)`: suppress automatic printing of pattern space

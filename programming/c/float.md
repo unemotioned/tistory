@@ -5,7 +5,7 @@ C stores floating-point numbers using the
 
 ## See also
 
-[Geeks For Geeks - C Float and Double](https://www.geeksforgeeks.org/c/c-float-and-double/)
+- [Geeks For Geeks - C Float and Double](https://www.geeksforgeeks.org/c/c-float-and-double/)
 
 ## Table of contents
 

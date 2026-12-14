@@ -29,7 +29,7 @@ long long i64 = 16;
 short i16 = -2;
 ```
 
-Check out [c/typedef.md](./typedef.md) for using guaranteed size of integers.
+Check out [typedef.md](typedef.md) for using guaranteed size of integers.
 
 ### Floats
 
@@ -39,7 +39,7 @@ double d = 0.0;
 long double ld = 0.0L;
 ```
 
-Check out [c/float.md](./float.md) for more.
+Check out [float.md](float.md) for more.
 
 ### Pointer
 
@@ -73,7 +73,7 @@ const char *s1 = "string as pointer";
 char s2[] = "string as char arr";
 ```
 
-Check out [c/string.md](./string.md) for more.
+Check out [string.md](string.md) for more.
 
 ### size_t
 

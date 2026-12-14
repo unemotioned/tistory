@@ -1,6 +1,6 @@
 # ZSH
 
-Larger ecosystem and better customizability compare to `BASH`.
+Larger ecosystem and better customizability compared to `BASH`.
 
 ---
 
@@ -36,7 +36,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
   like suggestions
 
 - [GitHub – fast syntax highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting):
-  faster syntax highlighting compare to `zsh-syntax-highlighting`
+  faster syntax highlighting compared to `zsh-syntax-highlighting`
 
 ```sh
 # powerlevel10k

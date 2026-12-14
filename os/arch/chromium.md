@@ -10,12 +10,12 @@ A web browser built for speed, simplicity and security.
 1. Chromium hides cursor automatically if needed when focus is changed to
    monkeytype or YouTube. While firefox won't.
 
-2. Chromium renders image faster then firefox.
+2. Chromium renders images faster than Firefox.
 
-3. Chromium has better GitHub markdown inline code fonts. (Thicker then firefox)
+3. Chromium has better GitHub markdown inline code fonts. (Thicker than Firefox)
 
 > [!IMPORTANT]
-> Swipe to go back history dose not work on `Chromium`.
+> Swipe to go back history does not work on `Chromium`.
 
 ## Table of contents
 
@@ -116,7 +116,7 @@ Ambient mode: `off`
   - Use smooth scrolling: `off`
 - Characters used for link hints
   - Ignore keyboard layout: `on` (to make it compatible with other input source
-    then English on macOS)
+    than English on macOS)
 - CSS for Vimium UI
   - e.g. [GitHub – tokyonight.nvim - vimium](https://github.com/folke/tokyonight.nvim/tree/main/extras/vimium)
 

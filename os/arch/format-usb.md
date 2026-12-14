@@ -4,8 +4,8 @@ From install media to normal storage USB on Arch.
 
 ## See also
 
-- [man7.org - cfdisk(8)](https://man7.org/linux/man-pages/man8/cfdisk.8.html)
-- [man7.org - lsblk(8)](https://man7.org/linux/man-pages/man8/lsblk.8.html)
+- [man7.org - cfdisk](https://man7.org/linux/man-pages/man8/cfdisk.8.html)
+- [man7.org - lsblk](https://man7.org/linux/man-pages/man8/lsblk.8.html)
 
 ## Table of contents
 
@@ -19,7 +19,7 @@ From install media to normal storage USB on Arch.
 
 ## Prerequisite
 
-Check `mkfs.extfat` is available:
+Check `mkfs.exfat` is available:
 
 ```sh
 which mkfs.exfat
@@ -83,7 +83,7 @@ sudo cfdisk /dev/sda
 
 1. If prompted to select a label type select `gpt`.
 2. Create new partition.
-3. Select `Microsoft basic data` for type. To format with `efFAT` which is cross
+3. Select `Microsoft basic data` for type. To format with `exFAT` which is cross
    compatible.
 4. Write and quit.
 

@@ -6,7 +6,7 @@ A [cat](https://www.man7.org/linux/man-pages/man1/cat.1.html) clone with wings.
 - Git integration
 
 > [!NOTE]
-> `cat` is not just an file previewer though.
+> `cat` is not just a file previewer though.
 
 ## See also
 

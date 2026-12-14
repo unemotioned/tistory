@@ -19,8 +19,8 @@ CompileFlags:
 - `-xc`: Parse files as `c`.
 
 > [!TIP]
-> `-xc++` and `-std=c++14` for **CPP**.
+> `-xc++` and `-std=c++14` for **C++**.
 
 ---
 
-Check out [c/gcc.md](./gcc.md) for more about compile flags.
+Check out [gcc.md](gcc.md) for more about compile flags.

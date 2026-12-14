@@ -4,7 +4,7 @@ Copies standard input to standard output.
 
 ## See also
 
-- [YouTube – 10 Linux Tricks I WISH I Knew Snooner - StackMonsters](https://www.youtube.com/watch?v=JjnICN3yW4E)
+- [YouTube – 10 Linux Tricks I WISH I Knew Sooner - StackMonsters](https://www.youtube.com/watch?v=JjnICN3yW4E)
 
 ---
 
@@ -27,7 +27,7 @@ echo "10.0.0.5 db" | sudo tee -a /etc/hosts
 ```
 
 - `sudo` applies to `tee`
-- `tee`: `tee` take what got piped to it and writes to file
+- `tee`: `tee` takes what got piped to it and writes to file
   - `-a`: append
 
 > [!WARNING]

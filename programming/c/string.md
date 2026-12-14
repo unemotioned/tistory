@@ -4,7 +4,7 @@ Difference between string as character array and pointer.
 
 ## See also
 
-[YouTube – String In Char Array VS. Pointer To String Literal](https://youtu.be/Qp3WatLL_Hc)
+- [YouTube – String In Char Array VS. Pointer To String Literal](https://youtu.be/Qp3WatLL_Hc)
 
 ## Table of contents
 
@@ -86,7 +86,7 @@ printf("%s\n", y); // his is pointer
 ```
 
 - `char arr`: **Cannot increment value of type 'char[14]'**
-- `char pointer`: pointer to points to next char
+- `char pointer`: pointer points to next char
 
 ---
 
@@ -98,8 +98,8 @@ printf("x: %zu\n", sizeof(x));
 printf("y: %zu\n", sizeof(y));
 ```
 
-- `char arr`: return char count in array. including **NUL** char
-- `char pointer`: return pointer type size
+- `char arr`: returns char count in array. including **NUL** char
+- `char pointer`: returns pointer type size
 
 ```c
 printf("terminator: %d\n", x[sizeof(x) - 1]);
@@ -113,12 +113,12 @@ printf("x: %zu\n", strlen(x));
 printf("y: %zu\n", strlen(y));
 ```
 
-- use `strlen()` to get length or string literal char pointer is pointing to
+- use `strlen()` to get length of string literal char pointer is pointing to
 - also works on char arr
 
 > [!IMPORTANT]
-> Dose not include **NUL** char even when used on char arr of string.
+> Does not include **NUL** char even when used on char arr of string.
 
 ---
 
-Check out [c/const-pointer.md](./const-pointer.md) for more.
+Check out [const-pointer.md](const-pointer.md) for more.

@@ -27,7 +27,7 @@ public class Main {
 - Main method takes **String array** as an argument.
 
 <p align="center">
-  <img src="../../assets/always-have-been.png" alt="always-have-been.png" height="256"/>
+  <img src="/assets/always-have-been.png" alt="always-have-been.png" height="256"/>
 </p>
 
 > [!NOTE]
@@ -37,7 +37,7 @@ public class Main {
 
 ## Javac
 
-More about javac from [java/javac.md](./javac.md)
+More about javac from [javac.md](javac.md)
 
 Compile:
 
@@ -102,7 +102,7 @@ java -jar target/my-app-1.0.jar foo bar 123
 
 Java libraries for parsing command line arguments.
 
-- [MvnRepository – Apache Commons](https://mvnrepository.com/artifact/net.sourceforge.argparse4j/argparse4j)
+- [MvnRepository – Apache Commons CLI](https://mvnrepository.com/artifact/commons-cli/commons-cli)
 - [MvnRepository – Argparse4j](https://mvnrepository.com/artifact/net.sourceforge.argparse4j/argparse4j)
 - [MvnRepository – Args4j](https://mvnrepository.com/artifact/args4j/args4j)
 - [MvnRepository – JCommander](https://mvnrepository.com/artifact/org.jcommander/jcommander)

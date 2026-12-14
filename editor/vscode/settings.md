@@ -12,7 +12,7 @@ Open `Preference: Open User Settings (JSON)` with **Command Palette**.
     "editor.tabSize": 2,
   },
 
-  /* Do not accept suggestion other then Tab key */
+  /* Do not accept suggestion other than Tab key */
   // disable . (dot)
   "editor.acceptSuggestionOnCommitCharacter": false,
   // disable Enter

@@ -84,7 +84,7 @@ fd --max-depth 1 | wc -l
 
 ### Go to
 
-- Count every files and files only from current directory.
+- Count every file and files only from current directory.
 
 ```sh
 fd --max-depth 1 --type f --hidden --no-ignore | wc -l

@@ -1,6 +1,6 @@
 # UTF-8 character
 
-Not every Korean characters are 3 bytes long.
+Not every Korean character is 3 bytes long.
 
 ## Table of contents
 
@@ -106,7 +106,7 @@ int main() {
     if (len == (size_t)-1) {
         return 1;
     }
-    // converted wchar count is same as dest wchar arr size
+    // converted wchar count is the same as dest wchar arr size
     // no room for terminator
     if (len == 256) {
         return 1;
@@ -132,14 +132,14 @@ int main() {
 ```
 
 - `mbstowcs()`: From **Multi-byte String** to **Wide Char String**
-  - Arguments: `dest`, `src`, `max number of wchars to write to` dest(which is
+  - Arguments: `dest`, `src`, `max number of wchars to write to` `dest` (which is
     wchar_t array)
   - Return:
     - **Success**: Number of wide chars converted
-    - **Fail**: `(size_t)-1` which is same as `SIZE_MAX`
+    - **Fail**: `(size_t)-1` which is the same as `SIZE_MAX`
 
 - `wcstombs()`: From **Wide Char String** to **Multi-byte String**
-  - Arguments: `dest`, `src`, `max bytes to write` to write to dest
+  - Arguments: `dest`, `src`, `max bytes to write`
   - Return:
     - **Success**: Number of bytes written
     - **Fail**: `(size_t)-1`
@@ -172,4 +172,4 @@ int main() {
 }
 ```
 
-More about [c/macro-condition.md](./macro-condition.md).
+More about [macro-condition.md](macro-condition.md).

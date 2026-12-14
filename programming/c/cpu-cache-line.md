@@ -5,12 +5,12 @@ Cache Line:
 - Smallest unit of data transfer between RAM and CPU cache.
 - 64 bytes on modern x86 machines.
 
-Order member of struct from large data types to small to minimize padding when
+Order members of struct from large data types to small to minimize padding when
 CPU reads from RAM.
 
 ## See also
 
-[W3Schools – C Struct Alignment and Padding](https://www.w3schools.com/c/c_structs_padding.php)
+- [W3Schools – C Struct Alignment and Padding](https://www.w3schools.com/c/c_structs_padding.php)
 
 ---
 
@@ -19,7 +19,7 @@ CPU reads from RAM.
 **Struct Padding**:
 
 C compiler may add some padding between members to align data in memory
-properly. Which makes the CPU to read it more efficiently. Eventually making the
+properly. Which makes the CPU read it more efficiently. Eventually making the
 program to run faster.
 
 ```c

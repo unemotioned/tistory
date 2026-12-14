@@ -1,10 +1,10 @@
 # eyeD3
 
-Editing `ID3` metadata of MP3 file.
+Editing `ID3` metadata of an MP3 file.
 
 ## See also
 
-- [readthedoc - eyed3](https://eyed3.readthedocs.io/)
+- [readthedocs.io - eyed3](https://eyed3.readthedocs.io/)
 
 ## Table of contents
 
@@ -40,14 +40,14 @@ Now you can search from `rmpc` with tags.
 
 ## Album art
 
-Download a album art first.
+Download an album art first.
 
 ```sh
 eyeD3 --add-image "<cover.jpg:FRONT_COVER>" <file-name>
 ```
 
-Set `cover.jgp` as album art of `<file-name>`.
+Set `cover.jpg` as album art of `<file-name>`.
 
 > [!TIP]
 > Default album art view limit is `1200x1200`. Change image size with
-> [cli/imagemagick.md](../imagemagick.md).
+> [cli/imagemagick.md](/cli/imagemagick.md).
