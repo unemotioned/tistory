@@ -1,6 +1,6 @@
 # Diskpart
 
-Windows file system management cli tool.
+Windows filesystem management command-line utility.
 
 ## See also
 
@@ -155,7 +155,7 @@ create partition primary size=262144
 After creating new partition.
 
 ```ps1
-format fs=exfat quick
+format fs=exfat quick label="Local Disk"
 
 assign letter=E
 ```
