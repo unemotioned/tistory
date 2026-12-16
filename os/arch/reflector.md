@@ -68,6 +68,9 @@ Persistent=false
 - sort mirrors weekly
 - 15 minutes after boot
 
+> [!TIP]
+> Clear existing `OnCalendar` entries with `OnCalendar=`.
+
 Apply timer:
 
 ```sh
