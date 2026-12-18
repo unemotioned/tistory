@@ -8,10 +8,27 @@ BASH uses the same keybindings as Emacs since they're both GNU programs.
 
 ## Table of contents
 
+- [Configure](#configure)
 - [Navigation](#navigation)
 - [Editing](#editing)
 - [History](#history)
 - [Job control](#job-control)
+
+---
+
+## Configure
+
+Activate EMACS keybindings as main keybinding which also disables vi mode.
+
+```sh
+bindkey -A emacs main
+```
+
+Shorter:
+
+```sh
+bindkey -e
+```
 
 ---
 
