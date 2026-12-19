@@ -42,19 +42,26 @@ Reboot for change to take effect.
 ## Plugins
 
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k): prompt theme
-- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): `FISH`
-  like suggestions
+
 - [fast syntax highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting):
   faster syntax highlighting compared to `zsh-syntax-highlighting`
+
+- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): `FISH`
+  like suggestions
+
+- [zsh-history-substring-search](https://github.com/zsh-users/zsh-history-substring-search):
+  `FISH` like history search feature
 
 ### Install plugins
 
 ```sh
-git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/.zsh/powerlevel10k
+git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "$HOME/.zsh/powerlevel10k"
 
-git clone --depth=1 https://github.com/zsh-users/zsh-autosuggestions ~/.zsh/zsh-autosuggestions
+git clone --depth=1 https://github.com/zdharma-continuum/fast-syntax-highlighting.git "$HOME/.zsh/fast-syntax-highlighting"
 
-git clone --depth=1 https://github.com/zdharma-continuum/fast-syntax-highlighting.git ~/.zsh/fast-syntax-highlighting
+git clone --depth=1 https://github.com/zsh-users/zsh-autosuggestions.git "$HOME/.zsh/zsh-autosuggestions"
+
+git clone --depth=1 https://github.com/zsh-users/zsh-history-substring-search.git "$HOME/.zsh/zsh-history-substring-search"
 ```
 
 - `--depth=1`: only get one latest commit
@@ -69,6 +76,8 @@ From `~/.zshrc` load each plugins:
 ```sh
 source "$HOME/.zsh/powerlevel10k/powerlevel10k.zsh-theme"
 source "$HOME/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh"
+source "$HOME/.zsh/zsh-history-substring-search/zsh-history-substring-search.zsh"
+
 # Load last to avoid ZLE widget conflict
 source "$HOME/.zsh/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh"
 ```
