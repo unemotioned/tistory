@@ -75,8 +75,8 @@ From `~/.zshrc` load each plugins:
 
 ```sh
 source "$HOME/.zsh/powerlevel10k/powerlevel10k.zsh-theme"
-source "$HOME/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh"
-source "$HOME/.zsh/zsh-history-substring-search/zsh-history-substring-search.zsh"
+source "$HOME/.zsh/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh"
+source "$HOME/.zsh/zsh-history-substring-search/zsh-history-substring-search.plugin.zsh"
 
 # Load last to avoid ZLE widget conflict
 source "$HOME/.zsh/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh"
