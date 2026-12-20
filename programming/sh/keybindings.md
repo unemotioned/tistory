@@ -9,6 +9,7 @@ BASH uses the same keybindings as Emacs since they're both GNU programs.
 ## Table of contents
 
 - [Configure](#configure)
+  - [Fix keys](#fix-keys)
 - [Navigation](#navigation)
 - [Editing](#editing)
 - [History](#history)
@@ -30,6 +31,16 @@ Or shorter:
 
 ```sh
 bindkey -e
+```
+
+### Fix keys
+
+Fix some keys producing `~` when pressed with EMACS keybindings.
+
+```sh
+bindkey '^[[3~' delete-char       # Delete
+bindkey '^[[1~' beginning-of-line # Home
+bindkey '^[[4~' end-of-line       # End
 ```
 
 ---
