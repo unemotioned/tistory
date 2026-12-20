@@ -1,10 +1,10 @@
-# Z-Shell
+# Plugins
 
 Larger ecosystem and better customizability than `BASH`.
 
 ## Table of contents
 
-- [ZSH](#zsh)
+- [Installation](#installation)
   - [Install ZSH](#install-zsh)
   - [Change default shell](#change-default-shell)
 - [Plugins](#plugins)
@@ -13,7 +13,7 @@ Larger ecosystem and better customizability than `BASH`.
 
 ---
 
-## ZSH
+## Installation
 
 ### Install ZSH
 
@@ -52,6 +52,9 @@ Reboot for change to take effect.
 - [zsh-history-substring-search](https://github.com/zsh-users/zsh-history-substring-search):
   `FISH` like history search feature
 
+- [zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode): More features then
+  activating `bindkey -viins`
+
 ### Install plugins
 
 ```sh
@@ -62,6 +65,8 @@ git clone --depth=1 https://github.com/zdharma-continuum/fast-syntax-highlightin
 git clone --depth=1 https://github.com/zsh-users/zsh-autosuggestions.git "$HOME/.zsh/zsh-autosuggestions"
 
 git clone --depth=1 https://github.com/zsh-users/zsh-history-substring-search.git "$HOME/.zsh/zsh-history-substring-search"
+
+git clone --depth=1 https://github.com/jeffreytse/zsh-vi-mode.git "$HOME/.zsh/zsh-vi-mode"
 ```
 
 - `--depth=1`: only get one latest commit
@@ -77,6 +82,7 @@ From `~/.zshrc` load each plugins:
 source "$HOME/.zsh/powerlevel10k/powerlevel10k.zsh-theme"
 source "$HOME/.zsh/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh"
 source "$HOME/.zsh/zsh-history-substring-search/zsh-history-substring-search.plugin.zsh"
+source "$HOME/.zsh/zsh-vi-mode/zsh-vi-mode.plugin.zsh"
 
 # Load last to avoid ZLE widget conflict
 source "$HOME/.zsh/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh"
