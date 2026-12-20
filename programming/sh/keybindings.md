@@ -18,13 +18,15 @@ BASH uses the same keybindings as Emacs since they're both GNU programs.
 
 ## Configure
 
-Activate EMACS keybindings as main keybinding which also disables vi mode.
+Activate EMACS keybindings as main.
+
+Inside `~/.zshrc`:
 
 ```sh
 bindkey -A emacs main
 ```
 
-Shorter:
+Or shorter:
 
 ```sh
 bindkey -e
