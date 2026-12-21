@@ -1,7 +1,7 @@
 # Hardware
 
-i3 is only a window manager, not a desktop environment. Hardware-related settings
-must be configured directly through the X server.
+i3 is only a window manager, not a desktop environment. Hardware-related
+settings must be configured directly through the X server.
 
 ## Table of contents
 
@@ -28,8 +28,8 @@ Add config files such as `20-intel.conf`, `30-touchpad.conf` and `40-mouse.conf`
 in this directory.
 
 > [!NOTE]
-> After adding or changing configuration you must restart the X server (or reboot)
-> for changes to take effect.
+> After adding or changing configuration you must restart the X server (or
+> reboot) for changes to take effect.
 
 ---
 

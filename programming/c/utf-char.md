@@ -132,8 +132,8 @@ int main() {
 ```
 
 - `mbstowcs()`: From **Multi-byte String** to **Wide Char String**
-  - Arguments: `dest`, `src`, `max number of wchars to write to` `dest` (which is
-    wchar_t array)
+  - Arguments: `dest`, `src`, `max number of wchars to write to` `dest` (which
+    is wchar_t array)
   - Return:
     - **Success**: Number of wide chars converted
     - **Fail**: `(size_t)-1` which is the same as `SIZE_MAX`

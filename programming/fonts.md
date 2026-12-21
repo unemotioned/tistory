@@ -4,7 +4,7 @@ Fixed width fonts for programming.
 
 ## See also
 
-- [Nerd Fonts](https://www.nerdfonts.com): Search for fonts from _Downloads_ page
+- [Nerd Fonts](https://www.nerdfonts.com): Look for fonts from _Downloads_ page
 
 ---
 

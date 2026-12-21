@@ -51,8 +51,7 @@ Open HTML files on localhost.
 
 HTML, CSS, JavaScript, Markdown, JSON, etc file formatter.
 
-Read [node/prettier.md](/programming/node/prettier.md) for
-more.
+Read [node/prettier.md](/programming/node/prettier.md) for more.
 
 ## Tabout
 

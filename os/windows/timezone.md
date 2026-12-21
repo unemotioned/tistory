@@ -23,8 +23,8 @@ time from local time to UTC like in Linux.
 HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\TimeZoneInformation
 ```
 
-1. 우클릭 > `새로 만들기` > `DWORD(32비트)` 선택 > `RealTimeIsUniversal`이라고 이름
-   지정
+1. 우클릭 > `새로 만들기` > `DWORD(32비트)` 선택 > `RealTimeIsUniversal`이라고
+   이름 지정
 
 2. 엔터 한번 더 누른 후 값을 `1`로 변경
 

@@ -41,8 +41,8 @@ yay
 
 ### Clean build
 
-Delete old build files and rebuild from scratch. Prevents issues by leftover files
-or outdated libraries.
+Delete old build files and rebuild from scratch. Prevents issues by leftover
+files or outdated libraries.
 
 ### Diffs to show
 

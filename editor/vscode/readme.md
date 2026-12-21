@@ -2,7 +2,8 @@
 
 Free code editor by Microsoft written in TypeScript.
 
-Download from : [Visual Studio Code – code.visualstudio.com](https://code.visualstudio.com/)
+Download from :
+[Visual Studio Code – code.visualstudio.com](https://code.visualstudio.com/)
 
 > [!NOTE]
 > **Visual Studio** and **Visual Studio Code** are different programs.

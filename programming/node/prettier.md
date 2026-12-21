@@ -22,8 +22,8 @@ Inside `.prettierrc`:
 }
 ```
 
-[Prettier – Overrides](https://prettier.io/docs/configuration#configuration-overrides) for
-specific files:
+[Prettier – Overrides](https://prettier.io/docs/configuration#configuration-overrides)
+for specific files:
 
 ```json
 {

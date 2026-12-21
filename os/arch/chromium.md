@@ -118,7 +118,8 @@ Ambient mode: `off`
   - Ignore keyboard layout: `on` (to make it compatible with other input source
     than English on macOS)
 - CSS for Vimium UI
-  - e.g. [GitHub – tokyonight.nvim - vimium](https://github.com/folke/tokyonight.nvim/tree/main/extras/vimium)
+  - e.g.
+    [GitHub – tokyonight.nvim - vimium](https://github.com/folke/tokyonight.nvim/tree/main/extras/vimium)
 
 ### YouTube Auto HD + FPS
 

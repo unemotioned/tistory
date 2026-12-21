@@ -93,7 +93,8 @@ brew install pkgconf libevent ncurses autoconf
 
 ### Download
 
-Download `tar.gz` from [GitHub tmux/tmux releases](https://github.com/tmux/tmux/releases).
+Download `tar.gz` from
+[GitHub tmux/tmux releases](https://github.com/tmux/tmux/releases).
 
 ### Unzip archive
 

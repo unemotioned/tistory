@@ -40,7 +40,8 @@ curl -C - -O <URL>
 ```
 
 - `-C - (--continue-at -)`: resume interrupted download if supported
-  - `-`: check already existing file size to presume where to resume the download
+  - `-`: check already existing file size to presume where to resume the
+    download
 
 - `-O (--remote-name)`: download using same name as remote
 
@@ -77,7 +78,8 @@ Update or replace:
 curl -X put -d "name=foobar&age=19" https://example.com/users/1
 ```
 
-- `-d (--data)`: send data as HTTP POST request by default if method is not specified
+- `-d (--data)`: send data as HTTP POST request by default if method is not
+  specified
 
 - `-X (--request)`: specify the HTTP method
   - `get`: retrieve data (default without `-d`)

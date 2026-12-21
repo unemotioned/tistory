@@ -78,8 +78,8 @@ sudo cfdisk /dev/sda
 ```
 
 > [!TIP]
-> Navigate with `H, J, K and L` or arrow keys. Select menu by typing first letter
-> of menu as capital (e.g. `Shift + W` to select `Write`).
+> Navigate with `H, J, K and L` or arrow keys. Select menu by typing first
+> letter of menu as capital (e.g. `Shift + W` to select `Write`).
 
 1. If prompted to select a label type select `gpt`.
 2. Create new partition.

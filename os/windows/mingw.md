@@ -41,8 +41,8 @@ mingw32-make --version # make for windows
 
 ## Add to PATH
 
-Add the following directory to the `Path` of the **system environment
-variable**.
+Add the following directory to the `Path` of the
+**system environment variable**.
 
 ```sh
 C:\msys64\ucrt64\bin

@@ -4,7 +4,7 @@ How to install Arch linux.
 
 ## See also
 
-- [Arch Wiki - Installation guide](https://wiki.archlinux.org/title/Installation_guide)
+- [ArchWiki - Installation guide](https://wiki.archlinux.org/title/Installation_guide)
 - [YouTube – How to Install Arch Linux - tony](https://www.youtube.com/watch?v=oeDbo-HRaZo)
 
 ## Table of contents
@@ -128,8 +128,8 @@ nvme0n1     259:0    0 476.9G  0 disk
 ```
 
 > [!TIP]
-> **SATA SSD**s and **HDD**s are shown as `sda` or `sdb`. **NVME SSD**s are shown
-> as `nvme`.
+> **SATA SSD**s and **HDD**s are shown as `sda` or `sdb`. **NVME SSD**s are
+> shown as `nvme`.
 
 `cfdisk` the disk where you will install linux:
 
@@ -145,7 +145,8 @@ cfdisk /dev/nvme0n1
 
 - to partition select `New` and for example type `1G` to give 1 GiB of size
 
-- after partitioning and assigning types select `Write` type `yes` and select `Quit`
+- after partitioning and assigning types select `Write` type `yes` and select
+  `Quit`
 
 ---
 
@@ -238,8 +239,9 @@ pacstrap -K /mnt base linux linux-firmware intel-ucode xf86-video-intel sudo vim
 
 - `linux-firmware`: firmware for gpu, wifi, bt and hardware
 
-- `intel-ucode`: [ArchWiki – microcode](https://wiki.archlinux.org/title/Microcode) for
-  intel cpu (`amd-ucode` for amd)
+- `intel-ucode`:
+  [ArchWiki – microcode](https://wiki.archlinux.org/title/Microcode) for intel
+  cpu (`amd-ucode` for amd)
 
 - `xf86-video-intel`: gpu driver for integrated intel gpu (`xf86-video-amdgpu`
   for amd)

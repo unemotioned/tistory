@@ -64,7 +64,8 @@ git branch -d foo
 
 ## Prune
 
-When worktree directory is removed with `rm -rf` instead of `git worktree remove`.
+When worktree directory is removed with `rm -rf` instead of
+`git worktree remove`.
 
 Remove stale worktree metadata:
 
