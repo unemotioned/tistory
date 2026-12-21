@@ -1,5 +1,8 @@
 # Bash Vi mode
 
+> [!WARNING]
+> No `ciw` like motions in default bash vi-mode.
+
 Enable Vi mode in Bash(which uses Emacs keybindings by default) and configure it
 to show vi's modes.
 
@@ -12,6 +15,7 @@ to show vi's modes.
 
 - [Vi mode](#vi-mode)
   - [Bash only](#bash-only)
+- [Key timeout](#key-timeout)
 - [Change cursor by mode](#change-cursor-by-mode)
   - [Reset before exit](#reset-before-exit)
 
@@ -39,6 +43,18 @@ set -o vi
 
 ---
 
+## Key timeout
+
+Inside `~/.inputrc`:
+
+```sh
+set keyseq-timeout 50
+```
+
+- Change key timeout from default 500 ms to 50 ms.
+
+---
+
 ## Change cursor by mode
 
 | Code     | Style              |
@@ -60,8 +76,6 @@ set show-mode-in-prompt on
 set vi-cmd-mode-string "\1\e[2 q\2"
 # blinking block in insert mode
 set vi-ins-mode-string "\1\e[1 q\2"
-# blinking underline in replace mode
-set vi-replace-mode-string "\1\e[3 q\2"
 ```
 
 - `\1` and `\2` makers wraps the sequence that occupies no width. So the prompt
