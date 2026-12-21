@@ -22,7 +22,7 @@ You can install most fonts with package managers.
 - [Lilex](https://github.com/mishamyrt/Lilex)
 - [MesloLGS](https://github.com/andreberg/Meslo-Font)
 - [Monaspace](https://github.com/githubnext/monaspace)
-- [RobotoMon](https://fonts.google.com/specimen/Roboto)
+- [RobotoMono](https://fonts.google.com/specimen/Roboto)
 - [Terminus](https://terminus-font.sourceforge.net/)
 - [VictorMono](https://rubjo.github.io/victor-mono/)
 
