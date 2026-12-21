@@ -46,8 +46,8 @@ Reboot for change to take effect.
 - [fast syntax highlighting](https://github.com/zdharma-continuum/fast-syntax-highlighting):
   faster syntax highlighting compared to `zsh-syntax-highlighting`
 
-- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions): `FISH`
-  like suggestions
+- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions):
+  `FISH` like suggestions
 
 - [zsh-history-substring-search](https://github.com/zsh-users/zsh-history-substring-search):
   `FISH` like history search feature

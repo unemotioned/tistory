@@ -1,4 +1,4 @@
-# Mode
+# Modes
 
 Emacs and Vi keybindings inside ZSH.
 
@@ -57,4 +57,7 @@ Shorter ESC key timeout(default: 0.4 sec):
 export KEYTIMEOUT=1 # 0.1 sec
 ```
 
-For more functionality with vi mode checkout: [jeffreytse/zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode).
+For more functionality with vi mode checkout:
+
+- [jeffreytse/zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode).
+- [zsh-vi-mode/jeffreytse.net](https://zsh-vi-mode.jeffreytse.net/)
