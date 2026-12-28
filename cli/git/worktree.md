@@ -26,15 +26,29 @@ git worktree list
 
 ## Create worktree
 
+- Add worktree with branch named after the worktree
+
 ```sh
-# Add worktree with branch named after the worktree
 git worktree add ../foo
+```
 
-# Add worktree using existing branch
-git worktree add ../baz feature/baz
+- Create new branch when adding worktree
 
-# Create new branch when adding worktree
+```sh
 git worktree add ../bar -b feature/bar
+```
+
+- Add worktree using existing branch
+
+```sh
+git worktree add ../baz feature/baz
+```
+
+- Create worktree with new branch which tracks specified remote branch
+
+```sh
+git fetch origin
+git worktree add ../hello -b hello origin/hello
 ```
 
 `cd` into newly created worktree and work as regular repository.
