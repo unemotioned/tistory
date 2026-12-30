@@ -84,6 +84,6 @@ source "$HOME/.zsh/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh"
 source "$HOME/.zsh/zsh-history-substring-search/zsh-history-substring-search.plugin.zsh"
 source "$HOME/.zsh/zsh-vi-mode/zsh-vi-mode.plugin.zsh"
 
-# Load last to avoid ZLE widget conflict
+# Load at bottom of the file to avoid ZLE widget conflict
 source "$HOME/.zsh/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh"
 ```
