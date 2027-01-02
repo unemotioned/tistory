@@ -55,5 +55,14 @@ Open `Preferences: Open Keyboard Shortcuts (JSON)` with `Command Palette`
     "command": "tabout",
     "when": "editorTextFocus && suggestWidgetVisible && !editorHasSelection && !editorHasMultipleSelections && !inSnippetMode && !inlineSuggestionVisible && !inlineEditIsVisible",
   },
+  // macOS: navigate tabs
+  {
+    "key": "ctrl+pageup",
+    "command": "workbench.action.previousEditor"
+  },
+  {
+    "key": "ctrl+pagedown",
+    "command": "workbench.action.nextEditor"
+  }
 ]
 ```
