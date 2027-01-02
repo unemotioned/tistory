@@ -10,6 +10,7 @@ My formatter style:
 
 - [Editorconfig](#editorconfig)
 - [Lua](#lua)
+- [Rumdl](#rumdl)
 - [Shell](#shell)
 
 ---
@@ -52,6 +53,26 @@ quote_style = "AutoPreferSingle"
 
 ```sh
 stylua .
+```
+
+---
+
+## Rumdl
+
+Markdown formatter: [rumdl.dev](https://rumdl.dev/)
+
+### Rumdl command
+
+Lint files:
+
+```sh
+rumdl check .
+```
+
+Format and apply fixes:
+
+```sh
+rumdl fmt .
 ```
 
 ---

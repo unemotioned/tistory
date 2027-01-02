@@ -1,5 +1,6 @@
 # line-length
 [MD013]
+code_blocks = false
 reflow = true
 reflow-mode = "normalize"
 
